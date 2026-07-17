@@ -1,1 +1,0 @@
-This Wiki contains information about the Behave Fire Behavior Modeling System, including the following topics.
