@@ -3,8 +3,8 @@
 
 ### Introduction
 Behave<sup>7</sup> continues to be actively developed as we continue to add both existing elements from BehavePlus v6 and new elements. This site contains six pages that provide information related to Behave<sup>7</sup>. The [Behave website](https://www.frames.gov/behave/home) contains additional information.
-- FAQs
-- Installation Instructions
+- [[Frequently Asked Questions (FAQs)]]
+- [[Installation Instructions]]
 - Known Bugs
 - [[License]]
 - Release Notice
