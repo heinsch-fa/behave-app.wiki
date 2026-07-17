@@ -13,13 +13,9 @@ Behave7 continues to be actively developed as we continue to add both existing e
 ### 2. Questions
 <i><b>Note:</b> The use of trade or firm names in this page is for reader information and does not imply endorsement by the U.S. Department of Agriculture of any product or service.</i>
 
-<ol>
-  <li>Status of Behave</li>
-    <ol>
-      <li><b><i>What is the current version of Behave<sup>7</sup>?</i></b> The latest official version of Behave is version 7.1.4, released on 01 April 2026. The latest version can always be downloaded from <a href="https://github.com/firelab/behave-app/releases/latest">Latest Release</a>.
-      </li>
-      <li><b>What are the Behave<sup>7</sup> System Requirements? System Requirements are provided with every release. Current requirements are shown in the table below.</li>
-    </ol>
+  a. Status of Behave
+    i. <b><i>What is the current version of Behave<sup>7</sup>?</i></b> The latest official version of Behave is version 7.1.4, released on 01 April 2026. The latest version can always be downloaded from <a href="https://github.com/firelab/behave-app/releases/latest">Latest Release</a>.
+    ii. <b>What are the Behave<sup>7</sup> System Requirements? System Requirements are provided with every release. Current requirements are shown in the table below.
 
     | Item | Requirements |
     | :--- | :--- |
@@ -31,7 +27,7 @@ Behave7 continues to be actively developed as we continue to add both existing e
     | Help | No requirements |
     | License | See License enclosed with every release of the software. |
     | Postcards | Consider sending a postcard with a picture of your local area to the address listed in What are the Behave license requirements? |
-    | Data Requirements | Behave does not use data input files. Data are entered directly by the user. Runs, including inputs and outputs, can be saved to your computer and later uploaded to Behave. |
+    | Data Requirements | Users enter input values manually as Behave does not currently allow users to upload data. Runs, including inputs and outputs, can be saved to your computer and later uploaded to Behave. |
 
-</ol>
+iii. <b> How do I make sure I have the most recent version of Behave7?</b> You can compare the version number to the <a href="https://github.com/firelab/behave-app/releases/latest">Latest Release</a>.
 
