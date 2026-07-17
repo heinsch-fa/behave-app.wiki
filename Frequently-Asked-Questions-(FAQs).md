@@ -6,7 +6,7 @@ Behave<sup>7</sup> continues to be actively developed as we continue to add both
 - FAQs
 - Installation Instructions
 - Known Bugs
-- License
+- [[License]]
 - Release Notice
 - Summary of Changes
 
