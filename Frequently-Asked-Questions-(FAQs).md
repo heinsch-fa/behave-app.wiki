@@ -21,6 +21,8 @@ Behave7 continues to be actively developed as we continue to add both existing e
       <li><b>What are the Behave<sup>7</sup> System Requirements? System Requirements are provided with every release. Current requirements are shown in the table below.</li>
     </ol>
 
+    | Item | Requirements |
+    | :--- | :--- |
     | Operating System | Windows 10, Windows 11, Mac OS X 10.9+, Linux (Ubuntu 13.04+) |
     | Additional Software | Java (Oracle’s Java and Amazon Corretto have both been tested.), and an internet browser (It works best in Chrome.) <i><b>Note:</b> The zip file contains all necessary software.</i> |
     | Memory | 8 Gb, 1 Gb free |
