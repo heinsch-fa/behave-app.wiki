@@ -20,6 +20,7 @@ Behave7 continues to be actively developed as we continue to add both existing e
       </li>
       <li><b>What are the Behave<sup>7</sup> System Requirements? System Requirements are provided with every release. Current requirements are shown in the table below.</li>
     </ol>
+
     | Operating System | Windows 10, Windows 11, Mac OS X 10.9+, Linux (Ubuntu 13.04+) |
     | Additional Software | Java (Oracle’s Java and Amazon Corretto have both been tested.), and an internet browser (It works best in Chrome.) <i><b>Note:</b> The zip file contains all necessary software.</i> |
     | Memory | 8 Gb, 1 Gb free |
@@ -29,5 +30,6 @@ Behave7 continues to be actively developed as we continue to add both existing e
     | License | See License enclosed with every release of the software. |
     | Postcards | Consider sending a postcard with a picture of your local area to the address listed in What are the Behave license requirements? |
     | Data Requirements | Behave does not use data input files. Data are entered directly by the user. Runs, including inputs and outputs, can be saved to your computer and later uploaded to Behave. |
+
 </ol>
 
