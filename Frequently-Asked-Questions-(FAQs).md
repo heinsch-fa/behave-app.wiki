@@ -10,7 +10,7 @@ Behave<sup>7</sup> continues to be actively developed as we continue to add both
 - Release Notice
 - Summary of Changes
 
-The [Behave website](https://www.frames.gov/behave/home) contains additional information, including videos from past webinars.
+The <a href="https://www.frames.gov/behave/home" target="_blank">Behave website</a> contains additional information, including videos from past webinars.
 
 ### Questions
 <i><b>Note:</b> The use of trade or firm names in this page is for reader information and does not imply endorsement by the U.S. Department of Agriculture of any product or service.</i>
