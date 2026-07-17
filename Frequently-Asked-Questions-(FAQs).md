@@ -51,7 +51,14 @@ Behave<sup>7</sup> continues to be actively developed as we continue to add both
 
 5. <b>Is there any documentation?</b><br> Updated documentation is currently under development. Other pages in this wiki provide additional information.
 
-6. <b>Who do I contact for help?</b><br> The first level of technical support is provided through your local support channels, particularly with respect to local parameters for use in fire behavior modeling and the analyses used most often.<br> Primary user support for Behave7 installation and use is provided by the <b>Interagency Incident Applications HelpDesk</b>: ([https://iiahelpdesk.nwcg.gov/](https://iiahelpdesk.nwcg.gov/)).<br>
+6. <b>Who do I contact for help?</b><br> The first level of technical support is provided through your local support channels, particularly with respect to local parameters for use in fire behavior modeling and the analyses used most often.<br> Primary user support for Behave7 installation and use is provided by the <b>Interagency Incident Applications HelpDesk</b>: ([https://iiahelpdesk.nwcg.gov/](https://iiahelpdesk.nwcg.gov/)). The HelpDesk is available for help with software issues only and cannot answer fire behavior questions.<br>
+If you cannot get help locally or through the HelpDesk, contact Faith Ann Heinsch, ([faith.heinsch@usda.gov](mailto:faith.heinsch@usda.gov)) or LaWen Hollingsworth ([lawen.t.hollingsworth@usda.gov](mailto:lawen.t.hollingsworth@usda.gov)).<br>
+
+7. <b>Are there any training materials available?</b><br>
+There are two online courses that provide introductory training designed for S-490. They vare located in the Wildland Fire Learning Portal. You must create an account to access these courses.
+   * [Behave v7 Surface and Crown Fire](https://www.wildlandfirelearningportal.net/enrol/index.php?id=4142): This initial course in the series includes information about using Behave7 to calculate basic surface and crown fire behavior, including inputs, outputs, and available modeling options.
+   * [Behave v7 Prescribed Fire](https://www.wildlandfirelearningportal.net/enrol/index.php?id=4143): This course adds additional information specific to modeling crown fire behavior, including model requirements as well as assumptions and limitations.
+
 
 
    
