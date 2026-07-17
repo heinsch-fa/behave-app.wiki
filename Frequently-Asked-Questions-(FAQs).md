@@ -1,4 +1,3 @@
-# Frequently Asked Questions (FAQs)
 ## Behave version 7.1
 
 ### Introduction
