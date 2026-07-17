@@ -55,9 +55,9 @@ Behave<sup>7</sup> continues to be actively developed as we continue to add both
 If you cannot get help locally or through the HelpDesk, contact Faith Ann Heinsch, ([faith.heinsch@usda.gov](mailto:faith.heinsch@usda.gov)) or LaWen Hollingsworth ([lawen.t.hollingsworth@usda.gov](mailto:lawen.t.hollingsworth@usda.gov)).<br>
 
 7. <b>Are there any training materials available?</b><br>
-There are two online courses that provide introductory training designed for S-490. They vare located in the Wildland Fire Learning Portal. You must create an account to access these courses.
-   * [Behave v7 Surface and Crown Fire](https://www.wildlandfirelearningportal.net/enrol/index.php?id=4142): This initial course in the series includes information about using Behave7 to calculate basic surface and crown fire behavior, including inputs, outputs, and available modeling options.
-   * [Behave v7 Prescribed Fire](https://www.wildlandfirelearningportal.net/enrol/index.php?id=4143): This course adds additional information specific to modeling crown fire behavior, including model requirements as well as assumptions and limitations.
+There are two online courses that provide introductory training designed for S-490. They vare located in the Wildland Fire Learning Portal. You must create an account to access these courses.<br>
+   * [Behave v7 Surface and Crown Fire](https://www.wildlandfirelearningportal.net/enrol/index.php?id=4142): This initial course in the series includes information about using Behave7 to calculate basic surface and crown fire behavior, including inputs, outputs, and available modeling options.<br>
+   * [Behave v7 Prescribed Fire](https://www.wildlandfirelearningportal.net/enrol/index.php?id=4143): This course adds additional information specific to modeling fire behavior for prescribed fire planning, including containment and mortality.<br>
 
 
 
