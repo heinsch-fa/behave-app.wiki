@@ -1,3 +1,5 @@
+<b>Version 7.1</b>
+
 ## Introduction
 We continue to actively develop Behave<sup>7</sup> adding both existing elements from BehavePlus v6 and new capability. This site contains six pages that provide information related to Behave<sup>7</sup>.<br> 
 - [[Frequently Asked Questions (FAQs)]]
