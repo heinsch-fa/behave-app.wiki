@@ -16,11 +16,18 @@ Behave7 continues to be actively developed as we continue to add both existing e
 <ol>
   <li>Status of Behave</li>
     <ol>
-      <li><b><i>What is the latest version of Behave<sup>7</sup>?</i></b>
-        The latest official version of Behave is version 7.1.4, released on 01 April 2026. The latest version can always be downloaded from <a href="https://github.com/firelab/behave-app/releases/latest">Latest Release</a>.
+      <li><b><i>What is the current version of Behave<sup>7</sup>?</i></b> The latest official version of Behave is version 7.1.4, released on 01 April 2026. The latest version can always be downloaded from <a href="https://github.com/firelab/behave-app/releases/latest">Latest Release</a>.
       </li>
-        <ul>
-          <li></li>
-        <ul>
+      <li><b>What are the Behave<sup>7</sup> System Requirements? System Requirements are provided with every release. Current requirements are shown in the table below.</li>
     </ol>
+    | Operating System | Windows 10, Windows 11, Mac OS X 10.9+, Linux (Ubuntu 13.04+) |
+    | Additional Software | Java (Oracle’s Java and Amazon Corretto have both been tested.), and an internet browser (It works best in Chrome.) <i><b>Note:</b> The zip file contains all necessary software.</i> |
+    | Memory | 8 Gb, 1 Gb free |
+    | Storage | 400 Mb |
+    | Display | Minimum 1280 x 720 pixels, 264k (16-bit) colors |
+    | Help | No requirements |
+    | License | See License enclosed with every release of the software. |
+    | Postcards | Consider sending a postcard with a picture of your local area to the address listed in What are the Behave license requirements? |
+    | Data Requirements | Behave does not use data input files. Data are entered directly by the user. Runs, including inputs and outputs, can be saved to your computer and later uploaded to Behave. |
+</ol>
 
