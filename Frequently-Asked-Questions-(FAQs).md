@@ -16,11 +16,11 @@ Behave7 continues to be actively developed as we continue to add both existing e
 <ol>
   <li>Status of Behave</li>
     <ol>
-      <li><b><i>What is the latest version of Behave7?</i></b>
+      <li><b><i>What is the latest version of Behave<sup>7</sup>?</i></b>
         The latest official version of Behave is version 7.1.4, released on 01 April 2026. The latest version can always be downloaded from <a href="https://github.com/firelab/behave-app/releases/latest">Latest Release</a>.
       </li>
         <ul>
-          <li></ul>
+          <li></li>
         <ul>
     </ol>
 
