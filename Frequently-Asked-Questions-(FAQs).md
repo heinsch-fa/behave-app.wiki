@@ -15,9 +15,9 @@ Behave<sup>7</sup> continues to be actively developed as we continue to add both
 
 #### Status of Behave
 
-1. <b>What is the current version of Behave<sup>7</sup>?</b> The latest official version of Behave can be identified by visiting <a href="https://github.com/firelab/behave-app/releases/latest">Latest Release</a>.
+1. <b>What is the current version of Behave<sup>7</sup>?</b><br> The latest official version of Behave can be identified by visiting <a href="https://github.com/firelab/behave-app/releases/latest">Latest Release</a>.
 
-2. <b>What are the Behave<sup>7</sup> System Requirements?</b> System Requirements are provided with every release. Current requirements are shown below.
+2. <b>What are the Behave<sup>7</sup> System Requirements?</b><br> System Requirements are provided with every release. Current requirements are shown below.
 
     **Operating System:** Windows 10, Windows 11, Mac OS X 10.9<sup>+</sup>, Linux (Ubuntu 13.04<sup>+</sup>)<br>
     **Additional Software:** Java (Oracle’s Java and Amazon Corretto have both been tested.), and an internet browser (It works best in Chrome. <i><b>Note:</b> The zip file contains all necessary software needed to run Behave<sup>7</sup> on Windows.</i><br>
@@ -50,3 +50,7 @@ Behave<sup>7</sup> continues to be actively developed as we continue to add both
    Development and release of Behave7 would not be possible without the support of the many scientists and professionals of the RMRS Fire, Fuel, and Smoke Sciences Program, including their expertise in the science of fire behavior and creating computer software. In addition, the USFS Chief Information Office’s Cybersecurity Engineering Team played a critical role in approving development [FH1.1]and providing initial approval for the use of Behave<sup>7</sup> by USFS employees.<br>
 
 5. <b>Is there any documentation?</b> Updated documentation is currently under development. Other pages in this wiki provide additional information.
+
+6. <b>Who do I contact for help?</b><br>
+   The first level of technical support is provided through your local support channels, particularly with respect to local parameters for use in fire behavior modeling and the analyses used most often.<br>
+   
