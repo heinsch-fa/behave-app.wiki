@@ -13,11 +13,11 @@ Behave7 continues to be actively developed as we continue to add both existing e
 ### 2. Questions
 <i><b>Note:</b> The use of trade or firm names in this page is for reader information and does not imply endorsement by the U.S. Department of Agriculture of any product or service.</i>
 
-a. Status of Behave
+  a. Status of Behave
 
-i. <b><i>What is the current version of Behave<sup>7</sup>?</i></b> The latest official version of Behave is version 7.1.4, released on 01 April 2026. The latest version can always be downloaded from <a href="https://github.com/firelab/behave-app/releases/latest">Latest Release</a>.
+    i. <b><i>What is the current version of Behave<sup>7</sup>?</i></b> The latest official version of Behave is version 7.1.4, released on 01 April 2026. The latest version can always be downloaded from <a href="https://github.com/firelab/behave-app/releases/latest">Latest Release</a>.
 
-ii. <b>What are the Behave<sup>7</sup> System Requirements? System Requirements are provided with every release. Current requirements are shown in the table below.
+    ii. <b>What are the Behave<sup>7</sup> System Requirements? System Requirements are provided with every release. Current requirements are shown in the table below.
 
       | Item | Requirements |
       | --- | --- |
@@ -31,5 +31,5 @@ ii. <b>What are the Behave<sup>7</sup> System Requirements? System Requirements 
       | Postcards | Consider sending a postcard with a picture of your local area to the address listed in What are the Behave license requirements? |
       | Data Requirements | Users enter values manually. Runs can be saved later imported to Behave. |
 
-iii. <b> How do I make sure I have the most recent version of Behave7?</b> You can compare the version number to the <a href="https://github.com/firelab/behave-app/releases/latest">Latest Release</a>.
+    iii. <b> How do I make sure I have the most recent version of Behave7?</b> You can compare the version number to the <a href="https://github.com/firelab/behave-app/releases/latest">Latest Release</a>.
 
