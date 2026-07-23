@@ -3,16 +3,21 @@ Behave version 7 contains a completely new interface and includes many elements 
 
 Behave<sup>7</sup> is a self-contained universal Java-based file (JAR file) that is not “installed” in the typical sense. It runs on <b>Windows</b>, <b>macOS</b>, and <b>Linux</b>. See the <u><i>Release Notice</i></u> for complete software requirements. The Behave Fire Modeling System version 7 (Behave7) is been approved for use by all federal land management agencies. As an agency employee, let us know if you have any issues installing it on your computer. We will work with the appropriate oversight group to get it approved.
 
-<b>USDA Forest Service</b>: Download the latest Windows version from the Software Center.
+## Agency Support
+### US Department of Agriculture
+#### USDA Forest Service
+    Download the latest Windows version from the Software Center.
 
-<i><b>Note:</b> As the US Department of Interior consolidates individual agency computing and software, we will work through the necessary approval process for support. Please be patient as we do this.</i>
-
-<b>BLM</b>: Download the latest Windows version from the Software Center.
-There are two installation options: ZIP File (Windows) and JAR File (Windows, macOS, and Linux). 
-a.	ZIP FILE (WINDOWS)
+### Department of Interior
+<i><b>Note:</b> As the US Department of Interior consolidates individual agency CIOs into a single OCIO, we will work through the necessary approval process for support. Please be patient as we do this.</i>
+These instructions worked as of 22 July 2026. Contact us if these instructions no longer work.
+#### BLM
+    Download the latest Windows version from the Software Center.
+    There are two installation options: ZIP File (Windows) and JAR File (Windows, macOS, and Linux). 
+##### ZIP FILE (WINDOWS)
 The ZIP file includes the following required components; users do not need to install additional software for it to run.
-i.	Executable file: The executable file is a self-contained Java-based (universal JAR) file that contains the code and information necessary to run Behave7.
-ii.	OpenJDK (Amazon Corretto): OpenJDK, an open-source implementation of the Java Platform, is the engine that runs Behave7. Corretto is Amazon’s version of OpenJDK.
+1. Executable file: The executable file is a self-contained Java-based (universal JAR) file that contains the code and information necessary to run Behave7.
+2. OpenJDK (Amazon Corretto https://aws.amazon.com/corretto/): OpenJDK, an open-source implementation of the Java Platform, is the engine that runs Behave7. Corretto is Amazon’s version of OpenJDK.
 iii.	Interface: A Chromium window is used both as an interface and to perform all calculations within the program. This window opens separately from all internet browsers and cannot connect to the internet.
 b.	JAR FILE (WINDOWS, MACOS, AND LINUX)
 The JAR file includes only the executable file. Users must install Java or Amazon Corretto on their computer separately to run the program. While the program opens in your default browser window, it is unable to  connect to the internet.
