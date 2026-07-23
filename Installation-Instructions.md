@@ -1,7 +1,5 @@
-### Introduction
-
-1.	Introduction
-Behave version 7 contains a completely new interface and includes many elements from BehavePlus version 6. We are actively developing Behave<sup>7</sup> to add existing BehavePlus v6 and new elements.
+## Introduction
+Behave version 7 contains a completely new interface and includes many elements from BehavePlus version 6. We are actively developing Behave<sup>7</sup> to add existing BehavePlus v6 and new elements. Because of the many changes, there is a new method for installing Behave<sup>7</sup> on your computer. In addition, Behave<sup>7</sup> is <u><b>not</b></u> backwards compatible, meaning that you cannot upload runs created in BehavePlus version 6 into Behave<sup>7</sup>.
 
 Behave<sup>7</sup> is a self-contained universal Java-based file (JAR file) that is not “installed” in the typical sense. It runs on <b>Windows</b>, <b>macOS</b>, and <b>Linux</b>. See the <u><i>Release Notice</i></u> for complete software requirements. The Behave Fire Modeling System version 7 (Behave7) is been approved for use by all federal land management agencies. As an agency employee, let us know if you have any issues installing it on your computer. We will work with the appropriate oversight group to get it approved.
 
