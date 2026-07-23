@@ -13,7 +13,8 @@ A zip file is available in the Software Center. It will automatically be install
 
 ### Department of Interior
 <i><b>Note 1:</b>As the US Department of Interior consolidates individual agency CIOs into a single OCIO, we will work through the necessary approval process for support. Please be patient as we do so.</i>
-<i><b>Note 1:</b>The instructions for each agency below worked as of 22 July 2026. Contact us if these instructions no longer work.</i>
+
+<i><b>Note 2:</b>The instructions for each agency below worked as of 22 July 2026. Contact us if these instructions no longer work.</i>
 #### BLM
 Download the latest Windows version from the Software Center.
 There are two installation options: ZIP File (Windows) and JAR File (Windows, macOS, and Linux). See information below about the difference in the two files.
