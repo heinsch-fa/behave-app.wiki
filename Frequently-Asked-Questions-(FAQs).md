@@ -15,7 +15,7 @@ The [Behave website](https://www.frames.gov/behave/home) contains additional inf
 
 #### Status of Behave
 
-1. <b>What is the current version of Behave<sup>7</sup>?</b><br> The latest official version of Behave can be identified by visiting the [Latest Release](a href="https://github.com/firelab/behave-app/releases/latest) page.<br>
+1. <b>What is the current version of Behave<sup>7</sup>?</b><br> The latest official version of Behave can be identified by visiting the [Latest Release](https://github.com/firelab/behave-app/releases/latest) page.<br>
 
 2. <b>What are the Behave<sup>7</sup> System Requirements?</b><br> System Requirements are provided with every release. Current requirements are shown below.<br>
 
@@ -25,13 +25,13 @@ The [Behave website](https://www.frames.gov/behave/home) contains additional inf
     **Storage:** 400 Mb<br>
     **Display:** Minimum 1280 x 720 pixels, 264k (16-bit) colors<br>
     **Help:** No requirements<br>
-    **License:** See [Latest Release](a href="https://github.com/firelab/behave-app/releases/latest) enclosed with every release of the software.<br>
+    **License:** See [Latest Release](https://github.com/firelab/behave-app/releases/latest) enclosed with every release of the software.<br>
      **Postcards:** Consider sending a postcard with a picture of your local area to the address listed in What are the Behave license requirements?<br>
     **Data Requirements:** Users enter values manually. Runs can be saved later imported to Behave.<br>
 
-3. <b>How do I make sure I have the most recent version of Behave<sup>7</sup>?</b><br> You can compare the version number in the name of the jar or zip file to the [Latest Release](a href="https://github.com/firelab/behave-app/releases/latest).
+3. <b>How do I make sure I have the most recent version of Behave<sup>7</sup>?</b><br> You can compare the version number in the name of the jar or zip file to the [Latest Release](https://github.com/firelab/behave-app/releases/latest).
 
-4. <b>Who develops and maintains Behave<sup>7</sup>?</b><br> The Behave<sup>7</sup> program and supporting materials are being developed through a Research Joint Venture Agreement with the Spatial Informatics Group (SIG).<br>
+4. <b>Who develops and maintains Behave<sup>7</sup>?</b><br> The Behave<sup>7</sup> program and supporting materials are being developed through a Research Joint Venture Agreement between the USFS Fire Modeling Institute and the Spatial Informatics Group (SIG).<br>
 
    <u>Funding for the development has been provided by the following groups.</u><br>
    * USDA Forest Service (USFS), Research and Development, including the following units<br>
@@ -91,9 +91,9 @@ The original publications below describe the origins of the fire characteristics
 
 4. <b>How do I …?</b><br>
    a. <b>How can I capture tables and images to use in documentation?</b><br> The Results of a run can be printed in PDF format and saved to your computer or sent to a printer. You can also capture individual tables and graphs individually. Make sure to include both inputs and outputs in any documentation.<br>
-To capture a single input or output table that can be edited, highlight the elements of the table and copy them and paste them into your document with the formatting. For more information on using Microsoft Word, view the [text](https://support.microsoft.com/en-us/office/copy-and-paste-using-the-office-clipboard-714a72af-1ad4-450f-8708-c2931e73ec8a) or [video](https://support.microsoft.com/en-us/office/video-cut-copy-and-paste-1c696bda-5ea8-435c-9548-f5c59b9e1977) on their website. Use the Microsoft or similar Snipping Tool to capture images of the tables.<br>
+To capture a single input or output table that can be edited, highlight the elements of the table and copy them and paste them into your document with the formatting. For more information on using Microsoft Word, view the [text](https://support.microsoft.com/en-us/office/copy-and-paste-using-the-office-clipboard-714a72af-1ad4-450f-8708-c2931e73ec8a) or [video](https://support.microsoft.com/en-us/office/video-cut-copy-and-paste-1c696bda-5ea8-435c-9548-f5c59b9e1977) on their website. Use the Microsoft or similar Snipping Tool to capture images of the tables.<br><br>
 <div align="center"><img width="695" height="250" alt="image" src="https://github.com/user-attachments/assets/3a97cd04-7f7c-4ff1-bcac-f75b95ae3f44" /></div>
-Images can be copied and pasted directly from Behave7. At the top of each output is a circle containing 3 dots. Click on the circle and select one of the options shown in the image below. For documentation, you will most often choose Save as PNG or Save as SVG. All images related to a single output are saved in a single file.<br>
+<br>Images can be copied and pasted directly from Behave7. At the top of each output is a circle containing 3 dots. Click on the circle and select one of the options shown in the image below. For documentation, you will most often choose Save as PNG or Save as SVG. All images related to a single output are saved in a single file.<br>
 <div align="center"><img width="432" height="401" alt="image" src="https://github.com/user-attachments/assets/54c85004-9717-4da5-84b8-4a43f42bc2f4" /></div>
    b. <b>Why doesn’t ... work?</b><br>
-      1. <b>What happened to the shaded (gray or blue) input fields?</b><br> Inputs such as a specific fuel moisture class that are not needed for the specific outputs and fuel model no longer appear in the inputs.
+      1. <b>What happened to the shaded (gray or blue) input fields?</b><br> Inputs such as a specific fuel moisture class that are not needed for the  specific outputs and fuel model no longer appear in the inputs.
