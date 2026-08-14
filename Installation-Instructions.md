@@ -91,7 +91,7 @@ This wiki contains six pages that provide detailed information related to Behave
 - [[Installation Instructions]]
 - Known Bugs
 - [[License]]
-- Release Notice
+- [[Release Notice]]
 - Summary of Changes
 
 The [Behave website](https://www.frames.gov/behave/home) contains additional information, including videos from past webinars.<br>
