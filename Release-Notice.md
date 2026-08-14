@@ -17,6 +17,8 @@ The latest version of Behave<sup>7</sup> is available at [www.frames.gov/Behave]
 ### Installing and Uninstalling Behave<sup>7<sup>
 See [[Installation Instructions]] for the latest instructions to install Behave<sup>7</sup> on computers for federal and some state agencies, as well as personal computers.
 
+Since Behave<sup>7</sup> is not installed in the traditional way, it is not "uninstalled" like other apps. Move any files you have created to another location if necessary and delete the folder containing the software. 
+
 
 ## Support
 The following sources of technical support and training are available.
