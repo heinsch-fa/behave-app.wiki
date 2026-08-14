@@ -1,6 +1,4 @@
 ## Introduction
-Behave version 7 contains a completely new interface and includes many elements from BehavePlus version 6. We are actively developing Behave<sup>7</sup> to add existing BehavePlus v6 and new elements. Because of the many changes, there is a new method for installing Behave<sup>7</sup> on your computer. In addition, Behave<sup>7</sup> is <u><b>not</b></u> backwards compatible, meaning that you cannot upload runs created in BehavePlus version 6 into Behave<sup>7</sup>.
-
 Behave<sup>7</sup> is a self-contained universal Java-based file (JAR file) that is not “installed” in the typical sense. It runs on <b>Windows</b>, <b>macOS</b>, and <b>Linux</b>. See the <u><i>Release Notice</i></u> for complete software requirements. The Behave Fire Modeling System version 7 (Behave<sup>7</sup>) has been approved for use by all federal land management agencies. As an agency employee, let us know if you have any issues installing it on your computer. We will work with the appropriate oversight group to get it approved.
 
 ## State and local resources
@@ -26,16 +24,16 @@ Download the latest Windows version from the Software Center.
 Download the latest Windows version from the Software Center.
 
 ## Downloading and Installing Behave<sup>7</sup> on Other Computers
-The latest version of Behave<sup>7</sup> is available at [www.frames.gov/Behave](http://www.frames.gov/Behave) under Current Software. Clicking on the link opens the GitHub Behave Repository. Scroll to the bottom of the page to the four files. Save either the ZIP file (e.g., behave7-7.1.0-windows-amd64.zip) or JAR file (e.g., behave-v7.1.4.jar ) to your computer.
+The latest version of Behave<sup>7</sup> is available at [www.frames.gov/Behave](http://www.frames.gov/Behave) under Current Software. Clicking on the link opens the GitHub Behave Repository. Scroll to the bottom of the page to the four files. Save either the [ZIP file](#Installing-the-ZIP-File-(WINDOWS)) (e.g., behave7-7.1.0-windows-amd64.zip) or JAR file (e.g., behave-v7.1.4.jar ) to your computer.
 
 ### Tips for Installation
 - We recommend saving the program file to a consistent location, such as a local workspace (e.g., C:/Workspace) so that it is easy to find.
-- For <b>Mac</b> users, it is recommended to use [Amazon Corretto 17 or higher](https://aws.amazon.com/corretto/). This is a no-cost distribution of the Open Java Development Kit (OpenJDK)
+- For <b>Mac</b> users, we recommend using [Amazon Corretto 17 or higher](https://aws.amazon.com/corretto/). This is a no-cost distribution of the Open Java Development Kit (OpenJDK)
 
 ### Installing the ZIP File (WINDOWS)
-The ZIP file includes the following required components; users do not need to install additional software for it to run.
+Users do not need to install additional software for it to run. The ZIP file includes the following required components.
 - <b>Executable file</b>: The executable file is a self-contained Java-based (universal JAR) file that contains the code and information necessary to run Behave<sup>7</sup>.
-- <b>OpenJDK [Amazon Corretto](https://aws.amazon.com/corretto/)</b>: OpenJDK is an open-source implementation of the Java Platform. This is the engine that runs Behave<sup>7</sup>. Corretto is Amazon’s version of OpenJDK.
+- <b>[Amazon Corretto](https://aws.amazon.com/corretto/)</b> (OpenJDK): OpenJDK  is an open-source implementation of the Java Platform, which is the engine that runs Behave<sup>7</sup>. Corretto is Amazon’s version of OpenJDK.
 - <b>Interface</b>: A Chromium window is used both as the interface and to perform all calculations within the program. This window opens separately from all internet browsers and cannot connect to the internet.
 
 <b>To install the ZIP File (Windows)</b>:
