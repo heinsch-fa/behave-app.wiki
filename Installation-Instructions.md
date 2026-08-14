@@ -55,7 +55,7 @@ The JAR file includes only the executable file. Users must install Java or Amazo
 See Opening Behave<sup>7</sup> for more information.
 
 ## Uninstalling Behave<sup>7</sup>
-Simply delete the folder that contains Behave<sup>7</sup> to remove it from your computer.
+Move any files you have created to another location if necessary and simply delete the folder that contains Behave<sup>7</sup> to remove it from your computer.
 
 ## Support
 The following sources of technical support are available.
