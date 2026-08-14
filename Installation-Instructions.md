@@ -24,7 +24,7 @@ Download the latest Windows version from the Software Center.
 Download the latest Windows version from the Software Center.
 
 ## Downloading and Installing Behave<sup>7</sup> on Other Computers
-The latest version of Behave<sup>7</sup> is available at [www.frames.gov/Behave](http://www.frames.gov/Behave) under Current Software. Clicking on the link opens the GitHub Behave Repository. Scroll to the bottom of the page to the four files. Save either the [ZIP file](#Installing-the-ZIP-File-(WINDOWS)) (e.g., behave7-7.1.0-windows-amd64.zip) or JAR file (e.g., behave-v7.1.4.jar ) to your computer.
+The latest version of Behave<sup>7</sup> is available at [www.frames.gov/Behave](http://www.frames.gov/Behave) under Current Software. Clicking on the link opens the GitHub Behave Repository. Scroll to the bottom of the page to the four files. Save either the [ZIP file](#installing-the-zip-file-windows) (e.g., behave7-7.1.0-windows-amd64.zip) or JAR file (e.g., behave-v7.1.4.jar ) to your computer.
 
 ### Tips for Installation
 - We recommend saving the program file to a consistent location, such as a local workspace (e.g., C:/Workspace) so that it is easy to find.
