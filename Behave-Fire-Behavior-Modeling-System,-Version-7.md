@@ -6,7 +6,7 @@ We continue to actively develop Behave<sup>7</sup> adding both existing elements
 - [[Installation Instructions]]
 - Known Bugs
 - [[License]]
-- Release Notice
+- [[Release Notice]]
 - Summary of Changes
 
 The [Behave website](https://www.frames.gov/behave/home) contains additional information, including videos from past webinars.<br>
