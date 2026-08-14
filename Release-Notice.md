@@ -12,18 +12,17 @@ xxxxxx
 
 ## Download and Installation
 ### Download
-The latest version of BehaveBehave<sup>7</sup> is available at [www.frames.gov/Behave](http://www.frames.gov/Behave) under Current Software.
+The latest version of Behave<sup>7</sup> is available at [www.frames.gov/Behave](http://www.frames.gov/Behave) under Current Software.
 
-### Installation
-See [[Installation Instructions]] for the latest instructions for federal agencies, some state agencies, and personal computers.
+### Installing and Uninstalling Behave<sup>7<sup>
+See [[Installation Instructions]] for the latest instructions to install Behave<sup>7</sup> on computers for federal and some state agencies, as well as personal computers.
 
-### Uninstalling Behave<sup>7</sup>
-You do not uninstall this software. Delete the folder (Windows) or JAR file (macOS/Linux) to remove Behave<sup>7</sup> from your computer.
 
 ## Support
 The following sources of technical support and training are available.
-### Local Support: The first level of technical support, particularly in the use of Behave7 in fire management, is provided through your local support channels
-#### Development Support: 
+- The first level of technical support is provided through your local support channels, particularly with respect to local parameters for use in fire behavior modeling and the analyses used most often.<br>
+- Primary user support for Behave7 installation and use is provided by the <b>Interagency Incident Applications HelpDesk</b>: ([https://iiahelpdesk.nwcg.gov/](https://iiahelpdesk.nwcg.gov/)). The HelpDesk is available for help with software issues only and cannot answer fire behavior questions.<br>
+- If you cannot get help locally or through the HelpDesk, contact Faith Ann Heinsch, ([faith.heinsch@usda.gov](mailto:faith.heinsch@usda.gov)) or LaWen Hollingsworth ([lawen.t.hollingsworth@usda.gov](mailto:lawen.t.hollingsworth@usda.gov)).<br>
 
 
 This wiki contains six pages that provide detailed information related to Behave<sup>7</sup>. Click any link to view the page.<br> 
@@ -31,7 +30,7 @@ This wiki contains six pages that provide detailed information related to Behave
 - [[Installation Instructions]]
 - Known Bugs
 - [[License]]
-- [[Release Notice]]
+- Release Notice
 - Summary of Changes
 
 The [Behave website](https://www.frames.gov/behave/home) contains additional information, including videos from past webinars.<br>
