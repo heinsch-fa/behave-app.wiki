@@ -7,9 +7,11 @@ This page contains those questions asked most frequently. If your question is no
 
 #### Status of Behave
 
-##### 1. <b>What is the current version of Behave<sup>7</sup>?</b><br> The latest official version of Behave can be identified by visiting the [Latest Release](https://github.com/firelab/behave-app/releases/latest) page.<br>
+##### 1. <b>What is the current version of Behave<sup>7</sup>?</b>
+The latest official version of Behave can be identified by visiting the [Latest Release](https://github.com/firelab/behave-app/releases/latest) page.<br>
 
-##### 2. <b>What are the Behave<sup>7</sup> System Requirements?</b><br> System Requirements are provided with every release. Current requirements are shown below.<br>
+##### 2. <b>What are the Behave<sup>7</sup> System Requirements?</b>
+System Requirements are provided with every release. Current requirements are shown below.<br>
 
     **Operating System:** Windows 10, Windows 11, Mac OS X 10.9<sup>+</sup>, Linux (Ubuntu 13.04<sup>+</sup>)<br>
     **Additional Software:** Java (Oracle’s Java and Amazon Corretto have both been tested.), and an internet browser (It works best in Chrome. <i><b>Note:</b> The zip file contains all necessary software needed to run Behave<sup>7</sup> on Windows.</i><br>
@@ -21,9 +23,11 @@ This page contains those questions asked most frequently. If your question is no
      **Postcards:** Consider sending a postcard with a picture of your local area to the address listed in What are the Behave license requirements?<br>
     **Data Requirements:** Users enter values manually. Runs can be saved later imported to Behave.<br>
 
-##### 3. <b>How do I make sure I have the most recent version of Behave<sup>7</sup>?</b><br> You can compare the version number in the name of the jar or zip file to the [Latest Release](https://github.com/firelab/behave-app/releases/latest).
+##### 3. <b>How do I make sure I have the most recent version of Behave<sup>7</sup>?</b>
+You can compare the version number in the name of the jar or zip file to the [Latest Release](https://github.com/firelab/behave-app/releases/latest).
 
-##### 4. <b>Who develops and maintains Behave<sup>7</sup>?</b><br> The Behave<sup>7</sup> program and supporting materials are being developed through a Research Joint Venture Agreement between the USFS Fire Modeling Institute and the Spatial Informatics Group (SIG).<br>
+##### 4. <b>Who develops and maintains Behave<sup>7</sup>?</b>
+The Behave<sup>7</sup> program and supporting materials are being developed through a Research Joint Venture Agreement between the USFS Fire Modeling Institute and the Spatial Informatics Group (SIG).<br>
 
    <u>Funding for the development has been provided by the following groups.</u><br>
    * USDA Forest Service (USFS), Research and Development, including the following units<br>
@@ -41,51 +45,65 @@ This page contains those questions asked most frequently. If your question is no
    * <b>LaWen Hollingsworth</b>, fire behavior specialist, USDA Forest Service, Fire Sciences Lab, Missoula, MT, co-leads the Behave7 update, including system design, documentation, and training.<br>
    Development and release of Behave7 would not be possible without the support of the many scientists and professionals of the RMRS Fire, Fuel, and Smoke Sciences Program, including their expertise in the science of fire behavior and creating computer software. In addition, the USFS Chief Information Office’s Cybersecurity Engineering Team played a critical role in approving development and providing initial approval for the use of Behave<sup>7</sup> by USFS employees.<br>
 
-##### 5. <b>Is there any documentation?</b><br> Updated documentation is currently under development. Other pages in this wiki provide additional information.
+##### 5. <b>Is there any documentation?</b>
+Updated documentation is currently under development. Other pages in this wiki provide additional information.
 
-##### 6. <b>Who do I contact for help?</b><br> The first level of technical support is provided through your local support channels, particularly with respect to local parameters for use in fire behavior modeling and the analyses used most often.<br> Primary user support for Behave7 installation and use is provided by the <b>Interagency Incident Applications HelpDesk</b>: ([https://iiahelpdesk.nwcg.gov/](https://iiahelpdesk.nwcg.gov/)). The HelpDesk is available for help with software issues only and cannot answer fire behavior questions.<br>
+##### 6. <b>Who do I contact for help?</b>
+The first level of technical support is provided through your local support channels, particularly with respect to local parameters for use in fire behavior modeling and the analyses used most often.<br> Primary user support for Behave7 installation and use is provided by the <b>Interagency Incident Applications HelpDesk</b>: ([https://iiahelpdesk.nwcg.gov/](https://iiahelpdesk.nwcg.gov/)). The HelpDesk is available for help with software issues only and cannot answer fire behavior questions.<br>
 If you cannot get help locally or through the HelpDesk, contact Faith Ann Heinsch, ([faith.heinsch@usda.gov](mailto:faith.heinsch@usda.gov)) or LaWen Hollingsworth ([lawen.t.hollingsworth@usda.gov](mailto:lawen.t.hollingsworth@usda.gov)).<br>
 
-##### 7. <b>Are training materials available?</b><br>
+##### 7. <b>Are training materials available?</b>
 There are two online courses that provide introductory training designed for S-490. They vare located in the Wildland Fire Learning Portal. You must create an account to access these courses.<br>
    * [Behave v7 Surface and Crown Fire](https://www.wildlandfirelearningportal.net/enrol/index.php?id=4142): This initial course in the series includes information about using Behave7 to calculate basic surface and crown fire behavior, including inputs, outputs, and available modeling options.<br>
    * [Behave v7 Prescribed Fire](https://www.wildlandfirelearningportal.net/enrol/index.php?id=4143): This course adds additional information specific to modeling fire behavior for prescribed fire planning, including containment and mortality.<br>
 
-##### 8. <b>Are there additional Behave<sup>7</sup> license requirements?</b><br> Consider adding a postcard (or another postcard) to our collection by sending a postcard describing your local area to the Fire Lab at the address below. Pat Andrews began receiving postcards in the early 2000s with the release of BehavePlus. We continue to receive postcards, saving and displaying all the postcards that we receive. If you are in Missoula and would like to see the collection, let us know.<br>
+##### 8. <b>Are there additional Behave<sup>7</sup> license requirements?</b>
+Consider adding a postcard (or another postcard) to our collection by sending a postcard describing your local area to the Fire Lab at the address below. Pat Andrews began receiving postcards in the early 2000s with the release of BehavePlus. We continue to receive postcards, saving and displaying all the postcards that we receive. If you are in Missoula and would like to see the collection, let us know.<br>
 <div align="center">Behave<sup>7</sup> fire modeling system</div>
 <div align="center">USFS, RMRS, Fire Sciences Laboratory</div>
 <div align="center">5775 US Highway 10 W</div>
 <div align="center">Missoula, MT 59808</div>
 
-##### 9. <b>How does the current version of Behave<sup>7</sup> differ from previous versions?</b><br>Each version of Behave includes numerous updates, changes, and modifications as development continues. Updates for the latest release will always be available in the [Summary of Changes](https://www.frames.gov/documents/behave/Behave7_ChangeLog.pdf).<br> A list of all changes from DOS BEHAVE through BehavePlus Versions 1-6 and Behave7 is updated periodically [VersionComparison_DOS_thru_v7](https://www.frames.gov/documents/behave/Behave_VersionCompare_DOS_thru_v7.pdf).
+##### 9. <b>How does the current version of Behave<sup>7</sup> differ from previous versions?</b>
+Each version of Behave includes numerous updates, changes, and modifications as development continues. Updates for the latest release will always be available in the [Summary of Changes](https://www.frames.gov/documents/behave/Behave7_ChangeLog.pdf).<br> A list of all changes from DOS BEHAVE through BehavePlus Versions 1-6 and Behave7 is updated periodically [VersionComparison_DOS_thru_v7](https://www.frames.gov/documents/behave/Behave_VersionCompare_DOS_thru_v7.pdf).
 
 ### Getting and Installing Behave<sup>7</sup>
-##### 1. <b>Where can I get Behave<sup>7</sup>?</b><br> The latest version of the Behave<sup>7</sup> fire modeling system is available for download via a link on the main page of the [Behave<sup>7</sup> website](https://www.frames.gov/behave/home). The source code is available from the [Fire Lab’s GitHub repository](http://github.com/firelab/behave/).
+##### 1. <b>Where can I get Behave<sup>7</sup>?</b>
+The latest version of the Behave<sup>7</sup> fire modeling system is available for download via a link on the main page of the [Behave<sup>7</sup> website](https://www.frames.gov/behave/home). The source code is available from the [Fire Lab’s GitHub repository](http://github.com/firelab/behave/).
 
-##### 2. <b>I am trying to install Behave<sup>7</sup>. I downloaded the jar file. Now what?</b><br> See the [Installation Instructions](https://www.frames.gov/documents/behave/Behave7_InstallationInstructions.pdf) for the latest information.
+##### 2. <b>I am trying to install Behave<sup>7</sup>. I downloaded the jar file. Now what?</b>
+See the [Installation Instructions](https://www.frames.gov/documents/behave/Behave7_InstallationInstructions.pdf) for the latest information.
 
-##### 3. <b>How do I use Runs, Worksheets, Fuel Models, Moisture Scenarios, and Units Sets developed in BehavePlus version 6 with Behave<sup>7</sup>?</b><br> Unfortunately, you cannot use any files created with BehavePlus version 6 or earlier. Behave<sup>7</sup> is not backwards compatible, and you must create new runs. Custom fuel models and moisture scenarios are not yet available in Behave<sup>7</sup>. Once they are included, we will provide information about creating and importing the data files for custom inputs. 
+##### 3. <b>How do I use Runs, Worksheets, Fuel Models, Moisture Scenarios, and Units Sets developed in BehavePlus version 6 with Behave<sup>7</sup>?</b>
+Unfortunately, you cannot use any files created with BehavePlus version 6 or earlier. Behave<sup>7</sup> is not backwards compatible, and you must create new runs. Custom fuel models and moisture scenarios are not yet available in Behave<sup>7</sup>. Once they are included, we will provide information about creating and importing the data files for custom inputs. 
 
-##### 4. <b>How do I know when there is an update?</b><br> Check the Behave<sup>7</sup> website. We are exploring other methods for distributing this information.
+##### 4. <b>How do I know when there is an update?</b>
+Check the Behave<sup>7</sup> website. We are exploring other methods for distributing this information.
 
-##### 5. <b>Why did the installation program fail/stop/hang before it finished?</b><br> See the [Installation Instructions](https://www.frames.gov/documents/behave/Behave7_InstallationInstructions.pdf) and [Known Bugs](https://www.frames.gov/documents/behave/Behave7_KnownBugs.pdf) for tips on installing Behave7. If you continue to have issues, contact the Interagency Incident Applications HelpDesk (see Who do I contact for help?).
+##### 5. <b>Why did the installation program fail/stop/hang before it finished?</b>
+See the [Installation Instructions](https://www.frames.gov/documents/behave/Behave7_InstallationInstructions.pdf) and [Known Bugs](https://www.frames.gov/documents/behave/Behave7_KnownBugs.pdf) for tips on installing Behave7. If you continue to have issues, contact the Interagency Incident Applications HelpDesk (see Who do I contact for help?).
 
 ### Fire Characteristics Chart<br>
-##### 1. <b>What is the relationship between Behave<sup>7</sup> and the Fire Characteristics Chart program?</b><br> The Fire Characteristics Chart program supplements Behave<sup>7</sup> and allows you to plot calculated or observed surface or crown fire. This option was removed from BehavePlus version 6 because an improved stand-alone program is available. Only heading and backing fire behavior can be added to the chart. The relationship between rate of spread, heat per unit area, and flame length described by [Andrews and Rothermel (1982)](https://research.fs.usda.gov/treesearch/22647) is not valid for any other direction of fire spread.
-##### 2. <b>How can I learn more about the Fire Characteristic Charts program?</b><br> The program’s Help System includes information on using the program. There are two publications related to the Fire Characteristics Chart program. Both are available from TreeSearch, the USFS free, full-text catalog of publications by Research and Development scientists and professionals.<br>
+##### 1. <b>What is the relationship between Behave<sup>7</sup> and the Fire Characteristics Chart program?</b>
+The Fire Characteristics Chart program supplements Behave<sup>7</sup> and allows you to plot calculated or observed surface or crown fire. This option was removed from BehavePlus version 6 because an improved stand-alone program is available. Only heading and backing fire behavior can be added to the chart. The relationship between rate of spread, heat per unit area, and flame length described by [Andrews and Rothermel (1982)](https://research.fs.usda.gov/treesearch/22647) is not valid for any other direction of fire spread.
+##### 2. <b>How can I learn more about the Fire Characteristic Charts program?</b>
+The program’s Help System includes information on using the program. There are two publications related to the Fire Characteristics Chart program. Both are available from TreeSearch, the USFS free, full-text catalog of publications by Research and Development scientists and professionals.<br>
    a. Fire Behavior: How to generate and interpret fire characteristics charts for surface and crown fire behavior ([Andrews and others, 2011](https://research.fs.usda.gov/treesearch/37380)) describes application, operation, and the mathematics of the fire behavior fire characteristics chart.<br>
    b. Fire Danger: How to generate and interpret fire characteristics charts for the U.S. fire danger rating system ([Heinsch and others, 2017](https://research.fs.usda.gov/treesearch/54597)) describes similar topics for fire danger rating.<br>
 The original publications below describe the origins of the fire characteristics charts for surface and crown fire behavior.
    c. Fire Behavior: Charts for interpreting wildland fire behavior characteristics ([Andrews and Rothermel, 1982](https://research.fs.usda.gov/treesearch/22647)) includes the original fire characteristics chart for surface fire and fire danger.<br>
    d. Fire Danger: Predicting behavior and size of crown fires in the northern Rocky Mountains ([Rothermel, 1991](https://research.fs.usda.gov/treesearch/26696)) includes the original fire characteristics chart for crown fire.<br>
 
-##### 3. <b>How do I get values calculated in Behave<sup>7</sup> into the Fire Characteristics Chart program?</b><br> Values calculated in Behave<sup>7</sup> are entered manually into the Fire Characteristics Chart program. Users can also enter observed fire behavior values or values from other fire behavior software. If there are a lot of values, export the results of a run using a CSV file. There are tips in the Fire Characteristics Chart help documentation to select the relevant outputs and import them into the program. We plan to incorporate the Fire Characteristics Chart for Fire Behavior into Behave<sup>7</sup> at some point in the future.<br>
+##### 3. <b>How do I get values calculated in Behave<sup>7</sup> into the Fire Characteristics Chart program?</b>
+Values calculated in Behave<sup>7</sup> are entered manually into the Fire Characteristics Chart program. Users can also enter observed fire behavior values or values from other fire behavior software. If there are a lot of values, export the results of a run using a CSV file. There are tips in the Fire Characteristics Chart help documentation to select the relevant outputs and import them into the program. We plan to incorporate the Fire Characteristics Chart for Fire Behavior into Behave<sup>7</sup> at some point in the future.<br>
 
 ##### 4. <b>How do I …?</b><br>
-   a. <b>How can I capture tables and images to use in documentation?</b><br> The Results of a run can be printed in PDF format and saved to your computer or sent to a printer. You can also capture individual tables and graphs individually. Make sure to include both inputs and outputs in any documentation.<br>
+   a. <b>How can I capture tables and images to use in documentation?</b>
+The Results of a run can be printed in PDF format and saved to your computer or sent to a printer. You can also capture individual tables and graphs individually. Make sure to include both inputs and outputs in any documentation.<br>
 To capture a single input or output table that can be edited, highlight the elements of the table and copy them and paste them into your document with the formatting. For more information on using Microsoft Word, view the [text](https://support.microsoft.com/en-us/office/copy-and-paste-using-the-office-clipboard-714a72af-1ad4-450f-8708-c2931e73ec8a) or [video](https://support.microsoft.com/en-us/office/video-cut-copy-and-paste-1c696bda-5ea8-435c-9548-f5c59b9e1977) on their website. Use the Microsoft or similar Snipping Tool to capture images of the tables.<br><br>
 <div align="center"><img width="695" height="250" alt="image" src="https://github.com/user-attachments/assets/3a97cd04-7f7c-4ff1-bcac-f75b95ae3f44" /></div>
-<br>Images can be copied and pasted directly from Behave7. At the top of each output is a circle containing 3 dots. Click on the circle and select one of the options shown in the image below. For documentation, you will most often choose Save as PNG or Save as SVG. All images related to a single output are saved in a single file.<br>
-<div align="center"><img width="432" height="401" alt="image" src="https://github.com/user-attachments/assets/54c85004-9717-4da5-84b8-4a43f42bc2f4" /></div>
+<br>Images can be copied and pasted directly from Behave7. At the top of each output is a circle containing 3 dots. Click on the circle and select one of the options shown in the image below. For documentation, you will most often choose Save as PNG or Save as SVG. All images related to a single output are saved in a single file.<br><br>
+<div align="center"><img width="432" height="401" alt="image" src="https://github.com/user-attachments/assets/54c85004-9717-4da5-84b8-4a43f42bc2f4" /></div><br><br>
    b. <b>Why doesn’t ... work?</b><br>
-      1. <b>What happened to the shaded (gray or blue) input fields?</b><br> Inputs such as a specific fuel moisture class that are not needed for the  specific outputs and fuel model no longer appear in the inputs.
+      1. <b>What happened to the shaded (gray or blue) input fields?</b>
+Inputs such as a specific fuel moisture class that are not needed for the  specific outputs and fuel model no longer appear in the inputs.
