@@ -10,7 +10,7 @@ This page contains those questions asked most frequently. If your question is no
 ##### 1. What is the current version of Behave<sup>7</sup>?
 The latest official version of Behave can be identified by visiting the [Latest Release](https://github.com/firelab/behave-app/releases/latest) page. <i><b>Note:</b> To open the website in a new window, click <b>Ctrl</b> and then the link.</i><br>
 
-<p align="center"><img width="720" height="441" alt="Github_LatestRelease_Version_Comparison" src="https://github.com/user-attachments/assets/f7c96898-9be4-43e8-9251-5b5a1fab2726" /></p>
+<p align="center"><img width="600" height="368" alt="Identifying the latest release number" src="https://github.com/user-attachments/assets/f7c96898-9be4-43e8-9251-5b5a1fab2726" /></p>
 
 ##### 2. What are the Behave<sup>7</sup> System Requirements?
 System Requirements are provided with every release. Current requirements are shown below.<br>
