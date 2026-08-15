@@ -1,1 +1,2 @@
-Changes to the current release of Behave<sup>7</sup> are provided below. A full list of changes from the DOS version through the current version can be found in the <b>Summary of Changes</b> page.
+Changes associated with the most current release of Behave<sup>7</sup> are listed on the <b>Release</b> page and below. A complete list of changes from the DOS version through the current version are available on the <b>Summary of Changes</b> page.
+
