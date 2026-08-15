@@ -1,5 +1,7 @@
 ## Introduction
-Behave<sup>7</sup> is a self-contained universal Java-based file (JAR file) that is not “installed” in the typical sense. It runs on <b>Windows</b>, <b>macOS</b>, and <b>Linux</b>. See the <u><i>Release Notice</i></u> for complete software requirements. The Behave Fire Modeling System version 7 (Behave<sup>7</sup>) has been approved for use by all federal land management agencies. As an agency employee, let us know if you have any issues installing it on your computer. We will work with the appropriate oversight group to get it approved.
+The Behave Fire Modeling System version 7 (Behave<sup>7</sup>) runs on <b>Windows</b>, <b>macOS</b>, and <b>Linux</b>. See the [[Release Notice]] for complete software requirements. Behave<sup>7</sup> is a self-contained universal Java-based file (JAR file) that is not “installed” in the traditional sense. See [Downloading and Installing Behave<sup>7</sup> on Other Computers](#downloading-and-installing-behave7-on-other-computers) for more information.
+
+Behave<sup>7</sup> has been approved for use by all federal land management agencies. As an agency employee, let us know if you have any issues installing it on your computer. We will work with the appropriate oversight group to get it approved.
 
 ## State and Local Resources
 Work with your IT departments to install Behave<sup>7</sup> on your computer. They can contact us if they have questions about the software itself.
@@ -40,7 +42,7 @@ Users do not need to install additional software for it to run. The ZIP file inc
 1. Save the ZIP file (e.g., behave7.1.4-windows-amd64.zip) to your computer
 2. Unzip the folder to extract the files, and the program is ready for use. 
 
-### Installing the JAR FILE (WINDOWS, MACOS, AND LINUX)
+### Installing the JAR FILE (WINDOWS, macOS, AND LINUX)
 The JAR file includes only the executable file. Users must install Java or Amazon Corretto on their computer separately to run the program. While the program opens in your default browser window, it is unable to  connect to the internet.
 
 <b> To install the JAR File (Windows, macOS, and Linux) </b>
