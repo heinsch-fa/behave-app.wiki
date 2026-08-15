@@ -4,7 +4,7 @@ The Behave Fire Modeling System version 7 (Behave<sup>7</sup>) runs on <b>Window
 Behave<sup>7</sup> has been approved for use by all federal land management agencies. As an agency employee, let us know if you have any issues installing it on your computer. We will work with the appropriate oversight group to get it approved.
 
 ## State and Local Resources
-Work with your IT departments to install Behave<sup>7</sup> on your computer. They can contact us if they have questions about the software itself.
+Work with your IT departments to install Behave<sup>7</sup> on your computer. They can contact [the project co-leads](Frequently Asked Questions (FAQs)#6-who-do-i-contact-for-help) if they have questions about the software itself.
 
 ## Federal Agencies
 ### US Department of Agriculture
