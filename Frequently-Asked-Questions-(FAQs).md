@@ -109,6 +109,6 @@ To capture a single input or output table that can be edited, highlight the elem
 <div align="center"><img width="695" height="250" alt="image" src="https://github.com/user-attachments/assets/3a97cd04-7f7c-4ff1-bcac-f75b95ae3f44" /></div>
 <br>Images can be copied and pasted directly from Behave7. At the top of each output is a circle containing 3 dots. Click on the circle and select one of the options shown in the image below. For documentation, you will most often choose Save as PNG or Save as SVG. All images related to a single output are saved in a single file.<br><br>
 <div align="center"><img width="432" height="401" alt="image" src="https://github.com/user-attachments/assets/54c85004-9717-4da5-84b8-4a43f42bc2f4" /></div><br><br>
-### 19. <b>Why doesn’t ... work?</b><br>
-      19. <b>What happened to the shaded (gray or blue) input fields?</b>
+### <b>Why doesn’t ... work?</b><br>
+##### 19. <b>What happened to the shaded (gray or blue) input fields?</b>
 Inputs such as a specific fuel moisture class that are not needed for the  specific outputs and fuel model no longer appear in the inputs.
