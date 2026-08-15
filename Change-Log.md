@@ -1,0 +1,1 @@
+Changes to the current release of Behave<sup>7</sup> are provided below. A full list of changes from the DOS version through the current version can be found in the <b>Summary of Changes</b> page.
