@@ -72,26 +72,26 @@ Consider adding a postcard (or another postcard) to our collection by sending a 
 Each version of Behave includes numerous updates, changes, and modifications as development continues. Updates for the latest release will always be available on the [Latest Release](https://github.com/firelab/behave-app/releases/latest) page as well as in the [Summary of Changes](https://www.frames.gov/documents/behave/Behave7_ChangeLog.pdf).<br> A list of all changes from DOS BEHAVE through BehavePlus Versions 1-6 and Behave7 is updated periodically [VersionComparison_DOS_thru_v7](https://www.frames.gov/documents/behave/Behave_VersionCompare_DOS_thru_v7.pdf).
 
 ### Getting and Installing Behave<sup>7</sup>
-##### 1. Where can I get Behave<sup>7</sup>?
+##### 10. Where can I get Behave<sup>7</sup>?
 The latest version of the Behave<sup>7</sup> fire modeling system is available for download via a link on the main page of the [Behave<sup>7</sup> website](https://www.frames.gov/behave/home). The source code is available from the [Fire Lab’s GitHub repository](http://github.com/firelab/behave/).
 
-##### 2. I am trying to install Behave<sup>7</sup>. I downloaded the jar file. Now what?
+##### 11 I am trying to install Behave<sup>7</sup>. I downloaded the jar file. Now what?
 See the [Installation Instructions](https://www.frames.gov/documents/behave/Behave7_InstallationInstructions.pdf) for the latest information.
 
-##### 3. How do I use Runs, Worksheets, Fuel Models, Moisture Scenarios, and Units Sets developed in BehavePlus version 6 with Behave<sup>7</sup>?
+##### 12. How do I use Runs, Worksheets, Fuel Models, Moisture Scenarios, and Units Sets developed in BehavePlus version 6 with Behave<sup>7</sup>?
 Unfortunately, you cannot use any files created with BehavePlus version 6 or earlier. Behave<sup>7</sup> is not backwards compatible, and you must create new runs. Custom fuel models and moisture scenarios are not yet available in Behave<sup>7</sup>. Once they are included, we will provide information about creating and importing the data files for custom inputs. 
 
-##### 4. How do I know when there is an update?
+##### 13. How do I know when there is an update?
 Check the Behave<sup>7</sup> website. We are exploring other methods for distributing this information.
 
-##### 5. Why did the installation program fail/stop/hang before it finished?
+##### 14. Why did the installation program fail/stop/hang before it finished?
 See the [Installation Instructions](https://www.frames.gov/documents/behave/Behave7_InstallationInstructions.pdf) and [Known Bugs](https://www.frames.gov/documents/behave/Behave7_KnownBugs.pdf) for tips on installing Behave7. If you continue to have issues, contact the Interagency Incident Applications HelpDesk (see Who do I contact for help?).
 
 ### Fire Characteristics Chart
-##### 1. What is the relationship between Behave<sup>7</sup> and the Fire Characteristics Chart program?
+##### 15. What is the relationship between Behave<sup>7</sup> and the Fire Characteristics Chart program?
 The Fire Characteristics Chart program supplements Behave<sup>7</sup> and allows you to plot calculated or observed surface or crown fire. This option was removed from BehavePlus version 6 because an improved stand-alone program is available. Only heading and backing fire behavior can be added to the chart. The relationship between rate of spread, heat per unit area, and flame length described by [Andrews and Rothermel (1982)](https://research.fs.usda.gov/treesearch/22647) is not valid for any other direction of fire spread.
 
-##### 2. How can I learn more about the Fire Characteristic Charts program?
+##### 16. How can I learn more about the Fire Characteristic Charts program?
 The program’s Help System includes information on using the program. There are two publications related to the Fire Characteristics Chart program. Both are available from TreeSearch, the USFS free, full-text catalog of publications by Research and Development scientists and professionals.<br>
    a. <b>Fire Behavior:</b> How to generate and interpret fire characteristics charts for surface and crown fire behavior ([Andrews and others, 2011](https://research.fs.usda.gov/treesearch/37380)) describes application, operation, and the mathematics of the fire behavior fire characteristics chart.<br>
    b. <b>Fire Behavior:</b> Charts for interpreting wildland fire behavior characteristics ([Andrews and Rothermel, 1982](https://research.fs.usda.gov/treesearch/22647)) includes the original fire characteristics chart for surface fire and fire danger.<br>
@@ -99,16 +99,16 @@ The program’s Help System includes information on using the program. There are
 The original publications below describe the origins of the fire characteristics charts for surface and crown fire behavior.
    d. <b>Fire Danger:</b> Predicting behavior and size of crown fires in the northern Rocky Mountains ([Rothermel, 1991](https://research.fs.usda.gov/treesearch/26696)) includes the original fire characteristics chart for crown fire.<br>
 
-##### 3. How do I get values calculated in Behave<sup>7</sup> into the Fire Characteristics Chart program?
+##### 17. How do I get values calculated in Behave<sup>7</sup> into the Fire Characteristics Chart program?
 Values calculated in Behave<sup>7</sup> are entered manually into the Fire Characteristics Chart program. Users can also enter observed fire behavior values or values from other fire behavior software. If there are a lot of values, export the results of a run using a CSV file. There are tips in the Fire Characteristics Chart help documentation to select the relevant outputs and import them into the program. We plan to incorporate the Fire Characteristics Chart for Fire Behavior into Behave<sup>7</sup> at some point in the future.<br>
 
-##### 4. How do I …?</b>
-   a. <b>How can I capture tables and images to use in documentation?</b>
+### How do I …?</b>
+##### 18. <b>How can I capture tables and images to use in documentation?</b>
 The Results of a run can be printed in PDF format and saved to your computer or sent to a printer. You can also capture individual tables and graphs individually. Make sure to include both inputs and outputs in any documentation.<br>
 To capture a single input or output table that can be edited, highlight the elements of the table and copy them and paste them into your document with the formatting. For more information on using Microsoft Word, view the [text](https://support.microsoft.com/en-us/office/copy-and-paste-using-the-office-clipboard-714a72af-1ad4-450f-8708-c2931e73ec8a) or [video](https://support.microsoft.com/en-us/office/video-cut-copy-and-paste-1c696bda-5ea8-435c-9548-f5c59b9e1977) on their website. Use the Microsoft or similar Snipping Tool to capture images of the tables.<br><br>
 <div align="center"><img width="695" height="250" alt="image" src="https://github.com/user-attachments/assets/3a97cd04-7f7c-4ff1-bcac-f75b95ae3f44" /></div>
 <br>Images can be copied and pasted directly from Behave7. At the top of each output is a circle containing 3 dots. Click on the circle and select one of the options shown in the image below. For documentation, you will most often choose Save as PNG or Save as SVG. All images related to a single output are saved in a single file.<br><br>
 <div align="center"><img width="432" height="401" alt="image" src="https://github.com/user-attachments/assets/54c85004-9717-4da5-84b8-4a43f42bc2f4" /></div><br><br>
-   b. <b>Why doesn’t ... work?</b><br>
-      1. <b>What happened to the shaded (gray or blue) input fields?</b>
+### 19. <b>Why doesn’t ... work?</b><br>
+      19. <b>What happened to the shaded (gray or blue) input fields?</b>
 Inputs such as a specific fuel moisture class that are not needed for the  specific outputs and fuel model no longer appear in the inputs.
