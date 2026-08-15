@@ -4,6 +4,6 @@ Behave<sup>7</sup> is flexible, producing tables, graphs, and diagrams of fire b
 
 The Behave Fire Modeling System version 7 (Behave<sup>7</sup>) has been approved for use by all federal land management agencies. Let us know if you have issues installing it on your computer. We will work with the appropriate oversight group to get it approved.
 
-View the pages linked on the right-hand side and for additional information. The [Behave website](https://www.frames.gov/behave/home) contains additional information, including videos from past webinars. Click <b>Ctrl</b> and then the link to open the website in a new window.
+View the pages linked on the right-hand side for additional information. The [Behave website](https://www.frames.gov/behave/home) contains additional information, including videos from past webinars. Click <b>Ctrl</b> and then the link to open the website in a new window.
 
 <p align="center"><img width="500" height="337" alt="Behave version 7 home screen" src="https://github.com/user-attachments/assets/1159c2ef-b8a2-4f4c-99cd-7aee1f66cae3" /></p>
