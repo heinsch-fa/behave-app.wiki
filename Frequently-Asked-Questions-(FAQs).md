@@ -83,7 +83,7 @@ Updated documentation is currently under development. Other pages in this wiki a
 ##### 6. Who do I contact for help?
    * The first level of technical support is provided through your local support channels, particularly with respect to local parameters for use in fire behavior modeling and the analyses used most often.
    * Primary user support for Behave<sup>7</sup> installation and use is provided by the <b>Interagency Incident Applications HelpDesk</b>: ([https://iiahelpdesk.nwcg.gov/](https://iiahelpdesk.nwcg.gov/)). The HelpDesk is available for help with software issues only and cannot answer fire behavior questions.
-   * If you cannot get help locally or through the HelpDesk, contact Faith Ann Heinsch, ([faith.heinsch@usda.gov](mailto:faith.heinsch@usda.gov)) or LaWen Hollingsworth ([lawen.t.hollingsworth@usda.gov](mailto:lawen.t.hollingsworth@usda.gov)).
+   * If you cannot get help locally or through the HelpDesk, contact the project co-leads: Faith Ann Heinsch, ([faith.heinsch@usda.gov](mailto:faith.heinsch@usda.gov)) or LaWen Hollingsworth ([lawen.t.hollingsworth@usda.gov](mailto:lawen.t.hollingsworth@usda.gov)).
 
 ##### 7. Are training materials available?
 There are two online courses that provide introductory training designed for S-490 located in the Wildland Fire Learning Portal. You must create a free account to access these courses.<br>
