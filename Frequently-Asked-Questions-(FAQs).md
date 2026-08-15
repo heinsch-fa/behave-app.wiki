@@ -15,12 +15,11 @@ System Requirements are provided with every release. Current requirements are sh
 
 | Component| Minimum Requirement |
 | ------------- | ------------- |
-| Operating System: | Windows 10, Windows 11, Mac OS X 10.9<sup>+</sup>, Linux (Ubuntu 13.04<sup>+</sup>  |
-| Additional Software: | Java (Open JDK) - Both Oracle’s Java and Amazon Corretto have been tested.)<br> Internet browser (It runs best in Chrome)<br> <i><b>Note:</b> The zip file contains all necessary software needed to run Behave<sup>7</sup> on Windows.</i> |
+| Operating System: | Windows 10, Windows 11<br> Mac OS X 10.9<sup>+</sup><br> Linux (Ubuntu 13.04<sup>+</sup>  |
+| Additional Software (Jar File): | Java (Open JDK) - Both Oracle’s Java and Amazon Corretto have been tested.)<br> Internet browser (It runs best in Chrome)<br> <i><b>Note:</b> The zip file contains all software necessary to run Behave<sup>7</sup> on Windows.</i> |
 | Memory: | 8 Gb, 1 Gb free  |
 | Storage: | 400 Mb  |
 | Display: | Minimum 1280 x 720 pixels, 264k (16-bit) colors  |
-| Help: | No requirements  |
 | License: | See [Latest Release](https://github.com/firelab/behave-app/releases/latest) enclosed with every release of the software.  |
 | Data Requirements: | Users enter values manually. Behave<sup>7</sup> Runs can be saved and later imported.  |
 | Other Requirements: | Consider sending us a postcard with a picture of your local area  ([Address]( #8-are-there-additional-behave7-license-requirements)) |
@@ -31,7 +30,7 @@ You can compare the version number in the name of the jar or zip file to the [La
 ##### 4. <b>Who develops and maintains Behave<sup>7</sup>?</b>
 The Behave<sup>7</sup> program and supporting materials are being developed through a Research Joint Venture Agreement between the USFS Fire Modeling Institute and the Spatial Informatics Group (SIG).<br>
 
-   <u>Funding for the development has been provided by the following groups.</u><br>
+   <u>Funding for the development has been provided by the following.</u><br>
    * USDA Forest Service (USFS), Research and Development, including the following units<br>
       * Rocky Mountain Research Station (RMRS)<br>
       * RMRS Fire, Fuel, and Smoke Sciences Program (FFS)<br>
@@ -41,7 +40,7 @@ The Behave<sup>7</sup> program and supporting materials are being developed thro
    * Spatial Informatics Group (SIG) through an agreement with UM.<br>
 
    <u>Development Leads</u><br>
-   * Pat Andrews was the original lead for development of both DOS BEHAVE and BehavePlus versions 1-5.<br>
+   * Pat Andrews was the original lead for development of DOS BEHAVE and BehavePlus versions 1-5.<br>
    Development of Behave<sup>7</sup> is led by two professional employees with the Fire Modeling Institute (FMI)<br>
    * <b>Faith Ann Heinsch</b>, physical scientist, USFS, Fire Sciences Lab, Missoula, MT co-leads the Behave7 update, including system design, documentation, and training. Her first duties with the US Forest Service were to refine the Help System and create training for BehavePlus version 4. As part of her work, Faith Ann designed and identified updates to features for versions 4-5. She updated the Help System, publications, and training. Upon Pat Andrew’s retirement, she took over management of BehavePlus v5 and led the update to BehavePlus v6. Faith Ann is also responsible for Fire Characteristics Chart system design and maintenance and maintaining the Behave<sup>7</sup> website.<br>
    * <b>LaWen Hollingsworth</b>, fire behavior specialist, USDA Forest Service, Fire Sciences Lab, Missoula, MT, co-leads the Behave7 update, including system design, documentation, and training.<br>
