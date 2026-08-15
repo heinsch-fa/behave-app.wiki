@@ -13,15 +13,17 @@ The latest official version of Behave can be identified by visiting the [Latest 
 ##### 2. <b>What are the Behave<sup>7</sup> System Requirements?</b>
 System Requirements are provided with every release. Current requirements are shown below.<br>
 
-    **Operating System:** Windows 10, Windows 11, Mac OS X 10.9<sup>+</sup>, Linux (Ubuntu 13.04<sup>+</sup>)<br>
-    **Additional Software:** Java (Oracle’s Java and Amazon Corretto have both been tested.), and an internet browser (It works best in Chrome. <i><b>Note:</b> The zip file contains all necessary software needed to run Behave<sup>7</sup> on Windows.</i><br>
-    **Memory:** 8 Gb, 1 Gb free<br>
-    **Storage:** 400 Mb<br>
-    **Display:** Minimum 1280 x 720 pixels, 264k (16-bit) colors<br>
-    **Help:** No requirements<br>
-    **License:** See [Latest Release](https://github.com/firelab/behave-app/releases/latest) enclosed with every release of the software.<br>
-     **Postcards:** Consider sending a postcard with a picture of your local area to the address listed in What are the Behave license requirements?<br>
-    **Data Requirements:** Users enter values manually. Runs can be saved later imported to Behave.<br>
+| Component| Minimum Requirement |
+| ------------- | ------------- |
+| Operating System: | Windows 10, Windows 11, Mac OS X 10.9<sup>+</sup>, Linux (Ubuntu 13.04<sup>+</sup>  |
+| Additional Software: | Java (Open JDK) - Both Oracle’s Java and Amazon Corretto have been tested.)<br> an internet browser (It works best in Chrome) <br> <i><b>Note:</b> The zip file contains all necessary software needed to run Behave<sup>7</sup> on Windows.</i> |
+| Memory: | 8 Gb, 1 Gb free  |
+| Storage: | 400 Mb  |
+| Display: | Minimum 1280 x 720 pixels, 264k (16-bit) colors  |
+| Help: | No requirements  |
+| License: | See [Latest Release](https://github.com/firelab/behave-app/releases/latest) enclosed with every release of the software.  |
+| Data Requirements: | Users enter values manually. Behave<sup>7</sup> Runs can be saved and later imported.  |
+| Other Requirements: | Consider sending us a postcard with a picture of your local area  ([Address]( #8-are-there-additional-behave7-license-requirements)) |
 
 ##### 3. <b>How do I make sure I have the most recent version of Behave<sup>7</sup>?</b>
 You can compare the version number in the name of the jar or zip file to the [Latest Release](https://github.com/firelab/behave-app/releases/latest).
