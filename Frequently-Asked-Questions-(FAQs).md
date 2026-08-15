@@ -16,7 +16,7 @@ System Requirements are provided with every release. Current requirements are sh
 | Component| Minimum Requirement |
 | ------------- | ------------- |
 | Operating System: | Windows 10, Windows 11, Mac OS X 10.9<sup>+</sup>, Linux (Ubuntu 13.04<sup>+</sup>  |
-| Additional Software: | Java (Open JDK) - Both Oracle’s Java and Amazon Corretto have been tested.)<br> an internet browser (It works best in Chrome) <br> <i><b>Note:</b> The zip file contains all necessary software needed to run Behave<sup>7</sup> on Windows.</i> |
+| Additional Software: | Java (Open JDK) - Both Oracle’s Java and Amazon Corretto have been tested.)<br> Internet browser (It runs best in Chrome)<br> <i><b>Note:</b> The zip file contains all necessary software needed to run Behave<sup>7</sup> on Windows.</i> |
 | Memory: | 8 Gb, 1 Gb free  |
 | Storage: | 400 Mb  |
 | Display: | Minimum 1280 x 720 pixels, 264k (16-bit) colors  |
