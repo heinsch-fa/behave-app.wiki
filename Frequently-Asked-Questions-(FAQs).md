@@ -20,7 +20,7 @@ System Requirements are provided with every release. Current requirements are sh
 | Memory: | 8 Gb, 1 Gb free  |
 | Storage: | 400 Mb  |
 | Display: | Minimum 1280 x 720 pixels, 264k (16-bit) colors  |
-| License: | See [[License]] page or the [Latest Release](https://github.com/firelab/behave-app/releases/latest). It is enclosed with every release of the software.  |
+| License: | See the [License](https://github.com/heinsch-fa/behave-app/wiki/License) page or the [Latest Release](https://github.com/firelab/behave-app/releases/latest). It is enclosed with every release of the software.  |
 | Data Requirements: | Users enter values manually. Behave<sup>7</sup> Runs can be saved and later imported.  |
 | Other Requirements: | Consider sending us a postcard with a picture of your local area  ([Address]( #8-are-there-additional-behave7-license-requirements)) |
 
