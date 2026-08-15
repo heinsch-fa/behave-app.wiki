@@ -14,16 +14,19 @@ This page contains those questions asked most frequently. If your question is no
 [7. Are training materials available?](#7-are-training-materials-available)<br>
 [8. Are there additional Behave<sup>7</sup> license requirements?](#8-are-there-additional-behave7-license-requirements)<br>
 [9. How does the current version of Behave<sup>7</sup> differ from previous versions?](#9-how-does-the-current-version-of-behave7-differ-from-previous-versions)<br>
+
 ### Getting and Installing Behave<sup>7</sup>
 [10. Where can I get Behave<sup>7</sup>?](#10-where-can-i-get-behave7)<br>
 [11 I am trying to install Behave<sup>7</sup>. I downloaded the jar file. Now what?](#11-i-am-trying-to-install-behave7-i-downloaded-the-jar-file-now-what)<br>
 [12. How do I use Runs, Worksheets, Fuel Models, Moisture Scenarios, and Units Sets developed in BehavePlus version 6 with Behave<sup>7</sup>?](#12-how-do-i-use-runs-worksheets-fuel-models-moisture-scenarios-and-units-sets-developed-in-behaveplus-version-6-with-behave7)<br>
 [13. How do I know when there is an update?](#13-how-do-i-know-when-there-is-an-updat)<br>
 [14. Why did the installation program fail/stop/hang before it finished?](#14-why-did-the-installation-program-failstophang-before-it-finished)<br>
+
 ### Fire Characteristics Chart
 [15. What is the relationship between Behave<sup>7</sup> and the Fire Characteristics Chart program?](#15-what-is-the-relationship-between-behave7-and-the-fire-characteristics-chart-program)<br>
 [16. How can I learn more about the Fire Characteristic Charts program?](#16-how-can-i-learn-more-about-the-fire-characteristic-charts-program)<br>
 [17. How do I get values calculated in Behave<sup>7</sup> into the Fire Characteristics Chart program?](#17-how-do-i-get-values-calculated-in-behave7-into-the-fire-characteristics-chart-program)<br>
+
 ### How do I …?
 [18. How can I capture tables and images to use in documentation?](#18-how-can-i-capture-tables-and-images-to-use-in-documentation)<br>
 ### Why doesn’t ... work?
