@@ -1,7 +1,7 @@
 ## Introduction
 Behave<sup>7</sup> is a self-contained universal Java-based file (JAR file) that is not “installed” in the typical sense. It runs on <b>Windows</b>, <b>macOS</b>, and <b>Linux</b>. See the <u><i>Release Notice</i></u> for complete software requirements. The Behave Fire Modeling System version 7 (Behave<sup>7</sup>) has been approved for use by all federal land management agencies. As an agency employee, let us know if you have any issues installing it on your computer. We will work with the appropriate oversight group to get it approved.
 
-## State and local resources
+## State and Local Resources
 Work with your IT departments to install Behave<sup>7</sup> on your computer. They can contact us if they have questions about the software itself.
 
 ## Federal Agencies
