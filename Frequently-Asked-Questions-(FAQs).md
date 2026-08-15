@@ -4,6 +4,32 @@ This page contains those questions asked most frequently. If your question is no
 <i><b>Note:</b> The use of trade or firm names in this page is for reader information only and does not imply endorsement by the U.S. Department of Agriculture of any product or service.</i>
 
 ## Questions
+### Status of Behave
+[1. What is the current version of Behave<sup>7</sup>?](#1-what-is-the-current-version-of-behave7)<br>
+[2. What are the Behave<sup>7</sup> System Requirements?](#2-what-are-the-behave7-system-requirements)<br>
+[3. How do I make sure I have the most recent version of Behave<sup>7</sup>?](#3-how-do-i-make-sure-i-have-the-most-recent-version-of-behave7)<br>
+[4. Who develops and maintains Behave<sup>7</sup>?](#4-who-develops-and-maintains-behave7)<br>
+[5. Is there any documentation?](#5-is-there-any-documentation)<br>
+[6. Who do I contact for help?](#6-who-do-i-contact-for-help)<br>
+[7. Are training materials available?](#7-are-training-materials-available)<br>
+[8. Are there additional Behave<sup>7</sup> license requirements?](#8-are-there-additional-behave7-license-requirements)<br>
+[9. How does the current version of Behave<sup>7</sup> differ from previous versions?](#9-how-does-the-current-version-of-behave7-differ-from-previous-versions)<br>
+### Getting and Installing Behave<sup>7</sup>
+[10. Where can I get Behave<sup>7</sup>?](#10-where-can-i-get-behave7)<br>
+[11 I am trying to install Behave<sup>7</sup>. I downloaded the jar file. Now what?](#11-i-am-trying-to-install-behave7-i-downloaded-the-jar-file-now-what)<br>
+[12. How do I use Runs, Worksheets, Fuel Models, Moisture Scenarios, and Units Sets developed in BehavePlus version 6 with Behave<sup>7</sup>?](#12-how-do-i-use-runs-worksheets-fuel-models-moisture-scenarios-and-units-sets-developed-in-behaveplus-version-6-with-behave7)<br>
+[13. How do I know when there is an update?](#13-how-do-i-know-when-there-is-an-updat)<br>
+[14. Why did the installation program fail/stop/hang before it finished?](#14-why-did-the-installation-program-failstophang-before-it-finished)<br>
+### Fire Characteristics Chart
+[15. What is the relationship between Behave<sup>7</sup> and the Fire Characteristics Chart program?](#15-what-is-the-relationship-between-behave7-and-the-fire-characteristics-chart-program)<br>
+[16. How can I learn more about the Fire Characteristic Charts program?](#16-how-can-i-learn-more-about-the-fire-characteristic-charts-program)<br>
+[17. How do I get values calculated in Behave<sup>7</sup> into the Fire Characteristics Chart program?](#17-how-do-i-get-values-calculated-in-behave7-into-the-fire-characteristics-chart-program)<br>
+### How do I …?
+[18. How can I capture tables and images to use in documentation?](#18-how-can-i-capture-tables-and-images-to-use-in-documentation)<br>
+### Why doesn’t ... work?
+[19. What happened to the shaded (gray or blue) input fields?](#19-what-happened-to-the-shaded-gray-or-blue-input-fields)<br>
+
+---
 
 ### Status of Behave
 
@@ -102,14 +128,14 @@ The original publications below describe the origins of the fire characteristics
 ##### 17. How do I get values calculated in Behave<sup>7</sup> into the Fire Characteristics Chart program?
 Values calculated in Behave<sup>7</sup> are entered manually into the Fire Characteristics Chart program. Users can also enter observed fire behavior values or values from other fire behavior software. If there are a lot of values, export the results of a run using a CSV file. There are tips in the Fire Characteristics Chart help documentation to select the relevant outputs and import them into the program. We plan to incorporate the Fire Characteristics Chart for Fire Behavior into Behave<sup>7</sup> at some point in the future.<br>
 
-### How do I …?</b>
-##### 18. <b>How can I capture tables and images to use in documentation?</b>
+### How do I …?
+##### 18. How can I capture tables and images to use in documentation?
 The Results of a run can be printed in PDF format and saved to your computer or sent to a printer. You can also capture individual tables and graphs individually. Make sure to include both inputs and outputs in any documentation.<br>
 To capture a single input or output table that can be edited, highlight the elements of the table and copy them and paste them into your document with the formatting. For more information on using Microsoft Word, view the [text](https://support.microsoft.com/en-us/office/copy-and-paste-using-the-office-clipboard-714a72af-1ad4-450f-8708-c2931e73ec8a) or [video](https://support.microsoft.com/en-us/office/video-cut-copy-and-paste-1c696bda-5ea8-435c-9548-f5c59b9e1977) on their website. Use the Microsoft or similar Snipping Tool to capture images of the tables.<br><br>
 <div align="center"><img width="695" height="250" alt="image" src="https://github.com/user-attachments/assets/3a97cd04-7f7c-4ff1-bcac-f75b95ae3f44" /></div>
 <br>Images can be copied and pasted directly from Behave7. At the top of each output is a circle containing 3 dots. Click on the circle and select one of the options shown in the image below. For documentation, you will most often choose Save as PNG or Save as SVG. All images related to a single output are saved in a single file.<br><br>
 <div align="center"><img width="432" height="401" alt="image" src="https://github.com/user-attachments/assets/54c85004-9717-4da5-84b8-4a43f42bc2f4" /></div><br><br>
 
-### <b>Why doesn’t ... work?</b>
-##### 19. <b>What happened to the shaded (gray or blue) input fields?</b>
+### Why doesn’t ... work?
+##### 19. What happened to the shaded (gray or blue) input fields?
 Inputs such as a specific fuel moisture class that are not needed for the  specific outputs and fuel model no longer appear in the inputs.
