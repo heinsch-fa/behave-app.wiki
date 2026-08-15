@@ -1,7 +1,7 @@
 ## Introduction
-This page contains those questions asked most frequently. If your question is not answered below, contact the [IIA HelpDesk](#sample-section) for assistance.
+This page contains those questions asked most frequently. If your question is not answered below, contact the [IIA HelpDesk](#6-who-do-i-contact-for-help) for assistance.
 
-<i><b>Note:</b> The use of trade or firm names in this page is for reader information and does not imply endorsement by the U.S. Department of Agriculture of any product or service.</i>
+<i><b>Note:</b> The use of trade or firm names in this page is for reader information only and does not imply endorsement by the U.S. Department of Agriculture of any product or service.</i>
 
 ## Questions
 
