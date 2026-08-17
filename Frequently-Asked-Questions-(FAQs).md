@@ -193,8 +193,7 @@ In Behave<sup>7</sup>, inputs that are not required for a specific Run, such as 
 <p align="center"><img width="1250" height="602" alt="SurfaceInputs_GR1_TL3_TU5_Final" src="https://github.com/user-attachments/assets/c3ede997-6b7a-411d-bfc7-e74d62db70e3" /></p>
 
 
-
-This wiki contains six pages that provide detailed information related to Behave<sup>7</sup>. Click any link in the right-hand panel or below to view a different page.<br> 
+This wiki contains seven pages that provide detailed information related to Behave<sup>7</sup>. Click any link in the right-hand panel or below to view a different page.<br> 
 - [[Frequently Asked Questions (FAQs)]]
 - [[Installation Instructions]]
 - [[Known Bugs]]
