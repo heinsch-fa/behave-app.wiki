@@ -29,7 +29,7 @@ This page contains those questions asked most frequently. If your question is no
 
 ### How do I …?
 [18. How can I capture tables and images to use in documentation?](#18-how-can-i-capture-tables-and-images-to-use-in-documentation)<br>
-[19. 19. How do I print or save the results from the Calculators?](
+[19. 19. How do I print or save the results from the Calculators?](#19-how-do-i-print-or-save-the-results-from-the-calculators)<br>
 
 ### Why doesn’t ... work?
 [20. What happened to the shaded (gray or blue) input fields?](#20-what-happened-to-the-shaded-gray-or-blue-input-fields)<br>
