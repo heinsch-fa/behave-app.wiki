@@ -86,7 +86,7 @@ The Behave<sup>7</sup> program and supporting materials are being developed thro
    * USFS Fire and Aviation Management<br>
    * Spatial Informatics Group (SIG)<br>
 
-   <u>**Development Leads**</u><br>
+   <u>**Project Leads**</u><br>
    * **Pat Andrews** originally developed DOS BEHAVE at the suggestion of Dick Rothermel after the 1976 S-590 ‘Fire Behavior Officer’ course. Starting in 1998, she developed BehavePlus versions 1 through 5 and developed key components of BehavePlus version 6. She retired from the Forest Service in 2012.<br>
    Development of Behave<sup>7</sup> is currently led by two professional employees with the Fire Modeling Institute (FMI)<br>
    * **Faith Ann Heinsch**, physical scientist, USFS, Fire Sciences Lab, Missoula, MT co-leads the Behave<sup>7</sup> update, including system design, documentation, and training. Her first duties with the US Forest Service were to refine the Help System and create training for BehavePlus version 4. As she became more familiar with the program, Faith Ann identified  and designed feature updates for versions 4-5. She continued to update the Help System, training, and documentation as well. Upon Pat Andrew’s retirement, she took over management of BehavePlus v5 and led the update for BehavePlus v6. Faith Ann is also responsible for Fire Characteristics Chart system design and maintenance and maintaining the Behave<sup>7</sup> website.<br>
