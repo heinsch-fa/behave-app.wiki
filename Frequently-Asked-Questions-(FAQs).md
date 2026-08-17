@@ -97,7 +97,7 @@ The Behave<sup>7</sup> program and supporting materials are being developed thro
 Updated documentation is currently under development. Other pages in this wiki and the [Behave<sup>7</sup> website](https://www.frames.gov/behave/home) provide additional information. <i>**Note:** To open the website in a new window, click **Ctrl** and then the link</i>.<br>
 
 ### 6. Who do I contact for help?
-   * The first level of technical support is provided through your local support channels, particularly with respect to local parameters for use in fire behavior modeling and the analyses used most often.
+   * The first level of technical support is provided through your local support channels, particularly with respect to local parameters for use in fire behavior modeling and the types of analyses used most often.
    * Primary user support for Behave<sup>7</sup> installation and use is provided by the **Interagency Incident Applications HelpDesk**: ([https://iiahelpdesk.nwcg.gov/](https://iiahelpdesk.nwcg.gov/)). The HelpDesk is available for help with software issues only and cannot answer fire behavior questions.
    * If you cannot get help locally or through the HelpDesk, contact the project co-leads: **Faith Ann Heinsch**, ([faith.heinsch@usda.gov](mailto:faith.heinsch@usda.gov)) or **LaWen Hollingsworth** ([lawen.t.hollingsworth@usda.gov](mailto:lawen.t.hollingsworth@usda.gov)).
 
