@@ -8,9 +8,9 @@ This page contains those questions asked most frequently. If your question is no
 [1. What is the current version of Behave<sup>7</sup>?](#1-what-is-the-current-version-of-behave7)<br>
 [2. How do I make sure I have the most recent version of Behave<sup>7</sup>?](#2-how-do-i-make-sure-i-have-the-most-recent-version-of-behave7)<br>
 [3. What are the Behave<sup>7</sup> System Requirements?](#3-what-are-the-behave7-system-requirements)<br>
-[4. Who develops and maintains Behave<sup>7</sup>?](#4-who-develops-and-maintains-behave7)<br>
-[5. Is there any documentation?](#5-is-there-any-documentation)<br>
-[6. Who do I contact for help?](#6-who-do-i-contact-for-help)<br>
+[4. Who do I contact for help?](#4-who-do-i-contact-for-help)<br>
+[5. Who develops and maintains Behave<sup>7</sup>?](#5-who-develops-and-maintains-behave7)<br>
+[6. Is there any documentation?](#6-is-there-any-documentation)<br>
 [7. Are training materials available?](#7-are-training-materials-available)<br>
 [8. Are there additional Behave<sup>7</sup> license requirements?](#8-are-there-additional-behave7-license-requirements)<br>
 [9. How does the current version of Behave<sup>7</sup> differ from previous versions?](#9-how-does-the-current-version-of-behave7-differ-from-previous-versions)<br>
@@ -75,7 +75,13 @@ System Requirements are provided with every release. Current requirements are sh
 
 <i>**Note:** While some users have successfully run Behave<sup>7</sup> on a computer with 4 GB of memory, others have not. Therefore, we recommend a minimum of 8 GB of memory</i>.
 
-### 4. Who develops and maintains Behave<sup>7</sup>?
+### 4. Who do I contact for help?
+   * The first level of technical support is provided through your local support channels, particularly with respect to local parameters for use in fire behavior modeling and the types of analyses used most often.
+   * This FAQs page and the [[Installation Instructions]] contain answers the questions we receive most often.
+   * Primary user support for Behave<sup>7</sup> installation and use is provided by the **Interagency Incident Applications HelpDesk**: ([https://iiahelpdesk.nwcg.gov/](https://iiahelpdesk.nwcg.gov/)). The HelpDesk is available for help with software issues only and cannot answer fire behavior questions.
+   * If you cannot get help locally or through the HelpDesk, contact the project co-leads: **Faith Ann Heinsch**, ([faith.heinsch@usda.gov](mailto:faith.heinsch@usda.gov)) or **LaWen Hollingsworth** ([lawen.t.hollingsworth@usda.gov](mailto:lawen.t.hollingsworth@usda.gov)).
+
+### 5. Who develops and maintains Behave<sup>7</sup>?
 The Behave<sup>7</sup> program and supporting materials are being developed through a Research Joint Venture Agreement between the USFS Fire Modeling Institute and the Spatial Informatics Group (SIG).<br>
 
    <u>**Funding for the development has been provided by the following.**</u><br>
@@ -93,13 +99,8 @@ The Behave<sup>7</sup> program and supporting materials are being developed thro
    * **LaWen Hollingsworth**, fire behavior specialist, USDA Forest Service, Fire Sciences Lab, Missoula, MT, co-leads the Behave7 update, including system design, documentation, and training.<br>
    * Development and release of Behave7 would not be possible without the support of the many scientists and professionals of the [RMRS Fire, Fuel, and Smoke Sciences Program](https://research.fs.usda.gov/rmrs/programs/firefuelsmoke), including their expertise in the science of fire behavior and software design and development. In addition, the USFS [Chief Information Office’s Cybersecurity Engineering Team](https://www.fs.usda.gov/about-agency/cio) played a critical role in approving development and providing initial approval for the use of Behave<sup>7</sup> by USFS employees.<br><i>**Note:** To open the websites in a new window, click **Ctrl** and then the link</i>.<br>
 
-### 5. Is there any documentation?
+### 6. Is there any documentation?
 Updated documentation is currently under development. Other pages in this wiki and the [Behave<sup>7</sup> website](https://www.frames.gov/behave/home) provide additional information. <i>**Note:** To open the website in a new window, click **Ctrl** and then the link</i>.<br>
-
-### 6. Who do I contact for help?
-   * The first level of technical support is provided through your local support channels, particularly with respect to local parameters for use in fire behavior modeling and the types of analyses used most often.
-   * Primary user support for Behave<sup>7</sup> installation and use is provided by the **Interagency Incident Applications HelpDesk**: ([https://iiahelpdesk.nwcg.gov/](https://iiahelpdesk.nwcg.gov/)). The HelpDesk is available for help with software issues only and cannot answer fire behavior questions.
-   * If you cannot get help locally or through the HelpDesk, contact the project co-leads: **Faith Ann Heinsch**, ([faith.heinsch@usda.gov](mailto:faith.heinsch@usda.gov)) or **LaWen Hollingsworth** ([lawen.t.hollingsworth@usda.gov](mailto:lawen.t.hollingsworth@usda.gov)).
 
 ### 7. Are training materials available?
 Two online courses located in the Wildland Fire Learning Portal provide introductory training. You must create an account to access these courses. The account is free, and anyone can create an account.<br>
@@ -109,7 +110,7 @@ Two online courses located in the Wildland Fire Learning Portal provide introduc
 
 If the links above are broken, log into the Wildland Fire Learning Portal and click on **Find > Learning > Course Catalog**. 
 
-<p align="center"><img width="960" height="227" alt="Find Learning, Wildland Fire Learning Portal" src="https://github.com/user-attachments/assets/4a79fbde-314f-41ae-afd2-809f17154883" /></p>
+<p align="center"><img width="960" height="227" alt="WFLP_Find_Learning_Final" src="https://github.com/user-attachments/assets/100c5929-bb56-4567-9aca-c71562851486" /></p>
 
 Search for **behave v7**. Two courses should appear. We suggest taking **Surface and Crown Fire** and then **Prescribed Fire**. You can self-enroll in the courses at any time. Unless you are taking the courses as pre-work for another class (e.g., S-490), there is no deadline for completing the course.
 
@@ -140,7 +141,7 @@ See the [[Installation Instructions]] for the latest information.
 
 If you are installing Behave<sup>7</sup> on a personal computer, the latest version of the Behave<sup>7</sup> fire modeling system is available for download via a link on the main page of the [Behave<sup>7</sup> website](https://www.frames.gov/behave/home). <i>**Note:** To open the website in a new window, click **Ctrl** and then the link</i>.<br>
 
-The source code is available from the [Fire Lab’s GitHub repository](http://github.com/firelab/behave/). The source code may contain information and features that have not yet been released. These features will appear in the next release.
+The source code is available from the [Fire Lab’s GitHub repository](http://github.com/firelab/behave/). The source code may contain information and features that have not yet been released. These features will appear in the next release. <i>**Note:** To open the website in a new window, click **Ctrl** and then the link</i>.<br>
 
 ### 11. I am trying to install Behave<sup>7</sup>. I downloaded the jar file. Now what?
 See the [[Installation Instructions]] for the latest information. There shouldn't be any issues installing the Behave<sup>7</sup> ZIP as long as you have admin privileges or can install software. Save the file to your computer and unzip the folder. The software is ready for use. We recommend saving the software to a single location on your  computer (e.g., C:/Workspace) for consistency.
