@@ -29,8 +29,10 @@ This page contains those questions asked most frequently. If your question is no
 
 ### How do I …?
 [18. How can I capture tables and images to use in documentation?](#18-how-can-i-capture-tables-and-images-to-use-in-documentation)<br>
+[19. 19. How do I print or save the results from the Calculators?](
+
 ### Why doesn’t ... work?
-[19. What happened to the shaded (gray or blue) input fields?](#19-what-happened-to-the-shaded-gray-or-blue-input-fields)<br>
+[20. What happened to the shaded (gray or blue) input fields?](#20-what-happened-to-the-shaded-gray-or-blue-input-fields)<br>
 
 ---
 
@@ -139,6 +141,9 @@ To capture a single input or output table that can be edited, highlight the elem
 <br>Images can be copied and pasted directly from Behave7. At the top of each output is a circle containing 3 dots. Click on the circle and select one of the options shown in the image below. For documentation, you will most often choose Save as PNG or Save as SVG. All images related to a single output are saved in a single file.<br><br>
 <div align="center"><img width="432" height="401" alt="image" src="https://github.com/user-attachments/assets/54c85004-9717-4da5-84b8-4a43f42bc2f4" /></div><br><br>
 
+#### 19. How do I print or save the results from the Calculators?
+The calculators, called Tools in BehavePlus version 6, run independently of the main program. We will be adding the ability to print the results of the calculators in the future. In the meantime, you will need to capture a screenshot of the results from the calculator.
+
 ### Why doesn’t ... work?
-##### 19. What happened to the shaded (gray or blue) input fields?
+##### 20. What happened to the shaded (gray or blue) input fields?
 Inputs such as a specific fuel moisture class that are not needed for the  specific outputs and fuel model no longer appear in the inputs.
