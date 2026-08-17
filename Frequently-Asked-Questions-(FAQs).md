@@ -104,12 +104,13 @@ Updated documentation is currently under development. Other pages in this wiki a
    * If you cannot get help locally or through the HelpDesk, contact the project co-leads: Faith Ann Heinsch, ([faith.heinsch@usda.gov](mailto:faith.heinsch@usda.gov)) or LaWen Hollingsworth ([lawen.t.hollingsworth@usda.gov](mailto:lawen.t.hollingsworth@usda.gov)).
 
 #### 7. Are training materials available?
-There are two online courses that provide introductory training designed for S-490 located in the Wildland Fire Learning Portal. You must create a free account to access these courses.<br>
+There are two online courses that provide introductory training designed for S-490 located in the Wildland Fire Learning Portal. You must create an account to access these courses. The account is free, and anyone can create an accout.<br>
    * [Behave v7 Surface and Crown Fire](https://www.wildlandfirelearningportal.net/enrol/index.php?id=4142): This initial course in the series includes information about using Behave7 to calculate basic surface and crown fire behavior, including inputs, outputs, and available modeling options.<br>
    * [Behave v7 Prescribed Fire](https://www.wildlandfirelearningportal.net/enrol/index.php?id=4143): This course adds additional information specific to modeling fire behavior for prescribed fire planning, including containment and mortality.<br>
 
 #### 8. Are there additional Behave<sup>7</sup> license requirements?
-Consider adding a postcard (or another postcard) to our collection by sending a postcard describing your local area to the Fire Lab at the address below. We began receiving postcards in the early 2000s with the release of BehavePlus version 1. We continue to receive postcards, and we save and display all the postcards that we receive. If you are in Missoula and would like to see the collection, let us know.<br>
+Consider sending a postcard (or another postcard) describing your local area to the Fire Lab at the address below. We save and display all the postcards that we receive. We began receiving postcards in the early 2000s with the release of BehavePlus version 1 and continue to receive postcards. If you are going to visit Missoula and would like to see the collection, let us know.<br>
+
 <div align="center">
 
 | **ADDRESS** |
