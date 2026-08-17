@@ -7,15 +7,3 @@ The Behave Fire Modeling System version 7 (Behave<sup>7</sup>) has been approved
 View the pages linked on the right-hand side for additional information. The [Behave website](https://www.frames.gov/behave/home) contains additional information, including videos from past webinars. <i><b>Note:</b> To open the website in a new window, click <b>Ctrl</b> and then the link.</i>
 
 <p align="center"><img width="500" height="337" alt="Behave version 7 home screen" src="https://github.com/user-attachments/assets/ffc28630-3f8f-4821-89d1-afdd23a1fc1e" /></p>
-
-This wiki contains six pages that provide detailed information related to Behave<sup>7</sup>. Click any link in the right-hand panel or below to view a different page.<br> 
-- [[Frequently Asked Questions (FAQs)]]
-- [[Installation Instructions]]
-- [[Known Bugs]]
-- [[License]]
-- [[Release Notice]]
-- [[Change Log]]
-- [[Summary of Changes]]
-
-The [Behave website](https://www.frames.gov/behave/home) contains additional information, including videos from past webinars.<br>
-<i>**Note:** Click **Ctrl** and then the link to open the website in a new window.</i><br>
