@@ -6,8 +6,8 @@ This page contains those questions asked most frequently. If your question is no
 ## Questions
 ### Status of Behave
 [1. What is the current version of Behave<sup>7</sup>?](#1-what-is-the-current-version-of-behave7)<br>
-[2. What are the Behave<sup>7</sup> System Requirements?](#2-what-are-the-behave7-system-requirements)<br>
-[3. How do I make sure I have the most recent version of Behave<sup>7</sup>?](#3-how-do-i-make-sure-i-have-the-most-recent-version-of-behave7)<br>
+[2. How do I make sure I have the most recent version of Behave<sup>7</sup>?](#2-how-do-i-make-sure-i-have-the-most-recent-version-of-behave7)<br>
+[3. What are the Behave<sup>7</sup> System Requirements?](#3-what-are-the-behave7-system-requirements)<br>
 [4. Who develops and maintains Behave<sup>7</sup>?](#4-who-develops-and-maintains-behave7)<br>
 [5. Is there any documentation?](#5-is-there-any-documentation)<br>
 [6. Who do I contact for help?](#6-who-do-i-contact-for-help)<br>
@@ -39,11 +39,23 @@ This page contains those questions asked most frequently. If your question is no
 ### Status of Behave
 
 #### 1. What is the current version of Behave<sup>7</sup>?
-The latest official version of Behave can be identified by visiting the [Latest Release](https://github.com/firelab/behave-app/releases/latest) page. <i><b>Note:</b> To open the website in a new window, click <b>Ctrl</b> and then the link</i>.<br>
+The latest official version of Behave can be identified by visiting the [Latest Release](https://github.com/firelab/behave-app/releases/latest) page. The latest release will always have a green tag for "latest" but will show the URL for the actual file. <i><b>Note:</b> To open the website in a new window, click <b>Ctrl</b> and then the link</i>.<br>
 
-<p align="center"><img width="600" height="368" alt="Identifying the latest release number" src="https://github.com/user-attachments/assets/f7c96898-9be4-43e8-9251-5b5a1fab2726" /></p>
+<p align="center"><img width="960" height="531" alt="Behave7_GitHub_LatestRelease_Website_final" src="https://github.com/user-attachments/assets/a603868c-94a6-4549-8486-b9c64d7f9c74" /></p>
 
-#### 2. What are the Behave<sup>7</sup> System Requirements?
+#### 2. How do I make sure I have the most recent version of Behave<sup>7</sup>?
+As shown in [Question 1](#1-what-is-the-current-version-of-behave7), the latest version can be accessed by clicking on [Latest Release](https://github.com/firelab/behave-app/releases/latest). <i><b>Note:</b> To open the website in a new window, click <b>Ctrl</b> and then the link</i>.<br></i>
+
+There are two ways to determine if the latest build number matches the one on your computer.<br>
+   * Open Behave<sup>7</sup> on your computer. The build number is located in the upper left-hand corner of the window below the logo.<br>
+
+<p align="center"><img width="960" height="114" alt="Behave version 7 main window" src="https://github.com/user-attachments/assets/40f04a69-d9d5-499c-b183-29d91dc94fd8" /></p>
+
+   * Compare the latest build number (top) to the build number in the name of the jar or zip file on your computer (bottom).<br>
+
+<p align="center"><img width="720" height="480" alt="Identifying the latest release number" src="https://github.com/user-attachments/assets/7c0ba308-699c-42bd-8b16-fd341f6e8b1d" /></p>
+
+#### 3. What are the Behave<sup>7</sup> System Requirements?
 System Requirements are provided with every release. Current requirements are shown below.<br>
 
 <div align="center">
@@ -55,18 +67,15 @@ System Requirements are provided with every release. Current requirements are sh
 | Memory: | 8 Gb, 1 Gb free  |
 | Storage: | 400 Mb  |
 | Display: | Minimum 1280 x 720 pixels, 264k (16-bit) colors  |
+| Lictional Software (Jar File): | Java (Open JDK) - Both Oracle’s Java and Amazon Corretto have been tested.)<br> Internet browser (It runs best in Chrome)<br> <i><b>Note:</b> The zip file contains all software necessary to run Behave<sup>7</sup> on Windows.</i> |
+| Memory: | 8 Gb, 1 Gb free  |
+| Storage: | 400 Mb  |
+| Display: | Minimum 1280 x 720 pixels, 264k (16-bit) colors  |
 | License: | See the [License](https://github.com/heinsch-fa/behave-app/wiki/License) page or the [Latest Release](https://github.com/firelab/behave-app/releases/latest).<br> It is also enclosed with every release of the software.<br> <b>Note:</b> To open the website in a new window, click <b>Ctrl</b> and then the link</i>.  |
 | Data Requirements: | There are no data requirements. Users enter values manually.<br> Behave<sup>7</sup> Runs can be saved and later imported.  |
 | Other Requirements: | Consider sending us a postcard with a picture of your local area.<br>  ([Address]( #8-are-there-additional-behave7-license-requirements)) |
 
 </div>
-
-#### 3. How do I make sure I have the most recent version of Behave<sup>7</sup>?
-As shown in [Question 1](#1-what-is-the-current-version-of-behave7), the latest version can be accessed by clicking on [Latest Release](https://github.com/firelab/behave-app/releases/latest). <b>Note:</b> To open the website in a new window, click <b>Ctrl</b> and then the link</i>.<br> 
-
-Once you know the current version there are two ways to ensure you have the latest version. You have the latest version if the latest build number matches the one on your computer as follows.
-##### a. Open Behave<sup>7</sup> on your computer. The build number is located in the upper left-hand corner of the window below the logo. 
-##### b. Compare the version number in the name of the jar or zip file on your computer to the latest build number.
 
 #### 4. Who develops and maintains Behave<sup>7</sup>?
 The Behave<sup>7</sup> program and supporting materials are being developed through a Research Joint Venture Agreement between the USFS Fire Modeling Institute and the Spatial Informatics Group (SIG).<br>
@@ -77,15 +86,14 @@ The Behave<sup>7</sup> program and supporting materials are being developed thro
       * RMRS Fire, Fuel, and Smoke Sciences Program (FFS)<br>
       * FFS Fire Modeling Institute (FMI)<br>
    * USFS Fire and Aviation Management<br>
-   * University of Montana (UM), through an agreement with FFS.<br>
-   * Spatial Informatics Group (SIG) through an agreement with UM.<br>
+   * Spatial Informatics Group (SIG)<br>
 
    <u>Development Leads</u><br>
    * Pat Andrews was the original lead for development of DOS BEHAVE and BehavePlus versions 1-5.<br>
    Development of Behave<sup>7</sup> is led by two professional employees with the Fire Modeling Institute (FMI)<br>
-   * <b>Faith Ann Heinsch</b>, physical scientist, USFS, Fire Sciences Lab, Missoula, MT co-leads the Behave7 update, including system design, documentation, and training. Her first duties with the US Forest Service were to refine the Help System and create training for BehavePlus version 4. As part of her work, Faith Ann designed and identified updates to features for versions 4-5. She updated the Help System, publications, and training. Upon Pat Andrew’s retirement, she took over management of BehavePlus v5 and led the update to BehavePlus v6. Faith Ann is also responsible for Fire Characteristics Chart system design and maintenance and maintaining the Behave<sup>7</sup> website.<br>
+   * <b>Faith Ann Heinsch</b>, physical scientist, USFS, Fire Sciences Lab, Missoula, MT co-leads the Behave<sup>7</sup> update, including system design, documentation, and training. Her first duties with the US Forest Service were to refine the Help System and create training for BehavePlus version 4. As part of her work, Faith Ann designed and identified updates to features for versions 4-5. She updated the Help System, publications, and training. Upon Pat Andrew’s retirement, she took over management of BehavePlus v5 and led the update to BehavePlus v6. Faith Ann is also responsible for Fire Characteristics Chart system design and maintenance and maintaining the Behave<sup>7</sup> website.<br>
    * <b>LaWen Hollingsworth</b>, fire behavior specialist, USDA Forest Service, Fire Sciences Lab, Missoula, MT, co-leads the Behave7 update, including system design, documentation, and training.<br>
-   * Development and release of Behave7 would not be possible without the support of the many scientists and professionals of the [RMRS Fire, Fuel, and Smoke Sciences Program](https://research.fs.usda.gov/rmrs/programs/firefuelsmoke), including their expertise in the science of fire behavior and creating computer software. In addition, the USFS [Chief Information Office’s Cybersecurity Engineering Team](https://www.fs.usda.gov/about-agency/cio) played a critical role in approving development and providing initial approval for the use of Behave<sup>7</sup> by USFS employees.<br>
+   * Development and release of Behave7 would not be possible without the support of the many scientists and professionals of the [RMRS Fire, Fuel, and Smoke Sciences Program](https://research.fs.usda.gov/rmrs/programs/firefuelsmoke), including their expertise in the science of fire behavior and software design and development. In addition, the USFS [Chief Information Office’s Cybersecurity Engineering Team](https://www.fs.usda.gov/about-agency/cio) played a critical role in approving development and providing initial approval for the use of Behave<sup>7</sup> by USFS employees.<br>
 
 #### 5. Is there any documentation?
 Updated documentation is currently under development. Other pages in this wiki and the [Behave<sup>7</sup> website](https://www.frames.gov/behave/home) provide additional information.
@@ -102,17 +110,26 @@ There are two online courses that provide introductory training designed for S-4
 
 #### 8. Are there additional Behave<sup>7</sup> license requirements?
 Consider adding a postcard (or another postcard) to our collection by sending a postcard describing your local area to the Fire Lab at the address below. We began receiving postcards in the early 2000s with the release of BehavePlus version 1. We continue to receive postcards, and we save and display all the postcards that we receive. If you are in Missoula and would like to see the collection, let us know.<br>
-<div align="center">Behave<sup>7</sup> fire modeling system</div>
-<div align="center">USFS, RMRS, Fire Sciences Laboratory</div>
-<div align="center">5775 US Highway 10 W</div>
-<div align="center">Missoula, MT 59808</div>
+<div align="center">
+
+| **ADDRESS** |
+| ------------- |
+| Behave<sup>7</sup> fire modeling system |
+| USFS, RMRS, Fire Sciences Laboratory |
+| 5775 US Highway 10 W |
+| Missoula, MT 59808
+
+</div>
 
 #### 9. How does the current version of Behave<sup>7</sup> differ from previous versions?
 Each version of Behave includes numerous updates, changes, and modifications as development continues. Updates for the latest release will always be available on the [Latest Release](https://github.com/firelab/behave-app/releases/latest) page as well as in the [Summary of Changes](https://www.frames.gov/documents/behave/Behave7_ChangeLog.pdf).<br> A list of all changes from DOS BEHAVE through BehavePlus Versions 1-6 and Behave7 is updated periodically [VersionComparison_DOS_thru_v7](https://www.frames.gov/documents/behave/Behave_VersionCompare_DOS_thru_v7.pdf).
 
 ### Getting and Installing Behave<sup>7</sup>
 #### 10. Where can I get Behave<sup>7</sup>?
-The latest version of the Behave<sup>7</sup> fire modeling system is available for download via a link on the main page of the [Behave<sup>7</sup> website](https://www.frames.gov/behave/home). The source code is available from the [Fire Lab’s GitHub repository](http://github.com/firelab/behave/).
+See the [Installation Instructions](https://www.frames.gov/documents/behave/Behave7_InstallationInstructions.pdf) for the latest information.
+If you are installing it on a personal computer, the latest version of the Behave<sup>7</sup> fire modeling system is available for download via a link on the main page of the [Behave<sup>7</sup> website](https://www.frames.gov/behave/home). 
+
+The source code is available from the [Fire Lab’s GitHub repository](http://github.com/firelab/behave/). The source code may contain information and features that have not yet been released. These features will appear in the next release.
 
 #### 11 I am trying to install Behave<sup>7</sup>. I downloaded the jar file. Now what?
 See the [Installation Instructions](https://www.frames.gov/documents/behave/Behave7_InstallationInstructions.pdf) for the latest information.
