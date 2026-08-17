@@ -1,4 +1,4 @@
-* [[Home: Behave Fire Behavior Modeling System, Version 7]]
+* [[Home]]
 * [[Frequently Asked Questions (FAQs)]]
 * [[Installation Instructions]]
 * [[Release Notice]]
