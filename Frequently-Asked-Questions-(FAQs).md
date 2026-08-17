@@ -191,16 +191,3 @@ The calculators, called Tools in BehavePlus version 6, run independently of the 
 ### 20. Why aren't the input fields shaded (gray or blue) like they were in BehavePlus version 6?
 In Behave<sup>7</sup>, inputs that are not required for a specific Run, such as a fuel moisture class, will not be shown. For example, Fuel Model GR1/101 only requires 1-h Fuel Moisture and Live Herbaceous Fuel Moisture. Therefore those are the only two fuel moisture classes that appear in the **Surface Inputs** section of the Run. On the other hand, Fuel Models TL3/183 and TU5/165 do not require Live Herbaceous Fuel Moisture, so it does not appear in the **Surface Inputs** section.
 <p align="center"><img width="1250" height="602" alt="SurfaceInputs_GR1_TL3_TU5_Final" src="https://github.com/user-attachments/assets/c3ede997-6b7a-411d-bfc7-e74d62db70e3" /></p>
-
-
-This wiki contains seven pages that provide detailed information related to Behave<sup>7</sup>. Click any link in the right-hand panel or below to view a different page.<br> 
-- [[Frequently Asked Questions (FAQs)]]
-- [[Installation Instructions]]
-- [[Known Bugs]]
-- [[License]]
-- [[Release Notice]]
-- [[Change Log]]
-- [[Summary of Changes]]
-
-The [Behave website](https://www.frames.gov/behave/home) contains additional information, including videos from past webinars.<br>
-<i>**Note:** Click **Ctrl** and then the link to open the website in a new window.</i><br>
