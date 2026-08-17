@@ -41,7 +41,7 @@ This page contains those questions asked most frequently. If your question is no
 ### 1. What is the current version of Behave<sup>7</sup>?
 The latest official version of Behave can be identified by visiting the [Latest Release](https://github.com/firelab/behave-app/releases/latest) page. The latest release will always have a green tag for "latest" but will show the URL for the actual file. <i>**Note:** To open the website in a new window, click **Ctrl** and then the link</i>.<br>
 
-<p align="center"><img width="960" height="531" alt="Behave7_GitHub_LatestRelease_Website_final" src="https://github.com/user-attachments/assets/a603868c-94a6-4549-8486-b9c64d7f9c74" /></p>
+<p align="center"><img width="960" height="531" alt=GitHub Latest Release" src="https://github.com/user-attachments/assets/a603868c-94a6-4549-8486-b9c64d7f9c74" /></p>
 
 ### 2. How do I make sure I have the most recent version of Behave<sup>7</sup>?
 As shown in [Question 1](#1-what-is-the-current-version-of-behave7), the latest version can be accessed by clicking on [Latest Release](https://github.com/firelab/behave-app/releases/latest).<br>
@@ -67,7 +67,7 @@ System Requirements are provided with every release. Current requirements are sh
 | Memory: | 8 Gb, 1 Gb free  |
 | Storage: | 400 Mb  |
 | Display: | Minimum 1280 x 720 pixels, 264k (16-bit) colors  |
-| License: | See the [License](https://github.com/heinsch-fa/behave-app/wiki/License) page or the [Latest Release](https://github.com/firelab/behave-app/releases/latest).<br> It is also enclosed with every release of the software.<br> <i>**Note:** To open the website in a new window, click **Ctrl** and then the link</i>. |
+| License: | See the [[License]] page or the [Latest Release](https://github.com/firelab/behave-app/releases/latest).<br> It is also enclosed with every release of the software.<br> <i>**Note:** To open the website in a new window, click **Ctrl** and then the link</i>. |
 | Data Requirements: | There are no data requirements. Users enter values manually.<br> Behave<sup>7</sup> Runs can be saved and later imported.  |
 | Other Requirements: | Consider sending us a postcard with a picture of your local area.<br>  ([Address]( #8-are-there-additional-behave7-license-requirements)) |
 
