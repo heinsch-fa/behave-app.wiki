@@ -39,7 +39,7 @@ This page contains those questions asked most frequently. If your question is no
 ### Status of Behave
 
 ##### 1. What is the current version of Behave<sup>7</sup>?
-The latest official version of Behave can be identified by visiting the [Latest Release](https://github.com/firelab/behave-app/releases/latest) page. <i><b>Note:</b> To open the website in a new window, click <b>Ctrl</b> and then the link.</i><br>
+The latest official version of Behave can be identified by visiting the [Latest Release](https://github.com/firelab/behave-app/releases/latest) page. <i><b>Note:</b> To open the website in a new window, click <b>Ctrl</b> and then the link</i>.<br>
 
 <p align="center"><img width="600" height="368" alt="Identifying the latest release number" src="https://github.com/user-attachments/assets/f7c96898-9be4-43e8-9251-5b5a1fab2726" /></p>
 
@@ -53,12 +53,13 @@ System Requirements are provided with every release. Current requirements are sh
 | Memory: | 8 Gb, 1 Gb free  |
 | Storage: | 400 Mb  |
 | Display: | Minimum 1280 x 720 pixels, 264k (16-bit) colors  |
-| License: | See the [License](https://github.com/heinsch-fa/behave-app/wiki/License) page or the [Latest Release](https://github.com/firelab/behave-app/releases/latest).<br> It is also enclosed with every release of the software.<br> <b>Note:</b> To open the website in a new window, click <b>Ctrl</b> and then the link.</i>  |
+| License: | See the [License](https://github.com/heinsch-fa/behave-app/wiki/License) page or the [Latest Release](https://github.com/firelab/behave-app/releases/latest).<br> It is also enclosed with every release of the software.<br> <b>Note:</b> To open the website in a new window, click <b>Ctrl</b> and then the link</i>.  |
 | Data Requirements: | There are no data requirements. Users enter values manually.<br> Behave<sup>7</sup> Runs can be saved and later imported.  |
 | Other Requirements: | Consider sending us a postcard with a picture of your local area.<br>  ([Address]( #8-are-there-additional-behave7-license-requirements)) |
 
 ##### 3. How do I make sure I have the most recent version of Behave<sup>7</sup>?
-You can compare the version number in the name of the jar or zip file to the [Latest Release](https://github.com/firelab/behave-app/releases/latest).
+The latest version can be accessed by clicking on [Latest Release](https://github.com/firelab/behave-app/releases/latest). <b>Note:</b> To open the website in a new window, click <b>Ctrl</b> and then the link</i>.<br> 
+There are two ways to ensure you have the latest version. When you open Behave, the latest build number is located in the upper left-hand corner below the logo. The easiest way to ensure you have the latest version is to compare the version number in the name of You can compare the version number in the name of the jar or zip file to the .
 
 ##### 4. Who develops and maintains Behave<sup>7</sup>?
 The Behave<sup>7</sup> program and supporting materials are being developed through a Research Joint Venture Agreement between the USFS Fire Modeling Institute and the Spatial Informatics Group (SIG).<br>
