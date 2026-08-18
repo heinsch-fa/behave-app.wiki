@@ -19,9 +19,11 @@ These changes are organized as follows.<br>
 Behave<sup>7</sup> has been completely redesigned to give users a simpler interface for users. Our goal is to make the software as easy to navigate as possible, allowing users the ability to select from several different workflows.<br>
 
 ### Chromium Window
-Behave<sup>7</sup> opens in a Chromium window that cannot connect to the internet. There are four sections to the interface: **Header**, **Left Panel**, **Working Area**, and **Right Panel**. The numbers below are related to the numbers in the image that follows.<br>
+Behave<sup>7</sup> opens in a Chromium window that cannot connect to the internet. There are four sections to the interface: **Header**, **Left Panel**, **Working Area**, and **Right Panel**. Numbers are used to describe items within the image.<br>
 
-#### Header line
+<p align="center"><img width="960" height="642" alt="Behave version 7HomeScreen with numbers marking elements described below" src="https://github.com/user-attachments/assets/19e8dbee-841a-46e9-ba58-b63850d870d0" /></p>
+
+#### Header
 
 1. Click on the Logo to delete all selections and return the main screen.<br>
 2. Three buttons on the right-hand side allow you to <br>
@@ -31,12 +33,11 @@ Behave<sup>7</sup> opens in a Chromium window that cannot connect to the interne
 
 #### Left Panel
 
-3. We reduced the number of modules from eight in BP v6 to four in Behave<sup>7</sup> by combining outputs into functional areas: **Surface**, **Crown**, **Contain**, and **Mortality**. 
-    - When you select a run type, relevant modules are shown for visual reference.<br>
-4. **Calculators** include many of the tools from BehavePlus v6. New calculators have been added. Click on the orange calculator (  
-<img width="25" height="25" alt="Orange Calculator on White Background" src="https://github.com/user-attachments/assets/75a0e209-947b-401a-afbf-fec13e4f970d" /> ) to open the selection window. The calculators open in the **Working Area** and, in the future, will be added to the **Results** of the run.<br>
-5. For now, the **Settings** allow you to switch between English and metric units for some or all variables. To open **Settings**, click on the light blue gear ( <img width="25" height="25" alt="Light Blue Gear on White box" src="https://github.com/user-attachments/assets/1ddc467e-ef51-4dfe-b0e7-d6729efcbff5" /> )
-    - In a future release, we plan to add the ability to create and use **Custom Fuel Models** and **Moisture Scenarios**. For consistency between systems, we will use the [FlamMap Custom Fuel Model File format](https://owfflammaphelp62.firenet.gov/FileTypes/PU_Custom_Fuel_Model_File.htm) and the [FlamMap Initial Fuel Moistures File format](https://owfflammaphelp62.firenet.gov/FileTypes/PU_Initial_Fuel_Moistures.htm).
+3. We reduced the number of modules from eight in BehavePlus v6 to four in Behave<sup>7</sup> by combining outputs into four functional areas: **Surface**, **Crown**, **Contain**, and **Mortality**. 
+    - When you select a run type, the relevant modules are shown for visual reference and to remind users of the models used in the calculation.<br>
+4. There are currently six **Calculators** in Behave<sup>7</sup>, which include four of the tools from BehavePlus v6 and two new ones. Click on the orange calculator ( <img width="25" height="25" alt="Orange Calculator on White Background" src="https://github.com/user-attachments/assets/75a0e209-947b-401a-afbf-fec13e4f970d" /> ) to open the selection window. Calculators open in the **Working Area** and, in the future, you will be able to save the outputs from them. In the meantime, you will need to take a screenshot of the Calculator to save your results.<br>
+5. For now, the **Settings** only allow you to switch between English and metric units for some or all variables. To open **Settings**, click on the light blue gear ( <img width="25" height="25" alt="Light Blue Gear on White box" src="https://github.com/user-attachments/assets/1ddc467e-ef51-4dfe-b0e7-d6729efcbff5" /> )
+    - In an upcoming release, we plan to add the ability to create and use **Custom Fuel Models** and **Custom Moisture Scenarios**. For consistency between systems, we will use the FlamMap [Custom Fuel Model File format](https://owfflammaphelp62.firenet.gov/FileTypes/PU_Custom_Fuel_Model_File.htm) and the FlamMap [Initial Fuel Moistures File format](https://owfflammaphelp62.firenet.gov/FileTypes/PU_Initial_Fuel_Moistures.htm).
 
 #### Center Panel
 
