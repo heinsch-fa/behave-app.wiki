@@ -2,6 +2,7 @@
 
 This wiki contains seven pages that provide detailed information related to Behave<sup>7</sup>. Click any link in the right-hand panel or below to view a different page.<br> 
 - [[Home]]
+- [[Introduction to Behave version 7.1]]
 - [[Frequently Asked Questions (FAQs)]]
 - [[Installation Instructions]]
 - [[Known Bugs]]
