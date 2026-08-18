@@ -22,25 +22,41 @@ Behave<sup>7</sup> has been completely redesigned to give users a simpler interf
 Behave<sup>7</sup> opens in a Chromium window that cannot connect to the internet. There are four sections to the interface: **Header**, **Left Panel**, **Working Area**, and **Right Panel**. The numbers below are related to the numbers in the image that follows.<br>
 
 #### Header line
+
 1. Click on the Logo to delete all selections and return the main screen.<br>
-2. Three buttons in the Header allow you to <br>
+2. Three buttons on the right-hand side allow you to <br>
     - Return **Home**; all selections are deleted. This is the same as clicking on the Logo.<br>
     - **Save** a run to your computer.<br>
     - **Print** a PDF of the Results page.<br>
 
-#### Left-hand Box
+#### Left Panel
+
 3. We reduced the number of modules from eight in BP v6 to four in Behave<sup>7</sup> by combining outputs into functional areas: **Surface**, **Crown**, **Contain**, and **Mortality**. 
     - When you select a run type, relevant modules are shown for visual reference.<br>
 4. **Calculators** include many of the tools from BehavePlus v6. New calculators have been added. open in the **Working Area** and, in the future, will be added to the **Results**.<br>
-5. **Settings** allow you to switch between English and metric units for each variable. In an upcoming release, you will be able to convert all variables from one to the other.<br>
-    - We are adding the ability to create and use **Custom Fuel Models** and **Moisture Scenarios**. 
-    - 
+5. **Settings** allow you to switch between English and metric units for all variables or individual variables. To open Settings, click on the blue gear (<img width="30" height="30" alt="Blue Gear in White Box" src="https://github.com/user-attachments/assets/bbb97f7f-2b91-45bf-9623-b415c66a2e3b" />)
+    - In a future release, we will add the ability to create and use **Custom Fuel Models** and **Moisture Scenarios**. Both of these will be uploaded and saved using the FlamMap format.
 
-4. The **Working Area** is the main window for Behave<sup>7</sup>. This is where you identify outputs, enter inputs, and calculate/view results. 
-    a. The first step is to create (**New Run**) or open (**Open an existing Run**) a run by and click **Next**.<br>
-7. Expand the Working Area by clicking on the white ″x″ ( ) on either side panel. To open Settings, click on the white gear ( ). To open the Help, click on the red ″i″ ( ).<br>
-8. Click on the double-arrowed ( ) in the upper right corner of the Working Area window to close both side panels at one time. Click on the white box (white box ( )) to reopen both side panels.<br>
-9. The Help System is context sensitive and will change as you move through the variables. Updates will continue to be made.<br>
+#### Center Panel
+
+6. The **Working Area** is the main window for Behave<sup>7</sup>. This is where you set up a Run, select a Workflow, select Outputs, enter Inputs, and review Results.
+
+7. Closing (Opening) each side panel individually will expand (reduce) the size of the Working Area as follows.
+    - Click on the white ″X″ on either side panel (<img width="30" height="30" alt="White X to close side panels" src="https://github.com/user-attachments/assets/2a3a81e4-7446-49c9-b05d-c8ba3b02d5eb" />) to close it. Click no the "X" for each panel separately. 
+    - Open either side panel to view it, which will will reduce the size of the Working Area. 
+        - Click on the gear (<img width="30" height="30" alt="White Gear" src="https://github.com/user-attachments/assets/806522ac-af95-4d86-98f8-7a6c4cfbaf42" />) on the left-hand side to open the panel containing the Modules, Calculators & Settings.
+        - Click on the "i" (<img width="30" height="31" alt="Orange i, white box, orange border" src="https://github.com/user-attachments/assets/7dc34861-374d-4cd9-bc67-c4361ddbd512" />) on the right-hand side to open the Help panel.
+
+8. Expand (reduce) the size of the Working Area by closing (opening) both size panels at the same time as follows.
+    - Click on the white double-arrow (<img width="30" height="30" alt="White Double Arrow to close side panels and expand Working Area" src="https://github.com/user-attachments/assets/39401abf-adbd-46aa-bad6-ade2b8a64f61" />) in the upper right corner of the Working Area window. 
+    - Click on the white square in the same location (<img width="30" height="30" alt="White bracketed square  to reduce Working Area and open side panels and " src="https://github.com/user-attachments/assets/74250c76-ecab-45b1-8e12-1d2797e71be6" />) to reduce the size of the Working Area and reopen both side panels.<br>
+
+
+#### Right Panel
+
+9. The Help System is context sensitive and will change as you move through the variables. We continue to make updates.<br>
+
+
  
 ### Getting Started
 Use the **Back** and **Next** buttons to navigate to the next tab or screen, one at a time.<br>
