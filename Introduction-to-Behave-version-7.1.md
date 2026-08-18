@@ -8,7 +8,7 @@ Behave<sup>7</sup> is a self-contained program that calculates fire behavior and
 
 There have been many changes to Behave – both major and minor. Everything has been redesigned to provide easier navigation, updates to the code, and development of new calculation methods. For additional information, view the pages linked on the right-hand side and at the bottom of each page. The [Behave website](https://www.frames.gov/behave/home) contains additional information, including videos from past webinars. <i><b>Note:</b> To open the website in a new window, click <b>Ctrl</b> and then the link.</i>
 
-These major changes are organized as follows.<br>
+These changes are organized as follows.<br>
 [1. Interface](#1-interface)<br>
 [2. Calculators](#2-calculators)<br>
 [3. Code Updates](#3-code-updates)<br>
@@ -19,17 +19,25 @@ These major changes are organized as follows.<br>
 Behave<sup>7</sup> has been completely redesigned to give users a simpler interface for users. Our goal is to make the software as easy to navigate as possible, allowing users the ability to select from several different workflows.<br>
 
 ### Chromium Window
-Behave<sup>7</sup> opens in a Chromium window that cannot connect to the internet .There are four sections to the interface: **Header**, **Left Panel**, **Working Area**, and **Right Panel**. The numbers below are related to the numbers in the image that follows.<br>
+Behave<sup>7</sup> opens in a Chromium window that cannot connect to the internet. There are four sections to the interface: **Header**, **Left Panel**, **Working Area**, and **Right Panel**. The numbers below are related to the numbers in the image that follows.<br>
 
+#### Header line
 1. Click on the Logo to delete all selections and return the main screen.<br>
 2. Three buttons in the Header allow you to <br>
-    a. Return **Home**; all selections are deleted. This is the same as clicking on the Logo.<br>
-    b. **Save** a run to your computer.<br>
-    c. **Print** a PDF of the Results page.<br>
-3. The Working Area is the main window for Behave<sup>7</sup>. Here you select a Workflow and Run Type, and identify outputs, enter inputs, and view results. The first step is to create (**New Run**) or open (**Open an existing Run**) a run by and click **Next**.<br>
-4. We reduced the number of modules from eight in BP v6 to four in Behave<sup>7</sup> by combining outputs into functional areas: Surface, Crown, Mortality, and Contain. When you select a run type, relevant modules are shown for visual reference.<br>
-5. Calculators include many of the tools from BehavePlus v6. New calculators have been added. open in the Working Area and, in the future, will be added to the Results.<br>
-6. Settings allow you to switch between English and metric units for each variable. In an upcoming release, you will be able to convert all variables from one to the other.<br>
+    - Return **Home**; all selections are deleted. This is the same as clicking on the Logo.<br>
+    - **Save** a run to your computer.<br>
+    - **Print** a PDF of the Results page.<br>
+
+#### Left-hand Box
+3. We reduced the number of modules from eight in BP v6 to four in Behave<sup>7</sup> by combining outputs into functional areas: **Surface**, **Crown**, **Contain**, and **Mortality**. 
+    - When you select a run type, relevant modules are shown for visual reference.<br>
+4. **Calculators** include many of the tools from BehavePlus v6. New calculators have been added. open in the **Working Area** and, in the future, will be added to the **Results**.<br>
+5. **Settings** allow you to switch between English and metric units for each variable. In an upcoming release, you will be able to convert all variables from one to the other.<br>
+    - We are adding the ability to create and use **Custom Fuel Models** and **Moisture Scenarios**. 
+    - 
+
+4. The **Working Area** is the main window for Behave<sup>7</sup>. This is where you identify outputs, enter inputs, and calculate/view results. 
+    a. The first step is to create (**New Run**) or open (**Open an existing Run**) a run by and click **Next**.<br>
 7. Expand the Working Area by clicking on the white ″x″ ( ) on either side panel. To open Settings, click on the white gear ( ). To open the Help, click on the red ″i″ ( ).<br>
 8. Click on the double-arrowed ( ) in the upper right corner of the Working Area window to close both side panels at one time. Click on the white box (white box ( )) to reopen both side panels.<br>
 9. The Help System is context sensitive and will change as you move through the variables. Updates will continue to be made.<br>
