@@ -6,7 +6,7 @@ Behave<sup>7</sup> is a self-contained program that calculates fire behavior and
     - The JAR file can be installed separately and Windows, macOS and Linux. You will need to install Java or Amazon Corretto separately.
     - The JAR file will use your local browser window, but it will be unable to connect to the internet.
 
-There have been many changes to Behave – both major and minor. Everything has been redesigned to provide easier navigation, updates to the code, and development of new calculation methods.
+There have been many changes to Behave – both major and minor. Everything has been redesigned to provide easier navigation, updates to the code, and development of new calculation methods. For additional information, view the pages linked on the right-hand side and at the bottom of each page. The [Behave website](https://www.frames.gov/behave/home) contains additional information, including videos from past webinars. <i><b>Note:</b> To open the website in a new window, click <b>Ctrl</b> and then the link.</i>
 
 These major changes are organized as follows.<br>
 [1. Interface](#1-interface)<br>
