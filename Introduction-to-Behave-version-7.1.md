@@ -33,31 +33,29 @@ Behave<sup>7</sup> opens in a Chromium window that cannot connect to the interne
 
 3. We reduced the number of modules from eight in BP v6 to four in Behave<sup>7</sup> by combining outputs into functional areas: **Surface**, **Crown**, **Contain**, and **Mortality**. 
     - When you select a run type, relevant modules are shown for visual reference.<br>
-4. **Calculators** include many of the tools from BehavePlus v6. New calculators have been added. open in the **Working Area** and, in the future, will be added to the **Results**.<br>
-5. **Settings** allow you to switch between English and metric units for all variables or individual variables. To open Settings, click on the blue gear (<img width="30" height="30" alt="Blue Gear in White Box" src="https://github.com/user-attachments/assets/bbb97f7f-2b91-45bf-9623-b415c66a2e3b" />)
-    - In a future release, we will add the ability to create and use **Custom Fuel Models** and **Moisture Scenarios**. Both of these will be uploaded and saved using the FlamMap format.
+4. **Calculators** include many of the tools from BehavePlus v6. New calculators have been added. Click on the orange calculator (  
+<img width="25" height="25" alt="Orange Calculator on White Background" src="https://github.com/user-attachments/assets/75a0e209-947b-401a-afbf-fec13e4f970d" /> ) to open the selection window. The calculators open in the **Working Area** and, in the future, will be added to the **Results** of the run.<br>
+5. For now, the **Settings** allow you to switch between English and metric units for some or all variables. To open **Settings**, click on the light blue gear ( <img width="25" height="25" alt="Light Blue Gear on White box" src="https://github.com/user-attachments/assets/1ddc467e-ef51-4dfe-b0e7-d6729efcbff5" /> )
+    - In a future release, we plan to add the ability to create and use **Custom Fuel Models** and **Moisture Scenarios**. For consistency between systems, we will use the [FlamMap Custom Fuel Model File format](https://owfflammaphelp62.firenet.gov/FileTypes/PU_Custom_Fuel_Model_File.htm) and the [FlamMap Initial Fuel Moistures File format](https://owfflammaphelp62.firenet.gov/FileTypes/PU_Initial_Fuel_Moistures.htm).
 
 #### Center Panel
 
 6. The **Working Area** is the main window for Behave<sup>7</sup>. This is where you set up a Run, select a Workflow, select Outputs, enter Inputs, and review Results.
 
 7. Closing (Opening) each side panel individually will expand (reduce) the size of the Working Area as follows.
-    - Click on the white ″X″ on either side panel (<img width="30" height="30" alt="White X to close side panels" src="https://github.com/user-attachments/assets/2a3a81e4-7446-49c9-b05d-c8ba3b02d5eb" />) to close it. Click no the "X" for each panel separately. 
+    - Click on the white ″X″ on either side panel ( <img width="20" height="20" alt="White X with Dark Blue Background" src="https://github.com/user-attachments/assets/2a3a81e4-7446-49c9-b05d-c8ba3b02d5eb" /> ) to close it. Click no the "X" for each panel separately. 
     - Open either side panel to view it, which will will reduce the size of the Working Area. 
-        - Click on the gear (<img width="30" height="30" alt="White Gear" src="https://github.com/user-attachments/assets/806522ac-af95-4d86-98f8-7a6c4cfbaf42" />) on the left-hand side to open the panel containing the Modules, Calculators & Settings.
-        - Click on the "i" (<img width="30" height="31" alt="Orange i, white box, orange border" src="https://github.com/user-attachments/assets/7dc34861-374d-4cd9-bc67-c4361ddbd512" />) on the right-hand side to open the Help panel.
-
+        - Click on the gear ( <img width="20" height="20" alt="White Gear with Orange Background" src="https://github.com/user-attachments/assets/806522ac-af95-4d86-98f8-7a6c4cfbaf42" /> ) on the left-hand side to open the panel containing the Modules, Calculators & Settings.
+        - Click on the "i" ( <img width="20" height="20" alt="White i with Orange background" src="https://github.com/user-attachments/assets/7dc34861-374d-4cd9-bc67-c4361ddbd512" /> ) on the right-hand side to open the Help panel.
 8. Expand (reduce) the size of the Working Area by closing (opening) both size panels at the same time as follows.
-    - Click on the white double-arrow (<img width="30" height="30" alt="White Double Arrow to close side panels and expand Working Area" src="https://github.com/user-attachments/assets/39401abf-adbd-46aa-bad6-ade2b8a64f61" />) in the upper right corner of the Working Area window. 
-    - Click on the white square in the same location (<img width="30" height="30" alt="White bracketed square  to reduce Working Area and open side panels and " src="https://github.com/user-attachments/assets/74250c76-ecab-45b1-8e12-1d2797e71be6" />) to reduce the size of the Working Area and reopen both side panels.<br>
+    - Click on the white double-arrow ( <img width="20" height="20" alt="White Double Arrow with Dark Blue Background" src="https://github.com/user-attachments/assets/39401abf-adbd-46aa-bad6-ade2b8a64f61" /> ) in the upper right corner of the Working Area window. 
+    - Click on the white square in the same location ( <img width="20" height="20" alt="White bracketed square  to reduce Working Area and open side panels and " src="https://github.com/user-attachments/assets/74250c76-ecab-45b1-8e12-1d2797e71be6" /> ) to reduce the size of the Working Area and reopen both side panels.<br>
 
 
 #### Right Panel
 
 9. The Help System is context sensitive and will change as you move through the variables. We continue to make updates.<br>
 
-
- 
 ### Getting Started
 Use the **Back** and **Next** buttons to navigate to the next tab or screen, one at a time.<br>
 
