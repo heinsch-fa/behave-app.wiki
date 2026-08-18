@@ -1,5 +1,5 @@
 ## Introduction
-Behave<sup>7</sup> is a self-contained program that calculates fire behavior and fire effects. - Behave<sup>7</sup> is driven by Amazon Corretto, allowing users to run Behave<sup>7</sup> on Windows, macOS, and Linux. See [[Installation Information]] for more information.
+Behave<sup>7</sup> is a self-contained program that calculates fire behavior and fire effects. - Behave<sup>7</sup> is driven by Amazon Corretto, allowing users to run Behave<sup>7</sup> on Windows, macOS, and Linux. See [[Installation Instructions]] for more information.
 - Windows: Use either the ZIP file or the JAR file
     - The ZIP file is completely self-contained and includes the Jar file (executable file), Amazon Corretto (OpenJDK), and a Chromium window. 
         - The included Chromium window provides an interface and generates all calculations in Behave<sup>7</sup> while ensuring that the software cannot access online resources.
