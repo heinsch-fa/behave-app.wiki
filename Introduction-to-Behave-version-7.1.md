@@ -6,12 +6,12 @@ Behave<sup>7</sup> is a self-contained program that calculates fire behavior and
     - The JAR file can be installed separately and Windows, macOS and Linux. You will need to install Java or Amazon Corretto separately.
     - The JAR file will use your local browser window, but it will be unable to connect to the internet.
 
-There have been many  updates to the code – both major and minor – to include new science and ensure Behave<sup>7</sup> better reflects the code developed for other software (e.g., FOFEM and FlamMap). Major changes are organized as follows.
-    1. Interface
-    2. Calculators
-    3. Code Updates
-    4. Run Type
-    5. Workflows
+There have been many changes to Behave – both major and minor. Everything has been redesigned to provide easier navigation, updates to the code, and development of new calculation methods. These major changes are organized as follows.<br>
+[1. Interface](#1-interface)<br>
+[2. Calculators](#2-calculators)<br>
+[3. Code Updates](#3-code-updates)<br>
+[4. Run Type](#4-run-type)<br>
+[5. Workflows](#5-workflows)<br>
 
 ## 1. Interface
 Behave<sup>7</sup> has been completely redesigned to give users a simpler interface for users. Our goal is to make the software as easy to navigate as possible, allowing users the ability to select from several different workflows.<br>
@@ -58,7 +58,7 @@ Documentation is a critical part of any fire behavior run. In Behave<sup>7</sup>
     - You can add notes to a tab even if no outputs are selected.<br>
     - Notes are saved with the run and shown on the Review Inputs and Results pages. They are also included with the PDF when exported.<br>
 
-## Calculators
+## 2. Calculators
 Tools from BehavePlus v6 have been renamed Calculators, four of which are included in this release.
     - Probability of Ignition (currently Ignite) calculates the Probability of Ignition. It is also included in all modules with Surface fire behavior.<br>
     - 1-Hour Fuel Moisture (currently 1-HR Fuel Moisture) contains the same lookup tables as Fine Dead Fuel Moisture in BP v6, the IRPG, NWCG’s Fire Behavior Field Reference Guide (PMS-437), and NWCG’s Guide to Fire Behavior Assessment (PMS-437-1).<br>
@@ -66,7 +66,7 @@ Tools from BehavePlus v6 have been renamed Calculators, four of which are includ
     - Vapor Pressure Deficit (VPD) is a new calculator. Inputs are Air Temperature and Relative Humidity.<br>
     - **PLUS TWO OTHERS**<br>
 
-## Code Updates
+## 3. Code Updates
 All of the code is available on the [Fire Lab’s GitHub site for Behave](https://github.com/firelab/behave/tree/master/src/behave).
 
 To ensure that Behave<sup>7</sup> contains the best available science and is consistent with other fire behavior and fire effects software, we made the following changes to the code. Because of these changes, results may not exactly match outputs from BehavePlus version 6. However, they should be close to BP v6 and match outputs from the software listed below. 
@@ -100,7 +100,7 @@ The Surface & Contain module includes calculations for surface fire behavior (e.
 
 ## 5. Workflows
 ### Guided Workflow
-The following screenshots outline elements of the Guided Workflow. This will not normally be a component of the Change Log, but since the differences are so great, we hope this is helpful.
+The following screenshots outline elements of the Guided Workflow.
 #### 1. Four Run Types
 Once you select a Workflow, the four types appear. See Run Type for more information.
  
