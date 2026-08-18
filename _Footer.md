@@ -5,9 +5,9 @@ This wiki contains seven pages that provide detailed information related to Beha
 - [[Introduction to Behave version 7.1]]
 - [[Frequently Asked Questions (FAQs)]]
 - [[Installation Instructions]]
+- [[Release Notice]]
 - [[Known Bugs]]
 - [[License]]
-- [[Release Notice]]
 - [[Change Log]]
 - [[Summary of Changes]]
 
