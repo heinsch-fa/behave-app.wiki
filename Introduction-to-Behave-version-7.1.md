@@ -1,10 +1,18 @@
-## Introduction
-Behave<sup>7</sup> is a self-contained program that calculates fire behavior and fire effects. - Behave<sup>7</sup> is driven by Amazon Corretto, allowing users to run Behave<sup>7</sup> on Windows, macOS, and Linux. See [[Installation Instructions]] for more information.
-- Windows: Use either the ZIP file or the JAR file
-    - The ZIP file is completely self-contained and includes the Jar file (executable file), Amazon Corretto (OpenJDK), and a Chromium window. 
+# Introduction
+Behave<sup>7</sup> is a self-contained program that calculates fire behavior and fire effects. The software is driven by Amazon Corretto, allowing users to run Behave<sup>7</sup> on **Windows**, **macOS**, and **Linux**. See [[Installation Instructions]] for more information.
+- **Windows**: Use either the **ZIP** file or the **JAR** file (described below under macOS and Linux).
+    - The **ZIP** file is completely self-contained and includes the Jar file (executable file), Amazon Corretto (OpenJDK), and a Chromium window. 
         - The included Chromium window provides an interface and generates all calculations in Behave<sup>7</sup> while ensuring that the software cannot access online resources.
-    - The JAR file can be installed separately and Windows, macOS and Linux. You will need to install Java or Amazon Corretto separately.
+- **macOS and Linux**: Use the **JAR** file.
+    - The **JAR** file is installed separately on Windows, macOS and Linux. 
+    - You need to install Java or Amazon Corretto separately.
     - The JAR file will use your local browser window, but it will be unable to connect to the internet.
+
+To open Behave, navigate to the location where you saved the program (ZIP or JAR) file (e.g, **C:\Workspace\Behave7**). It can take a couple of minutes for Behave<sup>7</sup> to load, so please be patient.
+- If you are using the **ZIP** file, double-click on the file **Behave7.exe**.
+- If you are using the **JAR** file, navigate to the app folder and click on **behave7.jar**.
+
+<p align="center"><img width="1476" height="396" alt="File names for ZIP and JAR files end in EXE and JAR, respectively" src="https://github.com/user-attachments/assets/9428ed5a-de62-4a19-8105-4f690790f7f9" /></p>
 
 There have been many changes to Behave – both major and minor. Everything has been redesigned to provide easier navigation, updates to the code, and development of new calculation methods. For additional information, view the pages linked on the right-hand side and at the bottom of each page. The [Behave website](https://www.frames.gov/behave/home) contains additional information, including videos from past webinars. <i><b>Note:</b> To open the website in a new window, click <b>Ctrl</b> and then the link.</i>
 
@@ -16,13 +24,10 @@ These changes are organized as follows.
 - [4. Run Types](#4-run-type)<br>
 - [5. Workflows](#5-workflows)<br>
 
-## 1. Interface
-Behave<sup>7</sup> has been completely redesigned to give users a simpler interface for users. Our goal is to make the software as easy to navigate as possible, allowing users the ability to select from several different workflows.<br>
+# 1. Interface
+Behave<sup>7</sup> has been completely redesigned to give users a simpler interface for users. Our goal is to make the software as easy to navigate as possible, allowing users the ability to select from several different workflows.<br> 
 
-### Chromium Window
-Behave<sup>7</sup> opens in a Chromium window that cannot connect to the internet. 
-
-### Sections 
+## Navigating through the System 
 There are four sections to the interface: **Header**, **Left Panel**, **Working Area**, and **Right Panel**. 
 
 <p align="center"><img width="600" height="401" alt="Behave7_HomeScreen_Map" src="https://github.com/user-attachments/assets/4f97a385-8321-43d4-9b87-3fca9258b550" />
@@ -32,27 +37,27 @@ Numbers are used to match elements in the image with the descriptions below the 
 
 <p align="center"><img width="960" height="642" alt="Behave version 7HomeScreen with numbers marking elements described below" src="https://github.com/user-attachments/assets/19e8dbee-841a-46e9-ba58-b63850d870d0" /></p>
 
-#### Header
+### Header
 
-1. Click on the Logo to delete all selections and return the main screen.<br>
+1. Click on the **Logo** to delete all selections and return the main screen.<br>
 2. Three buttons on the right-hand side allow you to <br>
     - Return **Home**; all selections are deleted. This is the same as clicking on the Logo.<br>
     - **Save** a run to your computer.<br>
     - **Print** a PDF of the Results page.<br>
 
-#### Left Panel
+### Left Panel
 
 3. We reduced the number of modules from eight in BehavePlus v6 to four in Behave<sup>7</sup> by combining outputs into four functional areas: **Surface**, **Crown**, **Contain**, and **Mortality**. 
     - When you select a run type, the relevant modules are shown for visual reference and to remind users of the models used in the calculation.<br>
-4. There are currently six **Calculators** in Behave<sup>7</sup>, which include four of the tools from BehavePlus v6 and two new ones. Click on the orange calculator ( <img width="25" height="25" alt="Orange Calculator on White Background" src="https://github.com/user-attachments/assets/75a0e209-947b-401a-afbf-fec13e4f970d" /> ) to open the selection window. Calculators open in the **Working Area** and, in the future, you will be able to save the outputs from them. In the meantime, you will need to take a screenshot of the Calculator to save your results.<br>
+4. There are currently six **Calculators** in Behave<sup>7</sup>, which include four tools from BehavePlus v6 and two new ones. Click on the orange calculator ( <img width="25" height="25" alt="Orange Calculator on White Background" src="https://github.com/user-attachments/assets/75a0e209-947b-401a-afbf-fec13e4f970d" /> ) to open the selection window. Calculators open in the **Working Area** and, in the future, you will be able to save the outputs from them. In the meantime, you will need to take a screenshot of the Calculator to save your results.<br>
 5. For now, the **Settings** only allow you to switch between English and metric units for some or all variables. To open **Settings**, click on the light blue gear ( <img width="25" height="25" alt="Light Blue Gear on White box" src="https://github.com/user-attachments/assets/1ddc467e-ef51-4dfe-b0e7-d6729efcbff5" /> )
     - In an upcoming release, we plan to add the ability to create and use **Custom Fuel Models** and **Custom Moisture Scenarios**. For consistency between systems, we will use the FlamMap [Custom Fuel Model File format](https://owfflammaphelp62.firenet.gov/FileTypes/PU_Custom_Fuel_Model_File.htm) and the FlamMap [Initial Fuel Moistures File format](https://owfflammaphelp62.firenet.gov/FileTypes/PU_Initial_Fuel_Moistures.htm).
 
-#### Center Panel
+### Center Panel
 
-6. The **Working Area** is the main window for Behave<sup>7</sup>. This is where you set up a Run, select a Workflow, select Outputs, enter Inputs, and review Results.
+6. The **Working Area** is the main window for Behave<sup>7</sup>. This is where you **set up a Run**, **select a Workflow**, **select Outputs**, **enter Inputs**, and **review Results**.
 
-7. Closing (Opening) each side panel individually will expand (reduce) the size of the Working Area as follows.
+7. Closing (Opening) each side panel individually will expand (reduce) **the size of the Working Area** as follows.
     - Click on the white ″X″ on either side panel ( <img width="20" height="20" alt="White X with Dark Blue Background" src="https://github.com/user-attachments/assets/2a3a81e4-7446-49c9-b05d-c8ba3b02d5eb" /> ) to close it. Click no the "X" for each panel separately. 
     - Open either side panel to view it, which will will reduce the size of the Working Area. 
         - Click on the gear ( <img width="20" height="20" alt="White Gear with Orange Background" src="https://github.com/user-attachments/assets/806522ac-af95-4d86-98f8-7a6c4cfbaf42" /> ) on the left-hand side to open the panel containing the Modules, Calculators & Settings.
@@ -61,25 +66,26 @@ Numbers are used to match elements in the image with the descriptions below the 
     - Click on the white double-arrow ( <img width="20" height="20" alt="White Double Arrow with Dark Blue Background" src="https://github.com/user-attachments/assets/39401abf-adbd-46aa-bad6-ade2b8a64f61" /> ) in the upper right corner of the Working Area window. 
     - Click on the white square in the same location ( <img width="20" height="20" alt="White bracketed square  to reduce Working Area and open side panels and " src="https://github.com/user-attachments/assets/74250c76-ecab-45b1-8e12-1d2797e71be6" /> ) to reduce the size of the Working Area and reopen both side panels.<br>
 
+### Right Panel
 
-#### Right Panel
+9. The **Help System** is context sensitive and will change as you move through the variables. We continue to make updates.<br>
 
-9. The Help System is context sensitive and will change as you move through the variables. We continue to make updates.<br>
-
-### Getting Started
+## Getting Started
 Use the **Back** and **Next** buttons to navigate to the next tab or screen, one at a time.<br>
 
-1. To begin, select **New Run** or **Open an existing run** and click **Next**. Outputs are stored with a run; you no longer have to recalculate the run when you open it. <i>Behave<sup>7</sup> is not backwards compatible</i>; only Behave<sup>7</sup> runs can be opened.<br>
-2. Next, select a **Workflow** (Guided or Standard) and click **Next**. 
-    - The Guided Workflow was created to introduce new users to Behave<sup>7</sup>. 
-    - The Standard Workflow is similar to the current BP v6 worksheet.<br>
+1. Select either **New Run** or **Open an existing run** - and click **Next**. 
+    - Outputs are stored with a run, so you do not have to recalculate the run when you open it. 
+    - <i>Behave<sup>7</sup> is not backwards compatible</i>; only Behave<sup>7</sup> files can be opened.<br>
+2. Select a **Workflow** (Guided or Standard) and click **Next**. 
+    - The **Guided Workflow** was created to introduce new users to Behave<sup>7</sup>. 
+    - The **Standard Workflow** was created for users who are familiar with BehavePlus version 6. This Workflow is similar to the BP v6 worksheet.<br>
 3. Then, select a **Run Type** and click **Next**.<br>
 4. At this point both outputs and inputs can be accessed in the **Working Area**. You <u>must</u> select outputs first. Required inputs are based on the outputs you have selected. Once you have selected at least one output, you can navigate through the run in three ways.<br>
     a. Use the **Tabs** to quickly navigate through the system. The **Outputs** tab and **Inputs** tabs at the upper right-hand corner of the screen allow you to switch between them.<br>
     b. **Review Inputs** allows you to check all of the inputs to ensure they are correct. If inputs are missing, the word Required ( ) appears next to it. Click on Change Selection to return to the correct tab to add it. Return to the Review Inputs to continue. When you are ready, click Run.<br>
     c. The next window is the **Review Run** window where you can modify outputs. When you click **Next**, the Results appear.<br>
 
-### Progress Bar
+## Progress Bar
 The Progress Bar at the top of the window to navigate between various sections of the workflow. You cannot click on sections connected by a light blue line until you have met the requirements (e.g., added all inputs to calculate a run).
     - Module Output Selections shows the outputs available for each module, separated into tabs by type of output.<br>
     - Module Input Selections generates the inputs required to calculate the specified outputs. These are separated into tabs by input type.<br>
@@ -87,7 +93,7 @@ The Progress Bar at the top of the window to navigate between various sections o
     - Review Run allows you to select outputs in map units, enable Table Shading, specify graph axes, and set the minimum and maximum values for each axis.<br>
     - Results are provided as formatted inputs, with tables and graphs of selected outputs. You select most outputs, and others are automatically generated.<br>
 
-### Documentation
+## Documentation
 Documentation is a critical part of any fire behavior run. In Behave<sup>7</sup> you can add notes on any page. You can add Notes on any tab. Notes will appear on the original tab, Review Inputs, and Results pages. 
     - To create them, click on the + Show Notes button at the top of the screen.<br> 
     - Then click on the **+ Add Notes** button on each tab within the Outputs and Inputs.<br>
@@ -96,7 +102,7 @@ Documentation is a critical part of any fire behavior run. In Behave<sup>7</sup>
     - You can add notes to a tab even if no outputs are selected.<br>
     - Notes are saved with the run and shown on the Review Inputs and Results pages. They are also included with the PDF when exported.<br>
 
-## 2. Calculators
+# 2. Calculators
 Tools from BehavePlus v6 have been renamed Calculators, four of which are included in this release.
     - Probability of Ignition (currently Ignite) calculates the Probability of Ignition. It is also included in all modules with Surface fire behavior.<br>
     - 1-Hour Fuel Moisture (currently 1-HR Fuel Moisture) contains the same lookup tables as Fine Dead Fuel Moisture in BP v6, the IRPG, NWCG’s Fire Behavior Field Reference Guide (PMS-437), and NWCG’s Guide to Fire Behavior Assessment (PMS-437-1).<br>
@@ -104,68 +110,76 @@ Tools from BehavePlus v6 have been renamed Calculators, four of which are includ
     - Vapor Pressure Deficit (VPD) is a new calculator. Inputs are Air Temperature and Relative Humidity.<br>
     - **PLUS TWO OTHERS**<br>
 
-## 3. Code Updates
+# 3. Code Updates
 All of the code is available on the [Fire Lab’s GitHub site for Behave](https://github.com/firelab/behave/tree/master/src/behave).
 
 To ensure that Behave<sup>7</sup> contains the best available science and is consistent with other fire behavior and fire effects software, we made the following changes to the code. Because of these changes, results may not exactly match outputs from BehavePlus version 6. However, they should be close to BP v6 and match outputs from the software listed below. 
 
-### Surface and Crown Fire Behavior
+## Surface and Crown Fire Behavior
 Fire behavior code from [FlamMap version 6.2](https://research.fs.usda.gov/firelab/projects/flammap) is included in Behave<sup>7</sup>. Surface fire rate of spread (Rothermel 1972) was modified slightly to account for changes between a point and spatial system (e.g., canopy shape). Both crown fire models are included. The Rothermel (199x) crown fire model was modified by Finney (2004) for use in FlamMap. The FlamMap code for the crown fire model developed by Scott and Reinhardt (2005) was also used. While the equations for flame length from a surface fire (Byram 195x) and crown fire (Thomas 1972) are the same, results may be different as a result of changes to spread rate. To match FlamMap and WFDSS, **Maximum Effective Wind Speed Limit** has been removed from Behave<sup>7</sup> ([Andrews 2013](https://research.fs.usda.gov/treesearch/44352)).
 
-### Probability of Morality
+## Probability of Morality
 The code in [First Order Fire Effects Model (FOFEM) version 6.7](https://research.fs.usda.gov/firelab/products/dataandtools/fofem/spatialfofem-fire-effects-model) has replaced the code from BehavePlus v6, as FOFEM contains newer code and recent species-specific mortality models.
 
-### Probability of Containment
+## Probability of Containment
 The code for fire containment had been updated for the [Wildland Fire Investment Planning System (WFIPS)](https://research.fs.usda.gov/firelab/products/dataandtools/wildland-fire-investment-planning-system-wfips) and was added to Behave.
 
-### Other Changes
+## Other Changes
 Code from BP v6 was reorganized into code blocks that are separate from the interface. We have been working to ensure answers did not change with the transition. Let us know if you have found a difference, remembering that the code may have changed (Code Updates). 
 
-## 4. Run Types
-There are four different types of runs: Surface Only, Surface & Crown, Surface & Mortality, and Surface & Contain. Each one is described below.
+# 4. Run Types
+There are four different types of runs: **Surface Only**, **Surface & Crown**, **Surface & Mortality**, and [text](url). Each one is described below.
 
-### Surface Only
-The Surface Only module includes calculations for surface fire behavior (e.g., probability of ignition, rate of spread, and flame length), fire size (e.g., fire area and perimeter), and spotting distance (from a burning pile and from a wind-driven [grass] fire).
+## Surface Only
+The **Surface Only** module includes calculations for <i>surface fire behavior</u> (e.g., probability of ignition, rate of spread, and flame length), fire size (e.g., fire area and perimeter), and <i>spotting distance</u> from a burning pile or from a wind-driven [grass] fire.
+- To calculate **Maximum Spotting Distance from a Burning Pile**, do not select any fire behavior outputs. The model assumes that fire will not spread between the piles, but it can spread by spotting into receptive fuel.
+- The **Maximum Spotting Distance from a Wind-Driven Surface Fire** model is only valid for grass fires. Therefore, the inputs will only include those fuel models that meet those criteria. 
 
-### Surface & Crown
-The Surface & Crown module includes calculations for surface and crown fire behavior (e.g., probability of ignition, fire type, rate of spread, and flame length), fire size (e.g., fire area and perimeter), spotting distance (from torching trees and from an active crown fire). A single set of outputs for fire behavior (rate of spread and flame length) for surface and crown fire. The output values are reported by Fire Type, which is an automatic output.
+## Surface & Crown
+The Surface & Crown module includes calculations for surface and crown fire behavior (e.g., probability of ignition, fire type, rate of spread, and flame length), fire size (e.g., fire area and perimeter), spotting distance (from torching trees and from an active crown fire). 
+- A single set of outputs for fire behavior (rate of spread and flame length) for surface and crown fire. 
+- Output values are reported by Fire Type, which is an automatic output.
 
-### Surface & Mortality
-The Surface & Mortality module includes calculations for surface fire behavior (e.g., probability of ignition, rate of spread, and flame length) and first order fire effects (e.g., probability of mortality, scorch height, crown length scorched, and crown volume scorched). The user selects Surface outputs of interest. Mortality outputs are generated automatically and are, therefore, not shown in the Output tabs.
+## Surface & Mortality
+The Surface & Mortality module includes calculations for surface fire behavior (e.g., probability of ignition, rate of spread, and flame length) and first order fire effects (e.g., probability of mortality, scorch height, crown length scorched, and crown volume scorched). 
+- The user selects Surface outputs of interest. 
+- Mortality outputs are generated automatically and are, therefore, not shown in the Output tabs.
 
-### Surface & Contain
-The Surface & Contain module includes calculations for surface fire behavior (e.g., probability of ignition, rate of spread, and flame length) and containment (e.g., contain status, contained area, and fireline constructed). A new option to  Minimum Fireline Production Required for Containment has been developed, in which you do not need to enter any resources. By knowing the minimum fireline protection required, you can better identify the resources actually needed for the projected fire behavior. The method for identifying and entering resources to ensure containment is also available. Note: The Contain Status Withdrawn is now Exhausted as reported in WFIPS. This change clarifies that the resource has timed out.
+## Surface & Contain
+The Surface & Contain module includes calculations for surface fire behavior (e.g., probability of ignition, rate of spread, and flame length) and containment (e.g., contain status, contained area, and fireline constructed). THere are two methods for estimating containment.
+- 
+- A new option to  Minimum Fireline Production Required for Containment has been developed, in which you do not need to enter any resources. By knowing the minimum fireline protection required, you can better identify the resources actually needed for the projected fire behavior. The method for identifying and entering resources to ensure containment is also available. Note: The Contain Status Withdrawn is now Exhausted as reported in WFIPS. This change clarifies that the resource has timed out.
 
-## 5. Workflows
-### Guided Workflow
+# 5. Workflows
+## Guided Workflow
 The following screenshots outline elements of the Guided Workflow.
-#### 1. Four Run Types
+### 1. Four Run Types
 Once you select a Workflow, the four types appear. See Run Type for more information.
  
-#### 2. Module Outputs and Notes
+### 2. Module Outputs and Notes
 Outputs are requested first as shown below for Surface Only. 
  
-#### 3. Module Inputs Are Based on Selected Outputs
+### 3. Module Inputs Are Based on Selected Outputs
 Behave<sup>7</sup> only requests values for those inputs required to calculate selected outputs.
  
-#### 4. Some Outputs Are Calculated Automatically
+### 4. Some Outputs Are Calculated Automatically
 Some outputs are automatically calculated, such as the outputs for Surface & Mortality (below) and Surface & Crown, in which Fire Type is automatically calculated.
  
-#### Inputs for Mortality Are Selected by Geographic Area
+### Inputs for Mortality Are Selected by Geographic Area
 Several inputs allow you to select options by category. Mortality Tree Species is provided by geographic area (GACC). This list was created by FIA staff. 
  
-#### Containment Resources Are Added Individually
+### Containment Resources Are Added Individually
 Resources are now added individually by clicking on Add Resource. If they are not added, Behave<sup>7</sup> calculates the Minimum Fireline Production Required for Containment.
  
-### Standard Workflow
+## Standard Workflow
 Select the Standard Workflow after choosing a new run or to open a saved run. As mentioned previously, the Standard Workflow consists of two pages: Outputs and Inputs. 
 
-#### 1. Outputs
+### 1. Outputs
 Outputs are related to the selected Run Type and are listed in the same order as they appear in the Guided Workflow. Subheaders are colored-coded by module (Surface is green; Crown is peach; Contain is pink). The Standard Workflow contains a shorter Progress Bar since there are fewer pages. The meaning of each step has not changed. Since all inputs are on a single page, there is no Review Inputs tab.
  
 The white drop-down menu at the upper right-hand side of the Working Area allows you to navigate to a specific subheader. Once you have selected the outputs, click Next.
  
-#### 2. Inputs
+### 2. Inputs
 Once the outputs are selected, you can enter the inputs. Most functionality of the Guided Workflow is retained. 
     - While you cannot select fuel models by fuel type yet, clicking on **+ Show Options** lists all of the Fuel Models. **Moisture Scenarios** can be selected in the same way. Click to select a fuel model.<br>
     - You can also begin typing the fuel model code (e.g., SH5), number (e.g., 145), or name in the **Search Bar** to find them.<br>
