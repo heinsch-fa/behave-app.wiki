@@ -16,9 +16,7 @@ Your first level of technical support is provided through your local support cha
     - Decimals can be added to the criteria for Table Shading Filters, even if they have not been applied to the outputs.
     - Rounding results in the Table Shading Filters also apply to the Output Tables, providing consistency among results.
 
-
-
-### There is consistency between rounding results in the Output Tables and the Filters
+- There is consistency between rounding results in the Output Tables and the Filters
 
 ## Results Display
 - When Results include **Fire Type**, the Output Tables have an Optional color code, based on whether a fire is Surface, Torching, or Crowning
