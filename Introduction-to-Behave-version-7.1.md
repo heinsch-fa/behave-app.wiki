@@ -20,28 +20,32 @@ Behave<sup>7</sup> has been completely redesigned to give users a simpler interf
 
 ### Chromium Window
 Behave<sup>7</sup> opens in a Chromium window that cannot connect to the internet .There are four sections to the interface: **Header**, **Left Panel**, **Working Area**, and **Right Panel**. The numbers below are related to the numbers in the image that follows.<br>
-- a. Click on the Logo to delete all selections and return the main screen.<br>
-- b. Three buttons in the Header allow you to <br>
-    - Return **Home**; all selections are deleted. This is the same as clicking on the Logo.<br>
-    - **Save** a run to your computer.<br>
-    - **Print** a PDF of the Results page.<br>
-- c. The Working Area is the main window for Behave<sup>7</sup>. Here you select a Workflow and Run Type, and identify outputs, enter inputs, and view results. The first step is to create (**New Run**) or open (**Open an existing Run**) a run by and click **Next**.<br>
-- d. We reduced the number of modules from eight in BP v6 to four in Behave<sup>7</sup> by combining outputs into functional areas: Surface, Crown, Mortality, and Contain. When you select a run type, relevant modules are shown for visual reference.<br>
-- e. Calculators include many of the tools from BehavePlus v6. New calculators have been added. open in the Working Area and, in the future, will be added to the Results.<br>
-- f. Settings allow you to switch between English and metric units for each variable. In an upcoming release, you will be able to convert all variables from one to the other.<br>
-- g. Expand the Working Area by clicking on the white ″x″ ( ) on either side panel. To open Settings, click on the white gear ( ). To open the Help, click on the red ″i″ ( ).<br>
-- h. Click on the double-arrowed ( ) in the upper right corner of the Working Area window to close both side panels at one time. Click on the white box (white box ( )) to reopen both side panels.<br>
- - i. The Help System is context sensitive and will change as you move through the variables. Updates will continue to be made.<br>
+
+1. Click on the Logo to delete all selections and return the main screen.<br>
+2. Three buttons in the Header allow you to <br>
+    a. Return **Home**; all selections are deleted. This is the same as clicking on the Logo.<br>
+    b. **Save** a run to your computer.<br>
+    c. **Print** a PDF of the Results page.<br>
+3. The Working Area is the main window for Behave<sup>7</sup>. Here you select a Workflow and Run Type, and identify outputs, enter inputs, and view results. The first step is to create (**New Run**) or open (**Open an existing Run**) a run by and click **Next**.<br>
+4. We reduced the number of modules from eight in BP v6 to four in Behave<sup>7</sup> by combining outputs into functional areas: Surface, Crown, Mortality, and Contain. When you select a run type, relevant modules are shown for visual reference.<br>
+5. Calculators include many of the tools from BehavePlus v6. New calculators have been added. open in the Working Area and, in the future, will be added to the Results.<br>
+6. Settings allow you to switch between English and metric units for each variable. In an upcoming release, you will be able to convert all variables from one to the other.<br>
+7. Expand the Working Area by clicking on the white ″x″ ( ) on either side panel. To open Settings, click on the white gear ( ). To open the Help, click on the red ″i″ ( ).<br>
+8. Click on the double-arrowed ( ) in the upper right corner of the Working Area window to close both side panels at one time. Click on the white box (white box ( )) to reopen both side panels.<br>
+9. The Help System is context sensitive and will change as you move through the variables. Updates will continue to be made.<br>
  
 ### Getting Started
 Use the **Back** and **Next** buttons to navigate to the next tab or screen, one at a time.<br>
-      a. To begin, select **New Run** or **Open an existing run** and click **Next**. Outputs are stored with a run; you no longer have to recalculate the run when you open it. **Behave<sup>7</sup> is not backwards compatible**; only Behave<sup>7</sup> runs can be opened.<br>
-      b. Next, select a **Workflow** (Guided or Standard) and click **Next**. The Guided Workflow was created to introduce new users to Behave<sup>7</sup>. The Standard Workflow is similar to the current BP v6 worksheet.<br>
-      c. Then, select a Run Type and click Next.<br>
-      d. At this point both outputs and inputs can be accessed in the **Working Area**. You <u>must</u> select outputs first. Required inputs are based on the outputs you have selected. Once you have selected at least one output, you can navigate through the run in three ways.<br>
-      e. Use Tabs to quickly navigate through the system. The Outputs and Inputs tabs at the upper right-hand corner of the screen allows you to switch between them.<br>
-      f. Review Inputs allows you to check all of the inputs to ensure they are correct. If inputs are missing, the word Required ( ) appears next to it. Click on Change Selection to return to the correct tab to add it. Return to the Review Inputs to continue. When you are ready, click Run.<br>
-      g. The next window is the **Review Run** window where you can modify outputs. When you click **Next**, the Results appear.<br>
+
+1. To begin, select **New Run** or **Open an existing run** and click **Next**. Outputs are stored with a run; you no longer have to recalculate the run when you open it. <i>Behave<sup>7</sup> is not backwards compatible</i>; only Behave<sup>7</sup> runs can be opened.<br>
+2. Next, select a **Workflow** (Guided or Standard) and click **Next**. 
+    - The Guided Workflow was created to introduce new users to Behave<sup>7</sup>. 
+    - The Standard Workflow is similar to the current BP v6 worksheet.<br>
+3. Then, select a **Run Type** and click **Next**.<br>
+4. At this point both outputs and inputs can be accessed in the **Working Area**. You <u>must</u> select outputs first. Required inputs are based on the outputs you have selected. Once you have selected at least one output, you can navigate through the run in three ways.<br>
+    a. Use the **Tabs** to quickly navigate through the system. The **Outputs** tab and **Inputs** tabs at the upper right-hand corner of the screen allow you to switch between them.<br>
+    b. **Review Inputs** allows you to check all of the inputs to ensure they are correct. If inputs are missing, the word Required ( ) appears next to it. Click on Change Selection to return to the correct tab to add it. Return to the Review Inputs to continue. When you are ready, click Run.<br>
+    c. The next window is the **Review Run** window where you can modify outputs. When you click **Next**, the Results appear.<br>
 
 ### Progress Bar
 The Progress Bar at the top of the window to navigate between various sections of the workflow. You cannot click on sections connected by a light blue line until you have met the requirements (e.g., added all inputs to calculate a run).
