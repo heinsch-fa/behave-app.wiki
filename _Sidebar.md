@@ -1,4 +1,5 @@
 * [[Home]]
+* [[Introduction to Behave version 7.1]]
 * [[Frequently Asked Questions (FAQs)]]
 * [[Installation Instructions]]
 * [[Release Notice]]
