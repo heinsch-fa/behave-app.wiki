@@ -8,12 +8,13 @@ Behave<sup>7</sup> is a self-contained program that calculates fire behavior and
 
 There have been many changes to Behave – both major and minor. Everything has been redesigned to provide easier navigation, updates to the code, and development of new calculation methods. For additional information, view the pages linked on the right-hand side and at the bottom of each page. The [Behave website](https://www.frames.gov/behave/home) contains additional information, including videos from past webinars. <i><b>Note:</b> To open the website in a new window, click <b>Ctrl</b> and then the link.</i>
 
-These changes are organized as follows.<br>
-[1. Interface](#1-interface)<br>
-[2. Calculators](#2-calculators)<br>
-[3. Code Updates](#3-code-updates)<br>
-[4. Run Type](#4-run-type)<br>
-[5. Workflows](#5-workflows)<br>
+These changes are organized as follows.
+
+- [1. Interface](#1-interface)<br>
+- [2. Calculators](#2-calculators)<br>
+- [3. Code Updates](#3-code-updates)<br>
+- [4. Run Types](#4-run-type)<br>
+- [5. Workflows](#5-workflows)<br>
 
 ## 1. Interface
 Behave<sup>7</sup> has been completely redesigned to give users a simpler interface for users. Our goal is to make the software as easy to navigate as possible, allowing users the ability to select from several different workflows.<br>
@@ -120,7 +121,7 @@ The code for fire containment had been updated for the [Wildland Fire Investment
 ### Other Changes
 Code from BP v6 was reorganized into code blocks that are separate from the interface. We have been working to ensure answers did not change with the transition. Let us know if you have found a difference, remembering that the code may have changed (Code Updates). 
 
-## 4. Run Type
+## 4. Run Types
 There are four different types of runs: Surface Only, Surface & Crown, Surface & Mortality, and Surface & Contain. Each one is described below.
 
 ### Surface Only
