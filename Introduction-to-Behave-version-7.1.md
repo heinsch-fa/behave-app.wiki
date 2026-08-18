@@ -19,7 +19,15 @@ These changes are organized as follows.<br>
 Behave<sup>7</sup> has been completely redesigned to give users a simpler interface for users. Our goal is to make the software as easy to navigate as possible, allowing users the ability to select from several different workflows.<br>
 
 ### Chromium Window
-Behave<sup>7</sup> opens in a Chromium window that cannot connect to the internet. There are four sections to the interface: **Header**, **Left Panel**, **Working Area**, and **Right Panel**. Numbers are used to describe items within the image.<br>
+Behave<sup>7</sup> opens in a Chromium window that cannot connect to the internet. 
+
+### Sections 
+There are four sections to the interface: **Header**, **Left Panel**, **Working Area**, and **Right Panel**. 
+
+<p align="center"><img width="600" height="401" alt="Behave7_HomeScreen_Map" src="https://github.com/user-attachments/assets/4f97a385-8321-43d4-9b87-3fca9258b550" />
+</p>
+
+Numbers are used to match elements in the image with the descriptions below the image.<br>
 
 <p align="center"><img width="960" height="642" alt="Behave version 7HomeScreen with numbers marking elements described below" src="https://github.com/user-attachments/assets/19e8dbee-841a-46e9-ba58-b63850d870d0" /></p>
 
