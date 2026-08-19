@@ -119,18 +119,21 @@ Navigation through a Run is determined by the selected Workflow.
 There are three different Progress Bars at the top of the window to navigate between various sections of the workflow. You cannot click on sections connected by a light blue line until you have met the requirements (e.g., added all inputs to calculate a run). Clicking at any point on the dark blue line will take you to that section of the analysis.
 
 ### Set-up a Run
-    - The progress bar when you are setting up the run contains three sections: **Home**, **Workflow**, and **Run Selection**.
-<p align="center"><img width="474" height="100" alt="Progress Bar for setting up a run" src="https://github.com/user-attachments/assets/aa7f436c-3e6a-4196-b40b-67cde6238bc0" /></p>
+The progress bar when you are setting up the run contains three sections: **Home**, **Workflow**, and **Run Selection**.
 
-    - Once you have selected a **Run Type** and clicked **Next**, you will get a Progress Bar for either the Guided or Standard Workflow.
+<p align="center"><img width="425" height="96" alt="Progress Bar to set up a run" src="https://github.com/user-attachments/assets/fa9f5396-8d0c-47fc-b28b-05fd6b9060bc" /></p>
+
+Once you have selected a **Run Type** and clicked **Next**, you will get a Progress Bar for either the Guided or Standard Workflow.
 
 ### Guided Workflow
 The Progress Bar for the Guided Workflow contains five sections: Output Selections, Input Selections, Review Inputs, Review Run, and Results. Each of these sections is described in [Getting Started](#getting-started).
-<p align="center"><img width="953" height="100" alt="Progress Bar for Guided Workflow" src="https://github.com/user-attachments/assets/ffe5b685-9b79-4276-b186-b39d32b804dc" /></p>
+
+<p align="center"><img width="948" height="96" alt="ProgressBar_GuidedWorkflow_Final" src="https://github.com/user-attachments/assets/3ce10ee6-5dff-40b2-8425-3f01df7e41f8" /></p>
 
 ### Standard Workflow
 The Progress bar for the Standard Workflow contains four sections: Output Selections, Input Selections, Review Run, and Results. Since all inputs are on a single page, there is no need to Review Inputs.
-<p align="center"><img width="778" height="100" alt="Progress Bar for Standard Workflow" src="https://github.com/user-attachments/assets/8bc294d6-d157-4929-98a6-f887e6ceb05e" /></p>
+
+<p align="center"><img width="742" height="96" alt="Progress Bar for Standard Workflow" src="https://github.com/user-attachments/assets/15399534-dbb8-4489-8f84-f3fc66d2a4ec" /></p>
 
 ## Notes
 Documentation is a critical part of any fire behavior run. In Behave<sup>7</sup> you can **Add Notes** on any page. Notes appear in the all output and input tabs as well as the Review Inputs, and Results pages. You can also Add Notes on both the Review Inputs and Results pages.
