@@ -94,18 +94,18 @@ Navigation through a Run is determined by the selected Workflow.
         - **Outputs** and **Inputs** tabs in the upper right-hand corner of the Working Area allow you to switch between the Outputs and Inputs.
         - Progress Bar located above the Working Area. also allows you to switch between the Outputs and Inputs<br>
     - Standard Workflow
-        - There are only two pages in the **Standard Workflow**: Output Selections and Input Selections.
-        - The Run Type is part of the page name (e.g., Surface & Crown Outputs, Surface & Crown Inputs)
-        - Navigate between the two pages using just as you would in the Guided Workflow with one exception.
+        - There are only two pages in the **Standard Workflow**: **Output Selections** and **Input Selections**.
+        - The **Run Type** is part of the page name (e.g., Surface & Crown Outputs, Surface & Crown Inputs)
+        - Navigate between the two pages using just as you would in the **Guided Workflow** with one exception.
             - Navigate within a page by scrolling down the page or using the drop-down menu below the Outputs and Inputs tabs.
 
 5. The **Review Inputs** tab is part of the Guided Workflow. It allows you to check all of the inputs to ensure they are correct. 
     - If inputs are missing, the word **Required** ( <img width="84" height="20" alt="Warning that a required input is missing" src="https://github.com/user-attachments/assets/bed9b643-9e85-42cf-9f91-0ad05cda85cc" /> ) appears next to it. 
     - Click on **Change Selection** to return to the Input tab to correct it. 
     - Return to the **Review Inputs** to continue. When you are ready, click **Run**.<br> <i>**Note:** You cannot click **Run** until all inputs are entered.</i>
-    - In the Standard Workflow, the **Run** button will not appear until you have entered all inputs have been entered and clicked outside of the last box.
+    - In the **Standard Workflow**, the **Run** button will not appear until you have entered all inputs have been entered and clicked outside of the last box.
 
-6. The **Review Run** window is included with both Workflows. On this page, you can **Convert to Map Units** for pre-defined outputs (e.g., Spread Distance), verify that the range of outputs looks reasonable, set Table Shading Filters, and Display Graph Results.
+6. The **Review Run** window is included with both workflows. On this page, you can **Convert to Map Units** for pre-defined outputs (e.g., Spread Distance), verify that the range of outputs looks reasonable, set Table Shading Filters, and Display Graph Results.
     - To set **Table Shading Filters**, Check the box under **ENABLED?** for the variables of interest and set the **MINIMUM** and **MAXIMUM** valid values. 
     - When Heading, Flanking, Backing surface fire behavior is selected, you will set a single range for all three directions for outputs such as Rate of Spread and Flame Length. 
 
@@ -120,15 +120,17 @@ There are three different Progress Bars at the top of the window to navigate bet
 
 ### Set-up a Run
     - The progress bar when you are setting up the run contains three sections: **Home**, **Workflow**, and **Run Selection**.
-    - Once you have selected a **Run Type** and clicked **Next**, you will get a different Progress Bar - Guided or Standard Workflow.
-<p align="center"></p>
+<p align="center"><img width="474" height="100" alt="Progress Bar for setting up a run" src="https://github.com/user-attachments/assets/aa7f436c-3e6a-4196-b40b-67cde6238bc0" /></p>
+
+    - Once you have selected a **Run Type** and clicked **Next**, you will get a Progress Bar for either the Guided or Standard Workflow.
+
 ### Guided Workflow
-The Progress Bar for the Guided Workflow contains five sections: Output Selections, Input Selections, Review Inputs, Review Run, and Results. Each of these sections is described in ___.
-<p align="center"></p>
+The Progress Bar for the Guided Workflow contains five sections: Output Selections, Input Selections, Review Inputs, Review Run, and Results. Each of these sections is described in [Getting Started](#getting-started).
+<p align="center"><img width="953" height="100" alt="Progress Bar for Guided Workflow" src="https://github.com/user-attachments/assets/ffe5b685-9b79-4276-b186-b39d32b804dc" /></p>
 
 ### Standard Workflow
 The Progress bar for the Standard Workflow contains four sections: Output Selections, Input Selections, Review Run, and Results. Since all inputs are on a single page, there is no need to Review Inputs.
-<p align="center"></p>
+<p align="center"><img width="778" height="100" alt="Progress Bar for Standard Workflow" src="https://github.com/user-attachments/assets/8bc294d6-d157-4929-98a6-f887e6ceb05e" /></p>
 
 ## Notes
 Documentation is a critical part of any fire behavior run. In Behave<sup>7</sup> you can **Add Notes** on any page. Notes appear in the all output and input tabs as well as the Review Inputs, and Results pages. You can also Add Notes on both the Review Inputs and Results pages.
