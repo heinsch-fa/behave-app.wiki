@@ -116,12 +116,19 @@ Navigation through a Run is determined by the selected Workflow.
     - Finally, **Save** the run as a *.bp7 file, **Print** a PDF of the Results, or return **Home**, clearing all selections so that you can create a new run. <i>Note: Clicking the **Behave<sup>7</sup> logo** does the same thing as clicking on **Home**.
 
 ## Progress Bar
-The Progress Bar at the top of the window to navigate between various sections of the workflow. You cannot click on sections connected by a light blue line until you have met the requirements (e.g., added all inputs to calculate a run).
-    - Module Output Selections shows the outputs available for each module, separated into tabs by type of output.<br>
-    - Module Input Selections generates the inputs required to calculate the specified outputs. These are separated into tabs by input type.<br>
-    - Review Inputs allows you to add an optional **Run Description** and informs you of any missing but required inputs, allowing you to return to that input by clicking on **Change Selection**.<br>
-    - Review Run allows you to select outputs in map units, enable Table Shading, specify graph axes, and set the minimum and maximum values for each axis.<br>
-    - Results are provided as formatted inputs, with tables and graphs of selected outputs. You select most outputs, and others are automatically generated.<br>
+There are three different Progress Bars at the top of the window to navigate between various sections of the workflow. You cannot click on sections connected by a light blue line until you have met the requirements (e.g., added all inputs to calculate a run). Clicking at any point on the dark blue line will take you to that section of the analysis.
+
+### Set-up a Run
+    - The progress bar when you are setting up the run contains three sections: **Home**, **Workflow**, and **Run Selection**.
+    - Once you have selected a **Run Type** and clicked **Next**, you will get a different Progress Bar - Guided or Standard Workflow.
+<p align="center"></p>
+### Guided Workflow
+The Progress Bar for the Guided Workflow contains five sections: Output Selections, Input Selections, Review Inputs, Review Run, and Results. Each of these sections is described in ___.
+<p align="center"></p>
+
+### Standard Workflow
+The Progress bar for the Standard Workflow contains four sections: Output Selections, Input Selections, Review Run, and Results. Since all inputs are on a single page, there is no need to Review Inputs.
+<p align="center"></p>
 
 ## Notes
 Documentation is a critical part of any fire behavior run. In Behave<sup>7</sup> you can **Add Notes** on any page. Notes appear in the all output and input tabs as well as the Review Inputs, and Results pages. You can also Add Notes on both the Review Inputs and Results pages.
