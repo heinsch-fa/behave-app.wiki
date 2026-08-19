@@ -12,12 +12,12 @@ Your first level of technical support is provided through your local support cha
 - The style for the Table Shading Filter has been updated to make it easier to read. 
     - A green circle with a white checkmark identifies outputs that meet all relevant criteria, while a red circle with a white X identifies outputs that do not meet the specified criteria.
     - In the example shown below, Flame Length must be less than or equal to 7 ft, and Fire Area must be less than or equal to 1200 acres. Outputs that do not meet these criteria are marked with a red circle. Related outputs are also marked with a red circle.
-        - Backing fire behavior meets all of these conditions. 
+        - Backing fire behavior (not shown) met all criteria. 
         - Flanking fire behavior does not meet those criteria if 1-hr Fuel Moisture is 5% and the 20-Foot Wind Speed is 10 mi/h or more. 
         - Heading fire behavior does not meet those conditions if the 1-hr Fuel Moisture is 5%, or if the 1-hr Fuel Moisture is 10% and the 20-Foot Wind Speed is 10 mi/h or more because the Flame Length values exceed the threshold. 
         - Fire Perimeter and Fire Area have the same results as Heading Fire Behavior since Heading ROS is an input to these calculations, while Flanking ROS and Backing ROS are not.
 
-<img width="1200" height="605" alt="TableShadingFilters_Outputs_Final" src="https://github.com/user-attachments/assets/8fe93848-2d04-40dc-9868-409e523f7edc" />
+<p style="center"><img width="750" height="464" alt="TableShadingFilters_Outputs" src="https://github.com/user-attachments/assets/11122ee8-7bf6-48eb-b7cb-d6bd35932643" /></p>
 
 - Table Shading Filter Values Include Decimals. 
     - Decimals can be added to the criteria for Table Shading Filters, even if they have not been applied to the outputs.
