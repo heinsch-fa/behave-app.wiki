@@ -42,9 +42,12 @@ Numbers are used to match elements in the image with the descriptions below the 
 
 3. We reduced the number of modules from eight in BehavePlus v6 to four in Behave<sup>7</sup> by combining outputs into four functional areas: **Surface**, **Crown**, **Contain**, and **Mortality**. 
     - When you select a run type, the relevant modules are shown for visual reference and to remind users of the models used in the calculation.<br>
-4. There are currently six **Calculators** in Behave<sup>7</sup>, which include four tools from BehavePlus v6 and two new ones. Click on the orange calculator ( <img width="25" height="25" alt="Orange Calculator on White Background" src="https://github.com/user-attachments/assets/75a0e209-947b-401a-afbf-fec13e4f970d" /> ) to open the selection window. Calculators open in the **Working Area** and, in the future, you will be able to save the outputs from them. In the meantime, you will need to take a screenshot of the Calculator to save your results.<br>
-5. **Settings** currently allows you to switch between English and metric units for selected variables or all variables. To open **Settings**, click on the light blue gear ( <img width="25" height="25" alt="Light Blue Gear on White box" src="https://github.com/user-attachments/assets/1ddc467e-ef51-4dfe-b0e7-d6729efcbff5" /> )
-    - In an upcoming release, we plan to add the ability to create and use **Custom Fuel Models** and **Custom Moisture Scenarios**. For consistency between systems, we will use the FlamMap [Custom Fuel Model File format](https://owfflammaphelp62.firenet.gov/FileTypes/PU_Custom_Fuel_Model_File.htm) and the FlamMap [Initial Fuel Moistures File format](https://owfflammaphelp62.firenet.gov/FileTypes/PU_Initial_Fuel_Moistures.htm).
+4. There are currently six **Calculators** in Behave<sup>7</sup> - four tools from BehavePlus v6 and two new ones. Click on the orange calculator ( <img width="25" height="25" alt="Orange Calculator on White Background" src="https://github.com/user-attachments/assets/75a0e209-947b-401a-afbf-fec13e4f970d" /> ) to open the selection window. Calculators open in the **Working Area** and, in the future, you will be able to save these outputs with a run. In the meantime, you need to take a screenshot of the Calculator to save the results.<br>
+5. **Settings** contains three tabs. Click on the light blue gear ( <img width="25" height="25" alt="Light Blue Gear on White box" src="https://github.com/user-attachments/assets/1ddc467e-ef51-4dfe-b0e7-d6729efcbff5" /> ) to open it.
+    - **General Units** allows you to switch between English and metric units for selected variables or all variables.
+    - **Custom Fuel Models** and **Custom Moisture Scenarios** are not yet active.
+        - In an upcoming release, we plan to add the ability to create and use **Custom Fuel Models** and **Custom Moisture Scenarios**. 
+        - For consistency between systems, we will use the FlamMap [Custom Fuel Model File format](https://owfflammaphelp62.firenet.gov/FileTypes/PU_Custom_Fuel_Model_File.htm) and the FlamMap [Initial Fuel Moistures File format](https://owfflammaphelp62.firenet.gov/FileTypes/PU_Initial_Fuel_Moistures.htm).
 
 ### Center Panel
 
@@ -64,19 +67,44 @@ Numbers are used to match elements in the image with the descriptions below the 
 9. The **Help System** is context sensitive and will change as you move through the variables. We continue to make updates.<br>
 
 ## Getting Started
-Use the **Back** and **Next** buttons to navigate to the next tab or screen, one at a time.<br>
+Use the **Back** and **Next** buttons at the bottom of the window to navigate to the next tab or screen, one at a time.<br>
+<p align="center"><img width="249" height="40" alt="Back and Next Buttons" src="https://github.com/user-attachments/assets/6d6aadd6-0a37-40f6-ae3c-9a38d4ded245" /></p>
 
 1. Select either **New Run** or **Open an existing run** - and click **Next**. 
     - Outputs are stored with a run, so you do not have to recalculate the run when you open it. 
     - <i>Behave<sup>7</sup> is not backwards compatible</i>; only Behave<sup>7</sup> files can be opened.<br>
+<p align="center"><img width="900" height="455" alt="Select New or Existing Run" src="https://github.com/user-attachments/assets/3bdfd4e6-f16f-4806-97ca-364af6f6c220" /></p>
+
 2. Select a **Workflow** (Guided or Standard) and click **Next**. 
+All runs can be opened with either workflow, regardless of how it was created. In other words, a run created with the Standard Workflow can be opened with the Guided Workflow and vice versa.
     - The **Guided Workflow** was created to introduce new users to Behave<sup>7</sup>. 
     - The **Standard Workflow** was created for users who are familiar with BehavePlus version 6. This Workflow is similar to the BP v6 worksheet.<br>
-3. Then, select one of the four **Run Types** and click **Next**.<br>
-4. At this point both outputs and inputs can be accessed in the **Working Area**. You <u>must</u> select outputs first. Required inputs are based on the outputs you have selected. Once you have selected at least one output, you can navigate through the run in three ways.<br>
-    a. Use the **Tabs** to quickly navigate through the system. The **Outputs** tab and **Inputs** tabs at the upper right-hand corner of the screen allow you to switch between them.<br>
-    b. **Review Inputs** allows you to check all of the inputs to ensure they are correct. If inputs are missing, the word Required ( ) appears next to it. Click on **Change Selection** to return to the correct tab to add it. Return to the **Review Inputs** to continue. When you are ready, click **Run**.<br>
-    c. The next window is the **Review Run** window where you can modify outputs. When you click **Next**, the **Results** appear.<br>
+<p align="center"><img width="900" height="468" alt="Select Guided or Standard Workflow" src="https://github.com/user-attachments/assets/55c07ff5-4b12-4457-82b3-b8d6ab785200" /></p>
+
+3. Select one of the four **Run Types** and click **Next**.<br>
+    - **Run Types** include: Surface, Surface & Crown, Surface & Mortality, and Surface & Contain.
+<p align="center"><img width="900" height="608" alt="Select a Run" src="https://github.com/user-attachments/assets/53304999-469c-4fb0-94a5-f57f4383e869" /></p>
+
+4. Once you select a Run Type, Outputs associated with that Run Type are shown. You <u>must</u> select at least one Outputs before you can view the Inputs. The outputs you select determine which inputs are required. 
+
+- Guided Workflow
+    - In the **Guided Workflow**, you can navigate through the Run using one of three methods.
+        - Combine the **Back** and **Next** buttons with tabs showing categories for Outputs (e.g., Fire Behavior) and Inputs (e.g., Fuel Model). This allows you to select only the Output categories you are interested in.
+        - **Outputs** and **Inputs** tabs in the upper right-hand corner of the Working Area allow you to switch between the Outputs and Inputs.
+        - Progress Bar located above the Working Area. also allows you to switch between the Outputs and Inputs<br>
+5. **Review Inputs** allows you to check all of the inputs to ensure they are correct. 
+    - If inputs are missing, the word Required ( <img width="84" height="20" alt="Warning that a required input is missing" src="https://github.com/user-attachments/assets/bed9b643-9e85-42cf-9f91-0ad05cda85cc" /> ) appears next to it. 
+    - Click on **Change Selection** to return to the Input tab to correct it. 
+    - Return to the **Review Inputs** to continue. When you are ready, click **Run**.<br> <i>**Note:** You cannot click **Run** until all inputs are entered.</i>
+
+- Standard Workflow
+    - There are only two pages in the **Standard Workflow**: Output Selections and Input Selections.
+    - The Run Type is part of the page name (e.g., Surface & Crown Outputs, Surface & Crown Inputs)
+    - Navigate between the two pages using the Output and Input tabs in the upper right-hand corner of the Working Area.
+    - Navigate within the page by scrolling down the page or using the drop-down menu below the Outputs and Inputs tabs.
+
+6. The **Review Run** window shows the range of output values. In **Review Run** you can verify that the range of outputs looks appropriate, set Table Shading Filters, select the option to create outputs in Map Units
+7. When you click **Next**, the **Results** appear.<br>
 
 ## Progress Bar
 The Progress Bar at the top of the window to navigate between various sections of the workflow. You cannot click on sections connected by a light blue line until you have met the requirements (e.g., added all inputs to calculate a run).
