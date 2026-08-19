@@ -5,7 +5,7 @@ To open Behave, navigate to the location where you saved the program (ZIP or JAR
 - If you are using the **ZIP** file, double-click on the file **Behave7.exe**.
 - If you are using the **JAR** file, navigate to the app folder and click on **behave7.jar**.
 
-<p align="center"><img width="1476" height="396" alt="File names for ZIP and JAR files end in EXE and JAR, respectively" src="https://github.com/user-attachments/assets/9428ed5a-de62-4a19-8105-4f690790f7f9" /></p>
+<p align="center"><img width="1200" height="322" alt="File names for ZIP and JAR files end in EXE and JAR, respectively" src="https://github.com/user-attachments/assets/9428ed5a-de62-4a19-8105-4f690790f7f9" /></p>
 
 There have been many changes to Behave – both major and minor. Everything has been redesigned to provide easier navigation, updates to the code, and development of new calculation methods. For additional information, view the pages linked on the right-hand side and at the bottom of each page. The [Behave website](https://www.frames.gov/behave/home) contains additional information, including videos from past webinars. <i><b>Note:</b> To open the website in a new window, click <b>Ctrl</b> and then the link.</i>
 
