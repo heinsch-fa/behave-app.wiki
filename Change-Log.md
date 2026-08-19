@@ -1,8 +1,6 @@
 # Introduction
 Behave version 7 is undergoing active development as we continue to add both existing elements from BehavePlus v6 (BP v6), aspects of the First Order Fire Effects Model (FOFEM) and additional new functionality. Behave<sup>7</sup> is a Minimum Viable Product as it has enough features enough core features to be usable by early adopters while ensuring that the outputs are accurate. Since there are frequent updates, please check the the [Latest Release](https://github.com/firelab/behave-app/releases/latest) page to ensure you have the latest version. The seven documents, including this one, listed in the right-hand panel and at the bottom of the page provide information related to Behave<sup>7</sup>.
 
-Your first level of technical support is provided through your local support channels, particularly with respect to local parameters for use in fire behavior modeling and the types of analyses used most often. Primary user support for Behave<sup>7</sup> installation and use is provided by the Interagency Incident Applications HelpDesk: (https://iiahelpdesk.nwcg.gov/). The HelpDesk is available for help with software issues only and cannot answer fire behavior questions. The [[Frequently Asked Questions (FAQs)]] page has answers to the most common questions we receive. Finally, if these sources may not be able to answer your questions, or if you find a bug, contact the project co-leads: Faith Ann Heinsch, ([faith.heinsch@usda.gov](mailto:faith.heinsch@usda.gov)) or LaWen Hollingsworth ([lawen.t.hollingsworth@usda.gov](mailto:lawen.t.hollingsworth@usda.gov)).
-
 # Summary of Changes, Behave Version 7.1.5
 
 ### Table Shading Filters Were Updated
@@ -15,57 +13,58 @@ In the example shown below, Flame Length must be less than or equal to 7 ft, and
 
 - The style for the Table Shading Filter has been updated to make it easier to read. 
     - A green circle with a white checkmark identifies outputs that meet all relevant criteria, while a red circle with a white X identifies outputs that do not meet the specified criteria. 
-    - Outputs that do not meet these criteria are marked with a red circle. Related outputs are also marked with a red circle.
-        - Heading fire behavior does not meet those conditions if the 1-hr Fuel Moisture is 5%, or if the 1-hr Fuel Moisture is 10% and the 20-Foot Wind Speed is 10 mi/h or more because the Flame Length values exceed the threshold. 
+    - Outputs that do not meet these criteria are marked with a red circle. Table shading is also applied to related outputs.
+        - Heading fire behavior does not meet those conditions because Flame Length values exceed the threshold if 1-hr Fuel Moisture = 5%, or if 1-hr Fuel Moisture = 10% <i>and</i> 20-Foot Wind Speed is greater than or equal to 10 mi/h. 
         - Flanking fire behavior does not meet those criteria if 1-hr Fuel Moisture is 5% and the 20-Foot Wind Speed is 10 mi/h or more. 
         - Backing fire behavior (not shown) met all criteria. 
         - Criteria for Fire Perimeter and Fire Area are the same as for Heading Fire Behavior since Heading Rate of Spread is an input to these calculations, but Flanking ROS and Backing ROS are not.
 
 <p align="center"><img width="960" height="398" alt="Results from Table Shading Filter for Rate of Spread and Flame Length" src="https://github.com/user-attachments/assets/ed915ce0-236f-4ad5-aeb5-362f4adf8bb3" /></p>
 
-- Table Shading Filter Values Include Decimals. 
-    - Decimals can be added to the criteria for **Table Shading Filters**, even if outputs are rounded to the nearest whole number (no decimals). Behave<sup>7</sup> stores the actual value in the background regardless of what is displayed. Therefore, it can identify if a use criteria that contain a decimal.
+- Table Shading Filter Values Now Include Decimals 
+    - Decimals can be used in the criteria for **Table Shading Filters**, even if the outputs are rounded to the nearest whole number (no decimals).
+        - Behave<sup>7</sup> stores the actual value in the background regardless of what is displayed. 
+        - Therefore, it can identify if a use criteria that contain a decimal.
     - Rounding results in the **Table Shading Filters** also apply to the Output Tables, providing consistency among results.
 - There is consistency between the Table Shading Filters and Output tables when results are rounded to the nearest number.
-    - This was especially noticeable when outputs appeared as "<1" since values that were < 0.5 were considered to be "0" by the Table Shading Filter and values > 0.5 were considered to be "1". This led to values of "<1" potentially having different table shading with no context, even though they looked the same.
+    - This was especially noticeable when outputs appeared as "<1". Formerly, values that were < 0.5 were set to "0" by the Table Shading Filter and values > 0.5 were set to "1". This led to values of "<1" potentially having different table shading values, even if users could not see a difference.
 
 ## Results Display
 - When **Surface & Crown Results** include **Fire Type**, Output Tables have an Optional color code, based on whether a fire is Surface, Torching, or Crowning.
     - **Color by: Fire Type** is selected by default. To turn it off, click on the white button below Table Settings.
-- Results now have distinct **Table Settings** and **Graph Settings**. 
-- Graph Settings have been moved to the Results page
-- When **three inputs have multiple values**, Output Tables  colors are updated to make them easier to distinguish. 
+- Graph Settings have been moved to the **Results** page and there are separate **Table Settings** and **Graph Settings**. 
+- When **three inputs have multiple values**, Output Tables colors are updated to make them easier to distinguish. 
     - This also applies when the Direction Mode is set to **Heading, Flanking, Backing**.
 - If a result is less than one, it appears as "<1". This only applies to outputs that have whole numbers. 
     - If you want to see values less than one (e.g., 0.1, 0.6), adjust the number of decimal places in **Settings > General Units**.
-- **Map Units** appear in a separate Output Table, when enabled, making them easier to find and share.
-- When all Inputs have a single value (single-ranged Inputs), Output Tables show the Outputs as the rows by default, instead of columns.
-- The "**CSV Download**" option has been moved above Output Tables and appears as a single button.
-- **Graph axes** are updated to always be above the maximum value
-- The **Graph Legend** is no longer displayed for single ranged Inputs
-- specific updates: **Surface & Contain Workflow** 
-    - The **Contained Acres** diagram is automatically generated when the Contain Mode is set to **Calculate Minimum Production Rate**.
-    - When the Contain Mode is set to **Add Resources**, the **Minimum Fireline Production Rate Summary Table** no longer appears in Results.
+- When **Map Units** are enabled, a separate Output table is created so that they are easier to find.
+- When all **Inputs** have a single value (single-ranged Inputs), Output Tables show the Outputs in rows, instead of columns.
+- The "**CSV Download**" option has been moved above all Output Tables. It is now a button instead of a link.
+- **Graph axes** have been updated so that the axes extend beyond the maximum calculated value.
+- The **Graph Legend** is no longer displayed if there are only single-ranged Inputs.
+- Specific Updates: **Surface & Contain Workflow** 
+    - The **Contained Acres** diagram is automatically generated when the Contain Mode is set to **Calculate Minimum Production Rate Only**.
+    - The **Minimum Fireline Production Rate Summary Table** is only created when When the Contain Mode is set to **Calculate Minimum Production Rate Only**. Contain Mode is set to **Add Resources**, the **Minimum Fireline Production Rate Summary Table** will not appear in Results. To calculate the Minimum Fireline Production Rate Summary Table, remove all resources.
     
 ## Worksheet Updates
-- When **Wind-Driven Surface Fire** is an Output, the worksheet appropriately now says "Fuel Model" and not "Flame Length".
-- The **Standard Worksheet** display was updated for easier reading and to create consistency with the Guided workflow.
-- In **Contain**, Elapsed Time is now Fire Size at Report, with acres or hectares as accepted inputs.
-- In **Surface & Crown**, Heading is the default Direction Mode and is displayed with the inputs. This cannot be changed because of assumptions built into the crown fire models.
+- The **Standard Worksheet** was updated for easier reading and to create consistency with the Guided workflow.
+- When **Maximum Spotting Distance from a Wind-Driven Surface Fire** is an Output, the worksheet contains "Fuel Model" and not "Flame Length".
+- In **Contain**, Elapsed Time was removed and **Fire Size** at Report was added. Inputs can be in either acres or hectares.
+- In **Surface & Crown**, the default Direction Mode is now **Heading** and is displayed with the inputs. The Direction Mode cannot be changed because the crown fire models assume heading fire.
 - **Worksheet headers** will always show Surface first, making them consistent with the workflows.
 - Bug fixes
-    - In the **Guided workflow**, Fire Behavior will always appear in results and be calculated, even if the sub-module is not selected.
-    - If the Fuel Moisture option "**Dead, Live Herb, and Live Woody Categories**" is selected, a Dead Moisture Input must always be entered since all standard fuel models contain at least one dead fuel category.
+    - In the **Guided workflow**, Fire Behavior Outputs will always be calculated and reported, even if the sub-module is not selected.
+    - If the selected Fuel Moisture option is **Dead, Live Herb, and Live Woody Categories**, users must enter a value for Dead Fuel Moisture since there is at least fuel load in at least one dead fuel category for all fuel models included with Behave<sup>7</sup>.
 
 ## Notes Updates
 - Notes now have a **drop-down menu** option for Categories. 
     - Notes are not required, but are highly recommended,
     - **Categories** are dependent on workflow.
-   - You can still choose "**Other**" with a write-in options. 
- - Notes can now be added to the **Review Run** and **Results** pages.
-- You can now use the "enter" key to add **New Lines to Notes**.
+   - If a category is missing, select **Other** and enter your notes. 
+ - Notes can be added to the **Review Run** and **Results** pages.
+- You can use the **Enter** key to add **New Lines to Notes**.
 
 ## Additional Bug Fixes & Updates
-- All **Calculators** show <i>Validations</i> for the range of allowable input values.
+- All **Calculators** include <i>Validations</i> for the range of allowable input values.
 - The default Elevation Difference in the **1-HR Fuel Moisture calculator** is set to Level.
 - The **General Units** categories in Settings no longer allow inappropriate or extraneous options.
