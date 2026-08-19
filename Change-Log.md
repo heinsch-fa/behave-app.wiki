@@ -6,24 +6,28 @@ Your first level of technical support is provided through your local support cha
 # Summary of Changes, Behave Version 7.1.5
 
 ### Table Shading Filters Were Updated
-- When the Direction Mode is set t0 **Heading, Flanking, Backing**, Table Shading Filter criteria are applied to <u>all three directions of spread combined</u> rather than to each spread direction individually. 
-    - The minimum and maximum allowed for the filters are a result of the <u>combined outputs</u> from all three direction modes.
-    - This makes it easier for users to specify a desired range for fire behavior (e.g., rate of spread or flame length), while the software identifies the conditions in each spread direction(s) that meet these criteria.
-- The style for the Table Shading Filter has been updated to make it easier to read. 
-    - A green circle with a white checkmark identifies outputs that meet all relevant criteria, while a red circle with a white X identifies outputs that do not meet the specified criteria.
-    - In the example shown below, Flame Length must be less than or equal to 7 ft, and Fire Area must be less than or equal to 1200 acres. Outputs that do not meet these criteria are marked with a red circle. Related outputs are also marked with a red circle.
-        - Backing fire behavior (not shown) met all criteria. 
-        - Flanking fire behavior does not meet those criteria if 1-hr Fuel Moisture is 5% and the 20-Foot Wind Speed is 10 mi/h or more. 
-        - Heading fire behavior does not meet those conditions if the 1-hr Fuel Moisture is 5%, or if the 1-hr Fuel Moisture is 10% and the 20-Foot Wind Speed is 10 mi/h or more because the Flame Length values exceed the threshold. 
-        - Fire Perimeter and Fire Area have the same results as Heading Fire Behavior since Heading ROS is an input to these calculations, while Flanking ROS and Backing ROS are not.
+- When the Direction Mode is **Heading, Flanking, Backing**, the same Table Shading Filter criteria are applied to results for <u>all three directions of spread</u>. Before, there were different criteria for each rate of spread, making it impossible to apply a single set of criteria. 
+    - The minimum and maximum allowable values for the filters include the <u>combined outputs</u> from all three direction modes. 
+    - This makes it easier for users to specify a desired range for fire behavior (e.g., rate of spread or flame length), while Behave<sup>7</sup> identifies conditions in all spread direction(s) that meet these criteria.
+In the example shown below, Flame Length must be less than or equal to 7 ft, and Fire Area must be less than or equal to 1200 acres. 
 
-<p align="center"><img width="750" height="464" alt="TableShadingFilters_Outputs" src="https://github.com/user-attachments/assets/11122ee8-7bf6-48eb-b7cb-d6bd35932643" /></p>
+<p align="center"><img width="480" height="230" alt="Criteria for Table Shading Filters" src="https://github.com/user-attachments/assets/f641b4a9-1ab8-44a7-8a3d-ca2f3dab7be1" /></p><br>
+
+- The style for the Table Shading Filter has been updated to make it easier to read. 
+    - A green circle with a white checkmark identifies outputs that meet all relevant criteria, while a red circle with a white X identifies outputs that do not meet the specified criteria. 
+    - Outputs that do not meet these criteria are marked with a red circle. Related outputs are also marked with a red circle.
+        - Heading fire behavior does not meet those conditions if the 1-hr Fuel Moisture is 5%, or if the 1-hr Fuel Moisture is 10% and the 20-Foot Wind Speed is 10 mi/h or more because the Flame Length values exceed the threshold. 
+        - Flanking fire behavior does not meet those criteria if 1-hr Fuel Moisture is 5% and the 20-Foot Wind Speed is 10 mi/h or more. 
+        - Backing fire behavior (not shown) met all criteria. 
+        - Criteria for Fire Perimeter and Fire Area are the same as for Heading Fire Behavior since Heading Rate of Spread is an input to these calculations, but Flanking ROS and Backing ROS are not.
+
+<p align="center"><img width="960" height="398" alt="Results from Table Shading Filter for Rate of Spread and Flame Length" src="https://github.com/user-attachments/assets/ed915ce0-236f-4ad5-aeb5-362f4adf8bb3" /></p>
 
 - Table Shading Filter Values Include Decimals. 
-    - Decimals can be added to the criteria for Table Shading Filters, even if they have not been applied to the outputs.
-    - Rounding results in the Table Shading Filters also apply to the Output Tables, providing consistency among results.
+    - Decimals can be added to the criteria for **Table Shading Filters**, even if outputs are rounded to the nearest whole number (no decimals). Behave<sup>7</sup> stores the actual value in the background regardless of what is displayed. Therefore, it can identify if a use criteria that contain a decimal.
+    - Rounding results in the **Table Shading Filters** also apply to the Output Tables, providing consistency among results.
 - There is consistency between the Table Shading Filters and Output tables when results are rounded to the nearest number.
-    - This was especially noticeable when outputs appeared as "<1" since values that were < 0.5 were considered to be "0" by the Table Shading Filter and values > 0.5 were considered to be "1". This led to values of "<1" potentially having different table shading, even though they looked the same.
+    - This was especially noticeable when outputs appeared as "<1" since values that were < 0.5 were considered to be "0" by the Table Shading Filter and values > 0.5 were considered to be "1". This led to values of "<1" potentially having different table shading with no context, even though they looked the same.
 
 ## Results Display
 - When **Surface & Crown Results** include **Fire Type**, Output Tables have an Optional color code, based on whether a fire is Surface, Torching, or Crowning.
