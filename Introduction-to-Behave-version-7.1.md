@@ -72,7 +72,7 @@ Use the **Back** and **Next** buttons to navigate to the next tab or screen, one
 2. Select a **Workflow** (Guided or Standard) and click **Next**. 
     - The **Guided Workflow** was created to introduce new users to Behave<sup>7</sup>. 
     - The **Standard Workflow** was created for users who are familiar with BehavePlus version 6. This Workflow is similar to the BP v6 worksheet.<br>
-3. Then, select a **Run Type** and click **Next**.<br>
+3. Then, select noe of the four **Run Types** and click **Next**.<br>
 4. At this point both outputs and inputs can be accessed in the **Working Area**. You <u>must</u> select outputs first. Required inputs are based on the outputs you have selected. Once you have selected at least one output, you can navigate through the run in three ways.<br>
     a. Use the **Tabs** to quickly navigate through the system. The **Outputs** tab and **Inputs** tabs at the upper right-hand corner of the screen allow you to switch between them.<br>
     b. **Review Inputs** allows you to check all of the inputs to ensure they are correct. If inputs are missing, the word Required ( ) appears next to it. Click on Change Selection to return to the correct tab to add it. Return to the Review Inputs to continue. When you are ready, click Run.<br>
