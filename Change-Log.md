@@ -17,7 +17,7 @@ Your first level of technical support is provided through your local support cha
         - Heading fire behavior does not meet those conditions if the 1-hr Fuel Moisture is 5%, or if the 1-hr Fuel Moisture is 10% and the 20-Foot Wind Speed is 10 mi/h or more because the Flame Length values exceed the threshold. 
         - Fire Perimeter and Fire Area have the same results as Heading Fire Behavior since Heading ROS is an input to these calculations, while Flanking ROS and Backing ROS are not.
 
-<p style="center"><img width="750" height="464" alt="TableShadingFilters_Outputs" src="https://github.com/user-attachments/assets/11122ee8-7bf6-48eb-b7cb-d6bd35932643" /></p>
+<p align="center"><img width="750" height="464" alt="TableShadingFilters_Outputs" src="https://github.com/user-attachments/assets/11122ee8-7bf6-48eb-b7cb-d6bd35932643" /></p>
 
 - Table Shading Filter Values Include Decimals. 
     - Decimals can be added to the criteria for Table Shading Filters, even if they have not been applied to the outputs.
