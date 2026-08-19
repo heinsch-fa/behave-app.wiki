@@ -85,26 +85,35 @@ All runs can be opened with either workflow, regardless of how it was created. I
     - **Run Types** include: Surface, Surface & Crown, Surface & Mortality, and Surface & Contain.
 <p align="center"><img width="900" height="608" alt="Select a Run" src="https://github.com/user-attachments/assets/53304999-469c-4fb0-94a5-f57f4383e869" /></p>
 
-4. Once you select a Run Type, Outputs associated with that Run Type are shown. You <u>must</u> select at least one Outputs before you can view the Inputs. The outputs you select determine which inputs are required. 
+4. Once you select a **Run Type**, all Outputs associated with that Run Type are shown. You <u>must</u> select at least one Output before you can view the Inputs. The outputs you select determine which inputs are required. The only inputs to appear in the Inputs tab are those required by the outputs you select. <i>**Note:** Not all outputs from BehavePlus version 6 have been included in Behave<sup>7</sup>. These include the intermediate values calculated as part of Rothermel's fire spread equation.</i>
 
-- Guided Workflow
+Navigation through a Run is determined by the selected Workflow.
+- **Guided Workflow**
     - In the **Guided Workflow**, you can navigate through the Run using one of three methods.
         - Combine the **Back** and **Next** buttons with tabs showing categories for Outputs (e.g., Fire Behavior) and Inputs (e.g., Fuel Model). This allows you to select only the Output categories you are interested in.
         - **Outputs** and **Inputs** tabs in the upper right-hand corner of the Working Area allow you to switch between the Outputs and Inputs.
         - Progress Bar located above the Working Area. also allows you to switch between the Outputs and Inputs<br>
-5. **Review Inputs** allows you to check all of the inputs to ensure they are correct. 
-    - If inputs are missing, the word Required ( <img width="84" height="20" alt="Warning that a required input is missing" src="https://github.com/user-attachments/assets/bed9b643-9e85-42cf-9f91-0ad05cda85cc" /> ) appears next to it. 
+    - Standard Workflow
+        - There are only two pages in the **Standard Workflow**: Output Selections and Input Selections.
+        - The Run Type is part of the page name (e.g., Surface & Crown Outputs, Surface & Crown Inputs)
+        - Navigate between the two pages using just as you would in the Guided Workflow with one exception.
+            - Navigate within a page by scrolling down the page or using the drop-down menu below the Outputs and Inputs tabs.
+
+5. The **Review Inputs** tab is part of the Guided Workflow. It allows you to check all of the inputs to ensure they are correct. 
+    - If inputs are missing, the word **Required** ( <img width="84" height="20" alt="Warning that a required input is missing" src="https://github.com/user-attachments/assets/bed9b643-9e85-42cf-9f91-0ad05cda85cc" /> ) appears next to it. 
     - Click on **Change Selection** to return to the Input tab to correct it. 
     - Return to the **Review Inputs** to continue. When you are ready, click **Run**.<br> <i>**Note:** You cannot click **Run** until all inputs are entered.</i>
+    - In the Standard Workflow, the **Run** button will not appear until you have entered all inputs have been entered and clicked outside of the last box.
 
-- Standard Workflow
-    - There are only two pages in the **Standard Workflow**: Output Selections and Input Selections.
-    - The Run Type is part of the page name (e.g., Surface & Crown Outputs, Surface & Crown Inputs)
-    - Navigate between the two pages using the Output and Input tabs in the upper right-hand corner of the Working Area.
-    - Navigate within the page by scrolling down the page or using the drop-down menu below the Outputs and Inputs tabs.
+6. The **Review Run** window is included with both Workflows. On this page, you can **Convert to Map Units** for pre-defined outputs (e.g., Spread Distance), verify that the range of outputs looks reasonable, set Table Shading Filters, and Display Graph Results.
+    - To set **Table Shading Filters**, Check the box under **ENABLED?** for the variables of interest and set the **MINIMUM** and **MAXIMUM** valid values. 
+    - When Heading, Flanking, Backing surface fire behavior is selected, you will set a single range for all three directions for outputs such as Rate of Spread and Flame Length. 
 
-6. The **Review Run** window shows the range of output values. In **Review Run** you can verify that the range of outputs looks appropriate, set Table Shading Filters, select the option to create outputs in Map Units
 7. When you click **Next**, the **Results** appear.<br>
+    - Any notes you have added during the analysis appear at the top of the page. You can also **Add Notes** on this screen. 
+    - Navigate through the outputs by clicking on the Inputs, Output Tables, and Graphs tabs or scrolling through the window.
+    - Just above the output tables, there is a button to Download Results Table (csv file) so that you can use the outputs in other software.
+    - Finally, **Save** the run as a *.bp7 file, **Print** a PDF of the Results, or return **Home**, clearing all selections so that you can create a new run. <i>Note: Clicking the **Behave<sup>7</sup> logo** does the same thing as clicking on **Home**.
 
 ## Progress Bar
 The Progress Bar at the top of the window to navigate between various sections of the workflow. You cannot click on sections connected by a light blue line until you have met the requirements (e.g., added all inputs to calculate a run).
@@ -114,8 +123,8 @@ The Progress Bar at the top of the window to navigate between various sections o
     - Review Run allows you to select outputs in map units, enable Table Shading, specify graph axes, and set the minimum and maximum values for each axis.<br>
     - Results are provided as formatted inputs, with tables and graphs of selected outputs. You select most outputs, and others are automatically generated.<br>
 
-## Documentation
-Documentation is a critical part of any fire behavior run. In Behave<sup>7</sup> you can add notes on any page. You can add Notes on any tab. Notes will appear on the original tab, Review Inputs, and Results pages. 
+## Notes
+Documentation is a critical part of any fire behavior run. In Behave<sup>7</sup> you can **Add Notes** on any page. Notes appear in the all output and input tabs as well as the Review Inputs, and Results pages. You can also Add Notes on both the Review Inputs and Results pages.
     - To create them, click on the + Show Notes button at the top of the screen.<br> 
     - Then click on the **+ Add Notes** button on each tab within the Outputs and Inputs.<br>
     - Enter your note and Save it. A Once created, Notes can be edited on any page.<br>
