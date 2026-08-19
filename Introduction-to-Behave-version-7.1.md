@@ -43,16 +43,16 @@ Numbers are used to match elements in the image with the descriptions below the 
 3. We reduced the number of modules from eight in BehavePlus v6 to four in Behave<sup>7</sup> by combining outputs into four functional areas: **Surface**, **Crown**, **Contain**, and **Mortality**. 
     - When you select a run type, the relevant modules are shown for visual reference and to remind users of the models used in the calculation.<br>
 4. There are currently six **Calculators** in Behave<sup>7</sup>, which include four tools from BehavePlus v6 and two new ones. Click on the orange calculator ( <img width="25" height="25" alt="Orange Calculator on White Background" src="https://github.com/user-attachments/assets/75a0e209-947b-401a-afbf-fec13e4f970d" /> ) to open the selection window. Calculators open in the **Working Area** and, in the future, you will be able to save the outputs from them. In the meantime, you will need to take a screenshot of the Calculator to save your results.<br>
-5. For now, the **Settings** only allow you to switch between English and metric units for some or all variables. To open **Settings**, click on the light blue gear ( <img width="25" height="25" alt="Light Blue Gear on White box" src="https://github.com/user-attachments/assets/1ddc467e-ef51-4dfe-b0e7-d6729efcbff5" /> )
+5. **Settings** currently allows you to switch between English and metric units for selected variables or all variables. To open **Settings**, click on the light blue gear ( <img width="25" height="25" alt="Light Blue Gear on White box" src="https://github.com/user-attachments/assets/1ddc467e-ef51-4dfe-b0e7-d6729efcbff5" /> )
     - In an upcoming release, we plan to add the ability to create and use **Custom Fuel Models** and **Custom Moisture Scenarios**. For consistency between systems, we will use the FlamMap [Custom Fuel Model File format](https://owfflammaphelp62.firenet.gov/FileTypes/PU_Custom_Fuel_Model_File.htm) and the FlamMap [Initial Fuel Moistures File format](https://owfflammaphelp62.firenet.gov/FileTypes/PU_Initial_Fuel_Moistures.htm).
 
 ### Center Panel
 
 6. The **Working Area** is the main window for Behave<sup>7</sup>. This is where you **set up a Run**, **select a Workflow**, **select Outputs**, **enter Inputs**, and **review Results**.
 
-7. Closing (Opening) each side panel individually will expand (reduce) **the size of the Working Area** as follows.
-    - Click on the white ″X″ on either side panel ( <img width="20" height="20" alt="White X with Dark Blue Background" src="https://github.com/user-attachments/assets/2a3a81e4-7446-49c9-b05d-c8ba3b02d5eb" /> ) to close it. Click no the "X" for each panel separately. 
-    - Open either side panel to view it, which will will reduce the size of the Working Area. 
+7. Closing (Opening) each side panel individually expands (reduces) **the size of the Working Area** as follows.
+    - Click on the white ″X″ on either side panel ( <img width="20" height="20" alt="White X with Dark Blue Background" src="https://github.com/user-attachments/assets/2a3a81e4-7446-49c9-b05d-c8ba3b02d5eb" /> ) to close it. Click on the "X" for each panel separately. 
+    - Open either side panel to view it, which also reduces the size of the Working Area. 
         - Click on the gear ( <img width="20" height="20" alt="White Gear with Orange Background" src="https://github.com/user-attachments/assets/806522ac-af95-4d86-98f8-7a6c4cfbaf42" /> ) on the left-hand side to open the panel containing the Modules, Calculators & Settings.
         - Click on the "i" ( <img width="20" height="20" alt="White i with Orange background" src="https://github.com/user-attachments/assets/7dc34861-374d-4cd9-bc67-c4361ddbd512" /> ) on the right-hand side to open the Help panel.
 8. Expand (reduce) the size of the Working Area by closing (opening) both size panels at the same time as follows.
@@ -72,11 +72,11 @@ Use the **Back** and **Next** buttons to navigate to the next tab or screen, one
 2. Select a **Workflow** (Guided or Standard) and click **Next**. 
     - The **Guided Workflow** was created to introduce new users to Behave<sup>7</sup>. 
     - The **Standard Workflow** was created for users who are familiar with BehavePlus version 6. This Workflow is similar to the BP v6 worksheet.<br>
-3. Then, select noe of the four **Run Types** and click **Next**.<br>
+3. Then, select one of the four **Run Types** and click **Next**.<br>
 4. At this point both outputs and inputs can be accessed in the **Working Area**. You <u>must</u> select outputs first. Required inputs are based on the outputs you have selected. Once you have selected at least one output, you can navigate through the run in three ways.<br>
     a. Use the **Tabs** to quickly navigate through the system. The **Outputs** tab and **Inputs** tabs at the upper right-hand corner of the screen allow you to switch between them.<br>
-    b. **Review Inputs** allows you to check all of the inputs to ensure they are correct. If inputs are missing, the word Required ( ) appears next to it. Click on Change Selection to return to the correct tab to add it. Return to the Review Inputs to continue. When you are ready, click Run.<br>
-    c. The next window is the **Review Run** window where you can modify outputs. When you click **Next**, the Results appear.<br>
+    b. **Review Inputs** allows you to check all of the inputs to ensure they are correct. If inputs are missing, the word Required ( ) appears next to it. Click on **Change Selection** to return to the correct tab to add it. Return to the **Review Inputs** to continue. When you are ready, click **Run**.<br>
+    c. The next window is the **Review Run** window where you can modify outputs. When you click **Next**, the **Results** appear.<br>
 
 ## Progress Bar
 The Progress Bar at the top of the window to navigate between various sections of the workflow. You cannot click on sections connected by a light blue line until you have met the requirements (e.g., added all inputs to calculate a run).
