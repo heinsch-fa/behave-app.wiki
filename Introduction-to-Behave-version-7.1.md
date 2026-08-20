@@ -156,7 +156,7 @@ The tools in BehavePlus v6 have been renamed Calculators, four of which are incl
 - Select a Calculator from the list to open it. It opens in the **Working Area**. Only one Calculator can be open at a time.
 -  Calculators cannot be saved at this time, so make sure to take a screenshot of it to save the results. Once you close a Calculator, the information is deleted. In the future, you will be able to save these outputs with a run. 
 
-<p align="center"><img width="400" height="366" alt="Select A Calculator from the list." src="https://github.com/user-attachments/assets/d78db8bc-b76f-4a73-a138-1ad1187738e5" /></p>
+<p align="center"><img width="300" height="274" alt="Select A Calculator from the list." src="https://github.com/user-attachments/assets/d78db8bc-b76f-4a73-a138-1ad1187738e5" /></p>
 
 - **Probability of Ignition** calculates the Probability of Ignition. It is part of the Surface module, so it is available in all four Run Types.<br>
 - **1-Hour Fuel Moisture** contains the same lookup tables as Fine Dead Fuel Moisture in BP v6, the IRPG, NWCG’s Fire Behavior Field Reference Guide (PMS-437), and NWCG’s Guide to Fire Behavior Assessment (PMS-437-1).<br>
@@ -165,7 +165,7 @@ The tools in BehavePlus v6 have been renamed Calculators, four of which are incl
 - **Relative Humidity** is calculated using Dry Bulb Temperature, Wet Bulb Temperature, and Site Elevation. It is needed to calculate **1-Hour Fuel Moisture**.
 - Safe Separation Distance and Safety Zone Size (new in B<sup>7</sup>) uses the latest research on safety zones, including the cumulative impact of both radiant <u>and</u> convective energy transfer. Inputs include 20-ft Wind Speed, Slope, Burning Condition, and Vegetation Height. It produces the same outputs as the online [Safe Separation Distance Evaluator](https://firesafetygis.users.earthengine.app/view/ssde-en) and is included in Behave<sup>7</sup> primarily for training purposes.
 
-<p align="center"><img width="800" height="446" alt="Calculators in Behave version 7" src="https://github.com/user-attachments/assets/7a12d9ed-c915-4ced-8f98-e5d267587600" /></p>
+<p align="center"><img width="700" height="390" alt="Calculators in Behave version 7" src="https://github.com/user-attachments/assets/7a12d9ed-c915-4ced-8f98-e5d267587600" /></p>
 
 # 3. Code Updates
 All of the code is available on the [Fire Lab’s GitHub site for Behave](https://github.com/firelab/behave/tree/master/src/behave).
