@@ -47,7 +47,7 @@ Numbers are used to match elements in the image with the descriptions below the 
     - **General Units** allows you to switch between English and metric units for selected variables or all variables.
     - **Custom Fuel Models** and **Custom Moisture Scenarios** are not yet active.
         - In an upcoming release, we plan to add the ability to create and use **Custom Fuel Models** and **Custom Moisture Scenarios**. 
-        - For consistency between systems, we will use the FlamMap [Custom Fuel Model File format](https://owfflammaphelp62.firenet.gov/FileTypes/PU_Custom_Fuel_Model_File.htm) and the FlamMap [Initial Fuel Moistures File format](https://owfflammaphelp62.firenet.gov/FileTypes/PU_Initial_Fuel_Moistures.htm).
+        - For consistency between systems, we will use the FlamMap [Custom Fuel Model File format](https://owfflammaphelp62.firenet.gov/FileTypes/PU_Custom_Fuel_Model_File.htm) and the FlamMap [Initial Fuel Moistures File format](https://owfflammaphelp62.firenet.gov/FileTypes/PU_Initial_Fuel_Moistures.htm). <i><b>Note:</b> To open the websites in a new window, click <b>Ctrl</b> and then the link.</i>
 
 ### Center Panel
 
