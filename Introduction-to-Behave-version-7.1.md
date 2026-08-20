@@ -42,7 +42,7 @@ Numbers are used to match elements in the image with the descriptions below the 
 
 3. We reduced the number of modules from eight in BehavePlus v6 to four in Behave<sup>7</sup> by combining outputs into four functional areas: **Surface**, **Crown**, **Contain**, and **Mortality**. 
     - When you select a run type, the relevant modules are shown for visual reference and to remind users of the models used in the calculation.<br>
-4. There are currently six **Calculators** in Behave<sup>7</sup> - four tools from BehavePlus v6 and two new ones. Click on the orange calculator ( <img width="25" height="25" alt="Orange Calculator on White Background" src="https://github.com/user-attachments/assets/75a0e209-947b-401a-afbf-fec13e4f970d" /> ) to open the selection window. Calculators open in the **Working Area** and, in the future, you will be able to save these outputs with a run. In the meantime, you need to take a screenshot of the Calculator to save the results.<br>
+4. There are currently six **Calculators** in Behave<sup>7</sup> - four tools from BehavePlus v6 and two new ones. Click on the orange calculator ( <img width="25" height="25" alt="Orange Calculator on White Background" src="https://github.com/user-attachments/assets/75a0e209-947b-401a-afbf-fec13e4f970d" /> ) to open the selection window. See [Calculators] for more information.<br>
 5. **Settings** contains three tabs. Click on the light blue gear ( <img width="25" height="25" alt="Light Blue Gear on White box" src="https://github.com/user-attachments/assets/1ddc467e-ef51-4dfe-b0e7-d6729efcbff5" /> ) to open it.
     - **General Units** allows you to switch between English and metric units for selected variables or all variables.
     - **Custom Fuel Models** and **Custom Moisture Scenarios** are not yet active.
@@ -151,13 +151,21 @@ Documentation is a critical part of any fire behavior run. In Behave<sup>7</sup>
     - Notes are saved with the run and are included with the PDF when printed.<br>
 
 # 2. Calculators
-Tools from BehavePlus v6 have been renamed Calculators, four of which are included in this release.
-    - **Probability of Ignition** calculates the Probability of Ignition. It is part of the Surface module, so it is available in all four Run Types.<br>
-    - **1-Hour Fuel Moisture** contains the same lookup tables as Fine Dead Fuel Moisture in BP v6, the IRPG, NWCG’s Fire Behavior Field Reference Guide (PMS-437), and NWCG’s Guide to Fire Behavior Assessment (PMS-437-1).<br>
-    - **Slope from Map Measurements** calculates the slope using map scale, map distance, contour interval, and number of contour intervals.<br>
-    - **Vapor Pressure Deficit** (new in B<sup>7</sup>) is commonly reported for fire danger. The higher the VPD, the drier the air. Inputs are Air Temperature and Relative Humidity.<br>
-    - **Relative Humidity** is calculated using Dry Bulb Temperature, Wet Bulb Temperature, and Site Elevation. It is needed to calculate **1-Hour Fuel Moisture**.
-    - Safe Separation Distance and Safety Zone Size (new in B<sup>7</sup>) uses the latest research on safety zones, including the cumulative impact of both radiant <u>and</u> convective energy transfer. Inputs include 20-ft Wind Speed, Slope, Burning Condition, and Vegetation Height. It produces the same outputs as the online [Safe Separation Distance Evaluator](https://firesafetygis.users.earthengine.app/view/ssde-en) and is included in Behave<sup>7</sup> primarily for training purposes.
+The tools in BehavePlus v6 have been renamed Calculators, four of which are included in this release. There are also two new calculators. Five of the calculators require you to click **Compute** to get an answer. The only exception is the **1-Hour Fuel Moisture** because it is a series of drop-down lists.
+
+- Select a Calculator from the list to open it. It opens in the **Working Area**. Only one Calculator can be open at a time.
+-  Calculators cannot be saved at this time, so make sure to take a screenshot of it to save the results. Once you close a Calculator, the information is deleted. In the future, you will be able to save these outputs with a run. 
+
+<p align="center"><img width="656" height="600" alt="Select A Calculator from the list." src="https://github.com/user-attachments/assets/d78db8bc-b76f-4a73-a138-1ad1187738e5" /></p>
+
+- **Probability of Ignition** calculates the Probability of Ignition. It is part of the Surface module, so it is available in all four Run Types.<br>
+- **1-Hour Fuel Moisture** contains the same lookup tables as Fine Dead Fuel Moisture in BP v6, the IRPG, NWCG’s Fire Behavior Field Reference Guide (PMS-437), and NWCG’s Guide to Fire Behavior Assessment (PMS-437-1).<br>
+- **Slope from Map Measurements** calculates the slope using map scale, map distance, contour interval, and number of contour intervals.<br>
+- **Vapor Pressure Deficit** (new in B<sup>7</sup>) is commonly reported for fire danger. The higher the VPD, the drier the air. Inputs are Air Temperature and Relative Humidity.<br>
+- **Relative Humidity** is calculated using Dry Bulb Temperature, Wet Bulb Temperature, and Site Elevation. It is needed to calculate **1-Hour Fuel Moisture**.
+- Safe Separation Distance and Safety Zone Size (new in B<sup>7</sup>) uses the latest research on safety zones, including the cumulative impact of both radiant <u>and</u> convective energy transfer. Inputs include 20-ft Wind Speed, Slope, Burning Condition, and Vegetation Height. It produces the same outputs as the online [Safe Separation Distance Evaluator](https://firesafetygis.users.earthengine.app/view/ssde-en) and is included in Behave<sup>7</sup> primarily for training purposes.
+
+<p align="center"><img width="1440" height="803" alt="Calculators in Behave version 7" src="https://github.com/user-attachments/assets/7a12d9ed-c915-4ced-8f98-e5d267587600" /></p>
 
 # 3. Code Updates
 All of the code is available on the [Fire Lab’s GitHub site for Behave](https://github.com/firelab/behave/tree/master/src/behave).
