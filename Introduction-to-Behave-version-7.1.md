@@ -78,18 +78,19 @@ Use the **Back** and **Next** buttons at the bottom of the window to navigate to
 2. Select a **Workflow** (Guided or Standard) and click **Next**. 
 Runs can be opened with either workflow, regardless of how they were created. In other words, a run created with the Standard Workflow can be opened with the Guided Workflow and vice versa.
     - The **Guided Workflow** was created to introduce new users to Behave<sup>7</sup>. 
-    - The **Standard Workflow** was created for users who are familiar with BehavePlus version 6. This Workflow is similar to the BP v6 worksheet.<br>
+    - The **Standard Workflow** was created for users who are familiar with BehavePlus version 6; it is similar to the BehavePlus v6 worksheet.<br>
 
 <p align="center"><img width="700" height="364" alt="Select Guided or Standard Workflow" src="https://github.com/user-attachments/assets/55c07ff5-4b12-4457-82b3-b8d6ab785200" /></p>
 
 3. Select one of the four **Run Types** and click **Next**.<br>
     - **Run Types** include: Surface, Surface & Crown, Surface & Mortality, and Surface & Contain.
+    - See [4. Run Types](#4-run-types) for more information.
 
 <p align="center"><img width="700" height="473" alt="Select a Run" src="https://github.com/user-attachments/assets/53304999-469c-4fb0-94a5-f57f4383e869" /></p>
 
-4. Once you select a **Run Type**, all Outputs associated with that Run Type are shown. You <u>must</u> select at least one Output before you can view the Inputs. The outputs you select determine which inputs are required. The only inputs to appear in the Inputs tab are those required by the outputs you select. <i>**Note:** Not all outputs from BehavePlus version 6 have been included in Behave<sup>7</sup>. These include the intermediate values calculated as part of Rothermel's fire spread equation.</i>
+4. Once you select a **Run Type**, all **Outputs** associated with that Run Type are shown. You <u>must</u> select at least one Output before you can view the Inputs. Outputs you select determine which inputs are required. Only required inputs appear in the **Inputs** tab are those required by the outputs you select. <i>**Note:** Not all outputs from BehavePlus version 6 have been included in Behave<sup>7</sup>. These include the intermediate values calculated as part of Rothermel's fire spread equation.</i>
 
-Navigation through a Run is determined by the selected Workflow.
+Navigation through a run is determined by the selected Workflow. See [5. Workflows](#5-workflows) for more information.
 
 - **Guided Workflow**
     - The Guided Workflow contains multiple pages within both the Outputs and the Inputs.
@@ -98,11 +99,11 @@ Navigation through a Run is determined by the selected Workflow.
             - Using the **Back** and **Next** buttons allows you to see every page in a run. 
             - Using the tabs, you can view only the Outputs you need..
         - **Outputs** and **Inputs** tabs in the upper right-hand corner of the Working Area allow you to switch between the Outputs and Inputs.
-        - The Progress Bar is located above the Working Area. also allows you to switch between the Outputs and Inputs<br>
+        - The Progress Bar, located above the Working Area, also allows you to switch between **Outputs** and **Inputs**.<br>
 - Standard Workflow
     - There are only two pages in the **Standard Workflow**: **Output Selections** and **Input Selections**.
     - The **Run Type** is part of the page name (e.g., Surface & Crown Outputs, Surface & Crown Inputs)
-    - Navigate between the two pages using just as you would in the **Guided Workflow** with one exception. You can scroll down the page or use the drop-down menu below the Outputs and Inputs tabs to jump to the next category.
+    - Navigation is similar to the **Guided Workflow** with one exception. Within the **Outputs** or **Inputs** page, you can either scroll down the page or use drop-down menu below the Outputs and Inputs tabs to jump to the next category.
 
 5. The **Review Inputs** tab is part of the Guided Workflow. It allows you to check all of the inputs to ensure they are correct. 
     - If inputs are missing, the word **Required** ( <img width="84" height="20" alt="Warning that a required input is missing" src="https://github.com/user-attachments/assets/bed9b643-9e85-42cf-9f91-0ad05cda85cc" /> ) appears next to it. YOu cannot complete a run until all inputs are entered.
