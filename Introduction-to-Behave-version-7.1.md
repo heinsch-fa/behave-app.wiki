@@ -90,20 +90,23 @@ Runs can be opened with either workflow, regardless of how they were created. In
 4. Once you select a **Run Type**, all Outputs associated with that Run Type are shown. You <u>must</u> select at least one Output before you can view the Inputs. The outputs you select determine which inputs are required. The only inputs to appear in the Inputs tab are those required by the outputs you select. <i>**Note:** Not all outputs from BehavePlus version 6 have been included in Behave<sup>7</sup>. These include the intermediate values calculated as part of Rothermel's fire spread equation.</i>
 
 Navigation through a Run is determined by the selected Workflow.
+
 - **Guided Workflow**
+    - The Guided Workflow contains multiple pages within both the Outputs and the Inputs.
     - In the **Guided Workflow**, you can navigate through the Run using one of three methods.
-        - Combine the **Back** and **Next** buttons with tabs showing categories for Outputs (e.g., Fire Behavior) and Inputs (e.g., Fuel Model). This allows you to select only the Output categories you are interested in.
+        - Combine the **Back** and **Next** buttons with tabs showing categories for Outputs (e.g., Fire Behavior) and Inputs (e.g., Fuel Model). 
+            - Using the **Back** and **Next** buttons allows you to see every page in a run. 
+            - Using the tabs, you can view only the Outputs you need..
         - **Outputs** and **Inputs** tabs in the upper right-hand corner of the Working Area allow you to switch between the Outputs and Inputs.
-        - Progress Bar located above the Working Area. also allows you to switch between the Outputs and Inputs<br>
-    - Standard Workflow
-        - There are only two pages in the **Standard Workflow**: **Output Selections** and **Input Selections**.
-        - The **Run Type** is part of the page name (e.g., Surface & Crown Outputs, Surface & Crown Inputs)
-        - Navigate between the two pages using just as you would in the **Guided Workflow** with one exception.
-            - Navigate within a page by scrolling down the page or using the drop-down menu below the Outputs and Inputs tabs.
+        - The Progress Bar is located above the Working Area. also allows you to switch between the Outputs and Inputs<br>
+- Standard Workflow
+    - There are only two pages in the **Standard Workflow**: **Output Selections** and **Input Selections**.
+    - The **Run Type** is part of the page name (e.g., Surface & Crown Outputs, Surface & Crown Inputs)
+    - Navigate between the two pages using just as you would in the **Guided Workflow** with one exception. You can scroll down the page or use the drop-down menu below the Outputs and Inputs tabs to jump to the next category.
 
 5. The **Review Inputs** tab is part of the Guided Workflow. It allows you to check all of the inputs to ensure they are correct. 
-    - If inputs are missing, the word **Required** ( <img width="84" height="20" alt="Warning that a required input is missing" src="https://github.com/user-attachments/assets/bed9b643-9e85-42cf-9f91-0ad05cda85cc" /> ) appears next to it. 
-    - Click on **Change Selection** to return to the Input tab to correct it. 
+    - If inputs are missing, the word **Required** ( <img width="84" height="20" alt="Warning that a required input is missing" src="https://github.com/user-attachments/assets/bed9b643-9e85-42cf-9f91-0ad05cda85cc" /> ) appears next to it. YOu cannot complete a run until all inputs are entered.
+    - Click on **Change Selection** to return to the Input tab to correct it. At this time, clicking the **Change Selection** button opens the original page where you can enter or update input values.
     - Return to the **Review Inputs** to continue. When you are ready, click **Run**.<br> <i>**Note:** You cannot click **Run** until all inputs are entered.</i>
     - In the **Standard Workflow**, the **Run** button will not appear until you have entered all inputs have been entered and clicked outside of the last box.
 
