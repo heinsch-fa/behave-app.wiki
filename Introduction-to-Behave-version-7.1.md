@@ -88,7 +88,10 @@ Runs can be opened with either workflow, regardless of how they were created. In
 
 <p align="center"><img width="700" height="473" alt="Select a Run" src="https://github.com/user-attachments/assets/53304999-469c-4fb0-94a5-f57f4383e869" /></p>
 
-4. Once you select a **Run Type**, all **Outputs** associated with that Run Type are shown. You <u>must</u> select at least one Output before you can view the Inputs. Outputs you select determine which inputs are required. Only required inputs appear in the **Inputs** tab are those required by the outputs you select. <i>**Note:** Not all outputs from BehavePlus version 6 have been included in Behave<sup>7</sup>. These include the intermediate values calculated as part of Rothermel's fire spread equation.</i>
+4. Once you select a **Run Type**, all **Outputs** associated with that Run Type are shown. They are divided by module, which is indicated by a change in color.
+
+
+You <u>must</u> select at least one Output before you can view the Inputs. Outputs you select determine which inputs are required. Only required inputs appear in the **Inputs** tab are those required by the outputs you select. <i>**Note:** Not all outputs from BehavePlus version 6 have been included in Behave<sup>7</sup>. These include the intermediate values calculated as part of Rothermel's fire spread equation.</i>
 
 Navigation through a run is determined by the selected Workflow. See [5. Workflows](#5-workflows) for more information.
 
@@ -99,16 +102,17 @@ Navigation through a run is determined by the selected Workflow. See [5. Workflo
             - Using the **Back** and **Next** buttons allows you to see every page in a run. 
             - Using the tabs, you can view only the Outputs you need..
         - **Outputs** and **Inputs** tabs in the upper right-hand corner of the Working Area allow you to switch between the Outputs and Inputs.
-        - The Progress Bar, located above the Working Area, also allows you to switch between **Outputs** and **Inputs**.<br>
 - Standard Workflow
     - There are only two pages in the **Standard Workflow**: **Output Selections** and **Input Selections**.
     - The **Run Type** is part of the page name (e.g., Surface & Crown Outputs, Surface & Crown Inputs)
     - Navigation is similar to the **Guided Workflow** with one exception. Within the **Outputs** or **Inputs** page, you can either scroll down the page or use drop-down menu below the Outputs and Inputs tabs to jump to the next category.
 
-5. The **Review Inputs** tab is part of the Guided Workflow. It allows you to check all of the inputs to ensure they are correct. 
-    - If inputs are missing, the word **Required** ( <img width="84" height="20" alt="Warning that a required input is missing" src="https://github.com/user-attachments/assets/bed9b643-9e85-42cf-9f91-0ad05cda85cc" /> ) appears next to it. YOu cannot complete a run until all inputs are entered.
+Regardless of the Workflow selected, a [**Progress Bar**](#progress-bar) will appear at the top of the window allowing you to quickly view sections of the analysis you have already completed. 
+
+5. The **Review Inputs** tab is part of the Guided Workflow. It allows you to check the inputs to ensure they are correct and none are missing. 
     - Click on **Change Selection** to return to the Input tab to correct it. At this time, clicking the **Change Selection** button opens the original page where you can enter or update input values.
-    - Return to the **Review Inputs** to continue. When you are ready, click **Run**.<br> <i>**Note:** You cannot click **Run** until all inputs are entered.</i>
+    - If inputs are missing, the word **Required** ( <img width="84" height="20" alt="Warning that a required input is missing" src="https://github.com/user-attachments/assets/bed9b643-9e85-42cf-9f91-0ad05cda85cc" /> ) appears next to it. YOu cannot complete a run until all inputs are entered.
+    - Use the **Progress Bar** to return to the **Review Inputs** to continue. When you are ready, click **Run**.<br> <i>**Note:** You cannot click **Run** until all inputs are entered.</i>
     - In the **Standard Workflow**, the **Run** button will not appear until you have entered all inputs have been entered and clicked outside of the last box.
 
 6. The **Review Run** window is included with both workflows. On this page, you can **Convert to Map Units** for pre-defined outputs (e.g., Spread Distance), verify that the range of outputs looks reasonable, set Table Shading Filters, and Display Graph Results.
@@ -122,7 +126,7 @@ Navigation through a run is determined by the selected Workflow. See [5. Workflo
     - Finally, **Save** the run as a *.bp7 file, **Print** a PDF of the Results, or return **Home**, clearing all selections so that you can create a new run. <i>Note: Clicking the **Behave<sup>7</sup> logo** does the same thing as clicking on **Home**.
 
 ## Progress Bar
-There are three different Progress Bars at the top of the window to navigate between various sections of the workflow. You cannot click on sections connected by a light blue line until you have met the requirements (e.g., added all inputs to calculate a run). Clicking at any point on the dark blue line will take you to that section of the analysis.
+There are three different **Progress Bars** at the top of the window to navigate between various sections of the workflow. You cannot click on sections connected by a light blue line until you have met the requirements (e.g., added all inputs to calculate a run). Clicking at any point on the dark blue line will take you to that section of the analysis.
 
 ### Set-up a Run
 The progress bar when you are setting up the run contains three sections: **Home**, **Workflow**, and **Run Selection**.
