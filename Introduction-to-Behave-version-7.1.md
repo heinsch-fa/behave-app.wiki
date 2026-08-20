@@ -28,7 +28,7 @@ There are four sections to the interface: **Header**, **Left Panel**, **Working 
 
 Numbers are used to match elements in the image with the descriptions below the image.<br>
 
-<p align="center"><img width="960" height="642" alt="Behave version 7HomeScreen with numbers marking elements described below" src="https://github.com/user-attachments/assets/19e8dbee-841a-46e9-ba58-b63850d870d0" /></p>
+<p align="center"><img width="960" height="642" alt="Behave version 7 Home Screen with numbers marking elements described below" src="https://github.com/user-attachments/assets/19e8dbee-841a-46e9-ba58-b63850d870d0" /></p>
 
 ### Header
 
@@ -73,19 +73,19 @@ Use the **Back** and **Next** buttons at the bottom of the window to navigate to
 1. Select either **New Run** or **Open an existing run** - and click **Next**. 
     - Outputs are stored with a run, so you do not have to recalculate the run when you open it. 
     - <i>Behave<sup>7</sup> is not backwards compatible</i>; only Behave<sup>7</sup> files can be opened.<br>
-<p align="center"><img width="900" height="455" alt="Select New or Existing Run" src="https://github.com/user-attachments/assets/3bdfd4e6-f16f-4806-97ca-364af6f6c220" /></p>
+<p align="center"><img width="700" height="354" alt="Select New or Existing Run" src="https://github.com/user-attachments/assets/3bdfd4e6-f16f-4806-97ca-364af6f6c220" /></p>
 
 2. Select a **Workflow** (Guided or Standard) and click **Next**. 
 Runs can be opened with either workflow, regardless of how they were created. In other words, a run created with the Standard Workflow can be opened with the Guided Workflow and vice versa.
     - The **Guided Workflow** was created to introduce new users to Behave<sup>7</sup>. 
     - The **Standard Workflow** was created for users who are familiar with BehavePlus version 6. This Workflow is similar to the BP v6 worksheet.<br>
 
-<p align="center"><img width="769" height="400" alt="Select Guided or Standard Workflow" src="https://github.com/user-attachments/assets/55c07ff5-4b12-4457-82b3-b8d6ab785200" /></p>
+<p align="center"><img width="700" height="364" alt="Select Guided or Standard Workflow" src="https://github.com/user-attachments/assets/55c07ff5-4b12-4457-82b3-b8d6ab785200" /></p>
 
 3. Select one of the four **Run Types** and click **Next**.<br>
     - **Run Types** include: Surface, Surface & Crown, Surface & Mortality, and Surface & Contain.
 
-<p align="center"><img width="740" height="500" alt="Select a Run" src="https://github.com/user-attachments/assets/53304999-469c-4fb0-94a5-f57f4383e869" /></p>
+<p align="center"><img width="700" height="473" alt="Select a Run" src="https://github.com/user-attachments/assets/53304999-469c-4fb0-94a5-f57f4383e869" /></p>
 
 4. Once you select a **Run Type**, all Outputs associated with that Run Type are shown. You <u>must</u> select at least one Output before you can view the Inputs. The outputs you select determine which inputs are required. The only inputs to appear in the Inputs tab are those required by the outputs you select. <i>**Note:** Not all outputs from BehavePlus version 6 have been included in Behave<sup>7</sup>. These include the intermediate values calculated as part of Rothermel's fire spread equation.</i>
 
@@ -130,7 +130,7 @@ Once you have selected a **Run Type** and clicked **Next**, you will get a Progr
 ### Guided Workflow
 The Progress Bar for the Guided Workflow contains five sections: Output Selections, Input Selections, Review Inputs, Review Run, and Results. Each of these sections is described in [Getting Started](#getting-started).
 
-<p align="center"><img width="494" height="50" alt="ProgressBar_GuidedWorkflow_Final" src="https://github.com/user-attachments/assets/3ce10ee6-5dff-40b2-8425-3f01df7e41f8" /></p>
+<p align="center"><img width="494" height="50" alt="Progress Bar for Guided Workflow" src="https://github.com/user-attachments/assets/3ce10ee6-5dff-40b2-8425-3f01df7e41f8" /></p>
 
 ### Standard Workflow
 The Progress bar for the Standard Workflow contains four sections: Output Selections, Input Selections, Review Run, and Results. Since all inputs are on a single page, there is no need to Review Inputs.
@@ -138,21 +138,23 @@ The Progress bar for the Standard Workflow contains four sections: Output Select
 <p align="center"><img width="386" height="50" alt="Progress Bar for Standard Workflow" src="https://github.com/user-attachments/assets/15399534-dbb8-4489-8f84-f3fc66d2a4ec" /></p>
 
 ## Notes
-Documentation is a critical part of any fire behavior run. In Behave<sup>7</sup> you can **Add Notes** on any page. Notes appear in the all output and input tabs as well as the Review Inputs, and Results pages. You can also Add Notes on both the Review Inputs and Results pages.
-    - To create them, click on the + Show Notes button at the top of the screen.<br> 
-    - Then click on the **+ Add Notes** button on each tab within the Outputs and Inputs.<br>
-    - Enter your note and Save it. A Once created, Notes can be edited on any page.<br>
-    - Edit or delete notes from the original tab, the Review Inputs and the Results.<br>
-    - You can add notes to a tab even if no outputs are selected.<br>
-    - Notes are saved with the run and shown on the Review Inputs and Results pages. They are also included with the PDF when exported.<br>
+Documentation is a critical part of any fire behavior run. In Behave<sup>7</sup> you can **Add Notes** on any page. Notes appear in the all output and input tabs as well as the Review Inputs, and Results pages. You can also **Add Notes** on both the Review Inputs and Results pages.
+    - To create a note, click on the **+ Show Notes** button at the top of the screen.<br> 
+    - Then click on the **+ Add Notes** button on a tab.<br>
+    - Select a category.
+    - Enter your note and **Save** it. Once they are created, notes can be edited on any page.<br>
+    - Edit or delete notes on the original page, **Review Inputs**, **Review Run**, or **Results**.<br>
+    - You can add notes to a tab even if no outputs or inputs are selected.<br>
+    - Notes are saved with the run and are included with the PDF when printed.<br>
 
 # 2. Calculators
 Tools from BehavePlus v6 have been renamed Calculators, four of which are included in this release.
-    - Probability of Ignition (currently Ignite) calculates the Probability of Ignition. It is also included in all modules with Surface fire behavior.<br>
-    - 1-Hour Fuel Moisture (currently 1-HR Fuel Moisture) contains the same lookup tables as Fine Dead Fuel Moisture in BP v6, the IRPG, NWCG’s Fire Behavior Field Reference Guide (PMS-437), and NWCG’s Guide to Fire Behavior Assessment (PMS-437-1).<br>
-    - Slope from Map Measurements calculates the slope using map scale, map distance, contour interval, and number of contour intervals.<br>
-    - Vapor Pressure Deficit (VPD) is a new calculator. Inputs are Air Temperature and Relative Humidity.<br>
-    - **PLUS TWO OTHERS**<br>
+    - **Probability of Ignition** calculates the Probability of Ignition. It is part of the Surface module, so it is available in all four Run Types.<br>
+    - **1-Hour Fuel Moisture** contains the same lookup tables as Fine Dead Fuel Moisture in BP v6, the IRPG, NWCG’s Fire Behavior Field Reference Guide (PMS-437), and NWCG’s Guide to Fire Behavior Assessment (PMS-437-1).<br>
+    - **Slope from Map Measurements** calculates the slope using map scale, map distance, contour interval, and number of contour intervals.<br>
+    - **Vapor Pressure Deficit** (new in B<sup>7</sup>) is commonly reported for fire danger. The higher the VPD, the drier the air. Inputs are Air Temperature and Relative Humidity.<br>
+    - **Relative Humidity** is calculated using Dry Bulb Temperature, Wet Bulb Temperature, and Site Elevation. It is needed to calculate **1-Hour Fuel Moisture**.
+    - Safe Separation Distance and Safety Zone Size (new in B<sup>7</sup>) uses the latest research on safety zones, including the cumulative impact of both radiant <u>and</u> convective energy transfer. Inputs include 20-ft Wind Speed, Slope, Burning Condition, and Vegetation Height. It produces the same outputs as the online [Safe Separation Distance Evaluator](https://firesafetygis.users.earthengine.app/view/ssde-en) and is included in Behave<sup>7</sup> primarily for training purposes.
 
 # 3. Code Updates
 All of the code is available on the [Fire Lab’s GitHub site for Behave](https://github.com/firelab/behave/tree/master/src/behave).
