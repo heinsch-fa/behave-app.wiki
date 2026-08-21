@@ -28,7 +28,7 @@ There are four sections to the interface: **Header**, **Left Panel**, **Working 
 
 <p align="center"><img width="600" height="401" alt="Behave7_HomeScreen_Map" src="https://github.com/user-attachments/assets/4f97a385-8321-43d4-9b87-3fca9258b550" /></p>
 
-<p align="center"><img width="960" height="642" alt="Behave version 7 Home Screen with numbers marking elements described below" src="https://github.com/user-attachments/assets/19e8dbee-841a-46e9-ba58-b63850d870d0" /></p>
+<p align="center"><img width="900" height="602" alt="Behave version 7 Home Screen with numbers marking elements described below" src="https://github.com/user-attachments/assets/19e8dbee-841a-46e9-ba58-b63850d870d0" /></p>
 
 ### Header
 
