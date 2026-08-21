@@ -81,47 +81,45 @@ To create a Behave<sup>7</sup> Run, select either a **New Run** or **Open an exi
 <p align="center"><img width="700" height="354" alt="Select New or Existing Run" src="https://github.com/user-attachments/assets/3bdfd4e6-f16f-4806-97ca-364af6f6c220" /></p>
 
 ### Workflow
-The Workflow determines how you will navigate through the run.
+The [**Workflow**](#workflows) determines how you will navigate through the run. There are two of them: [Guided Workflows](#guided-workflow) and [Standard Workflows](##standard-workflow)
 
-- Select a [**Workflow**](#workflows) (Guided or Standard) and click **Next**. 
-- Navigation through a run is determined by the selected [**Workflow**](#workflows) for more information.
+- Select a Workflow and click **Next**.
 
 <p align="center"><img width="700" height="364" alt="Select Guided or Standard Workflow" src="https://github.com/user-attachments/assets/55c07ff5-4b12-4457-82b3-b8d6ab785200" /></p>
 
- 
-#### 1. Guided Workflow
+#### **1. Guided Workflow**
 The **Guided Workflow** was created to introduce new users to Behave<sup>7</sup>.
 
 - The **Guided Workflow** contains multiple pages within both **Outputs** and **Inputs**.
-- In the **Guided Workflow**, you can navigate through a run using one of three methods.
+- You can navigate through a run using one of three methods.
     - Combine the **Back** and **Next** buttons with the tabs at the top of the window to navigate through **Outputs** (e.g., Fire Behavior) and **Inputs** (e.g., Fuel Model) sequentially and view every page of the run. 
     - Use the tabs at the top of each page to view only the categories that you want to view in **Outputs** or and **Inputs** you want to view.
     - The **Outputs** and **Inputs** tabs in the upper right-hand corner of the **Working Area** allow you to switch between them.
 
 ####  2. Standard Workflow
-The **Standard Workflow** was created for users who are familiar with BehavePlus version 6; it is similar to the BehavePlus v6 worksheet.<br>
+The **Standard Workflow** was created for users who have used BehavePlus version 6 and the BehavePlus v6 worksheet.<br>
 
 - There are only two pages in the **Standard Workflow**: **Output Selections** and **Input Selections**.
-- **Run Type** is part of the page name (e.g., Surface & Crown Outputs, Surface & Crown Inputs)
+- The **Run Type** is part of the page name (e.g., Surface & Crown Outputs, Surface & Crown Inputs)
 - Navigation is similar to the **Guided Workflow** with one exception. Within the **Outputs** or **Inputs** page, you can either scroll down the page or use the drop-down menu below the Outputs and Inputs tabs to view a different next category.
 
-Regardless of the Workflow selected, a [**Progress Bar**](#progress-bar) will appear at the top of the window allowing you to quickly view sections of the analysis you have already completed. 
+Regardless of the Workflow selected, a [**Progress Bar**](#progress-bar) located at the top of the window allowing you to quickly view sections of the analysis you have already completed. 
 
-<i>**Note:** Runs can be opened with either workflow, regardless of how they were created. In other words, a run created with the Standard Workflow can be opened with the Guided Workflow and vice versa.</i>
+<i>**Note:** Runs can be opened with either Workflow, regardless of how they were created. In other words, a run created with the Standard Workflow can be opened with the Guided Workflow and vice versa.</i>
 
 ### 3. **Run Type** 
 Select one of the four [**Run Types**](#run-types) and click **Next**.
 
-- **Run Types** include: Surface, Surface & Crown, Surface & Mortality, and Surface & Contain.
+- Current **Run Types** include: Surface, Surface & Crown, Surface & Mortality, and Surface & Contain.
 
-You now have the ability to **Add Notes** to your run to document your assumptions and limitations.
+You have the ability to [**Add Notes**](#add-notes) to each page of your run to document assumptions and limitations.
 
 <p align="center"><img width="700" height="473" alt="Select a Run" src="https://github.com/user-attachments/assets/53304999-469c-4fb0-94a5-f57f4383e869" /></p>
 
 ### 4. **Outputs**
-Once you select a **Run Type**, all associated **Outputs** are shown. 
+Once you select a **Run Type**, all associated **Outputs** will be shown. 
 
-- Select the Outputs of interest. 
+- Select Outputs of interest. 
     - Outputs are identified by module, which is indicated by a change in color (see [**Run Types**](#run-types)).
     - Some outputs are automatically selected, especially in the Mortality module, so you will not see them. You will enter inputs for them.
 - The Outputs you select determine which inputs are required, and you <u>must</u> select at least one Output before you can view the Inputs.
