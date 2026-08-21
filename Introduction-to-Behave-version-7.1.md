@@ -72,81 +72,78 @@ Use the **Back** and **Next** buttons at the bottom of the window to navigate to
 <i><b>Note:</b> Links in this section take you to a section of the document with further information unless otherwise noted.</i>
 
 1. **Getting Started** 
-- Select either **New Run** or **Open an existing run** - and click **Next**. 
-    - Outputs are stored with a run, so you do not have to recalculate the run when you open it. 
-    - <i>Behave<sup>7</sup> is not backwards compatible</i>; only Behave<sup>7</sup> files can be opened.<br>
+    - Select either **New Run** or **Open an existing run** - and click **Next**. 
+        - Outputs are stored with a run, so you do not have to recalculate the run when you open it. 
+        - <i>Behave<sup>7</sup> is not backwards compatible</i>; only Behave<sup>7</sup> files can be opened.<br>
 <p align="center"><img width="700" height="354" alt="Select New or Existing Run" src="https://github.com/user-attachments/assets/3bdfd4e6-f16f-4806-97ca-364af6f6c220" /></p>
 
 2. **Workflow**
-- Select a [**Workflow**](#workflows) (Guided or Standard) and click **Next**. 
-- Navigation through a run is determined by the selected [**Workflow**](#workflows) for more information.
+    - Select a [**Workflow**](#workflows) (Guided or Standard) and click **Next**. 
+    - Navigation through a run is determined by the selected [**Workflow**](#workflows) for more information.
 
 <p align="center"><img width="700" height="364" alt="Select Guided or Standard Workflow" src="https://github.com/user-attachments/assets/55c07ff5-4b12-4457-82b3-b8d6ab785200" /></p>
 
-- **Guided Workflow**
-    - The **Guided Workflow** was created to introduce new users to Behave<sup>7</sup>. 
-    - The Guided Workflow contains multiple pages within both the Outputs and the Inputs.
-    - In the **Guided Workflow**, you can navigate through the Run using one of three methods.
-        - Combine the **Back** and **Next** buttons with tabs showing categories for Outputs (e.g., Fire Behavior) and Inputs (e.g., Fuel Model). 
-            - Using the **Back** and **Next** buttons allows you to see every page in a run. 
-            - Using the tabs, you can view only the Outputs you need..
-        - **Outputs** and **Inputs** tabs in the upper right-hand corner of the Working Area allow you to switch between the Outputs and Inputs.
+    - **Guided Workflow**: The **Guided Workflow** was created to introduce new users to Behave<sup>7</sup>. 
+        - The Guided Workflow contains multiple pages within both the Outputs and the Inputs.
+        - In the **Guided Workflow**, you can navigate through the Run using one of three methods.
+            - Combine the **Back** and **Next** buttons with tabs showing categories for Outputs (e.g., Fire Behavior) and Inputs (e.g., Fuel Model). This allows you to see every page in a run. 
+            - Using the tabs, you can view only the Outputs you want to view.
+            - **Outputs** and **Inputs** tabs in the upper right-hand corner of the Working Area allow you to switch between the Outputs and Inputs.
 
-- Standard Workflow
-    - The **Standard Workflow** was created for users who are familiar with BehavePlus version 6; it is similar to the BehavePlus v6 worksheet.<br>
-    - There are only two pages in the **Standard Workflow**: **Output Selections** and **Input Selections**.
-    - **Run Type** is part of the page name (e.g., Surface & Crown Outputs, Surface & Crown Inputs)
-    - Navigation is similar to the **Guided Workflow** with one exception. Within the **Outputs** or **Inputs** page, you can either scroll down the page or use drop-down menu below the Outputs and Inputs tabs to jump to the next category.
+    - **Standard Workflow**: The **Standard Workflow** was created for users who are familiar with BehavePlus version 6; it is similar to the BehavePlus v6 worksheet.<br>
+        - There are only two pages in the **Standard Workflow**: **Output Selections** and **Input Selections**.
+        - **Run Type** is part of the page name (e.g., Surface & Crown Outputs, Surface & Crown Inputs)
+        - Navigation is similar to the **Guided Workflow** with one exception. Within the **Outputs** or **Inputs** page, you can either scroll down the page or use drop-down menu below the Outputs and Inputs tabs to jump to the next category.
 
-- Regardless of the Workflow selected, a [**Progress Bar**](#progress-bar) will appear at the top of the window allowing you to quickly view sections of the analysis you have already completed. 
+    - Regardless of the Workflow selected, a [**Progress Bar**](#progress-bar) will appear at the top of the window allowing you to quickly view sections of the analysis you have already completed. 
 
-- Runs can be opened with either workflow, regardless of how they were created. In other words, a run created with the Standard Workflow can be opened with the Guided Workflow and vice versa.
+    - Runs can be opened with either workflow, regardless of how they were created. In other words, a run created with the Standard Workflow can be opened with the Guided Workflow and vice versa.
 
 3. **Run Type** 
-- Select one of the four [**Run Types**](#run-types) and click **Next**.
-    - **Run Types** include: Surface, Surface & Crown, Surface & Mortality, and Surface & Contain.
-- You now have the ability to **Add Notes** to your run to document your assumptions and limitations.
+    - Select one of the four [**Run Types**](#run-types) and click **Next**.
+        - **Run Types** include: Surface, Surface & Crown, Surface & Mortality, and Surface & Contain.
+    - You now have the ability to **Add Notes** to your run to document your assumptions and limitations.
 
 <p align="center"><img width="700" height="473" alt="Select a Run" src="https://github.com/user-attachments/assets/53304999-469c-4fb0-94a5-f57f4383e869" /></p>
 
 4. **Outputs**
-- Once you select a **Run Type**, all associated **Outputs** are shown. 
-- Select the Outputs of interest. 
-    - Outputs are identified by module, which is indicated by a change in color (see [**Run Types**](#run-types)).
-    - Some outputs are automatically selected, especially in the Mortality module, so you will not see them. You will enter inputs for them.
-- The Outputs you select determine which inputs are required, and you <u>must</u> select at least one Output before you can view the Inputs.
+    - Once you select a **Run Type**, all associated **Outputs** are shown. 
+    - Select the Outputs of interest. 
+        - Outputs are identified by module, which is indicated by a change in color (see [**Run Types**](#run-types)).
+        - Some outputs are automatically selected, especially in the Mortality module, so you will not see them. You will enter inputs for them.
+    - The Outputs you select determine which inputs are required, and you <u>must</u> select at least one Output before you can view the Inputs.
 <i>**Note:** Not all outputs from BehavePlus version 6 have been included in Behave<sup>7</sup> at this time. These include the intermediate values calculated as part of Rothermel's fire spread equation.</i> 
 
-5. **Inputs**
-- You must enter values for <i>all</i> requested inputs, including those for selected and automatic outputs.
+5. **Inputs** must be entered values for <i>all</i> requested inputs
+    - They are required for both selected and automatic outputs.
     - The range of valid values is shown in the input box (See example in [**Calculators**](#calculators)).
     - You can change the units (English or metric) for individual inputs when entering data or for all inputs in the **Settings**.
         - The range of valid values will be updated to reflect the units used.
 
-6. **Review Inputs**
-- In the **Guided Workflow* you will see a **Review Inputs** tab. 
-- This allows you to check the inputs to ensure they are correct and none are missing. 
-    - Click on **Change Selection** to return to the Input tab to correct it. At this time, clicking the **Change Selection** button opens the original page where you can enter or update input values.
-    - If inputs are missing, the word **Required** ( <img width="84" height="20" alt="Warning that a required input is missing" src="https://github.com/user-attachments/assets/bed9b643-9e85-42cf-9f91-0ad05cda85cc" /> ) appears next to it. 
-<i>**Note:** You cannot click **Run** until all inputs are entered.</i>
-
-- Use the **Progress Bar** to return to the **Review Inputs** to continue. 
-- When all the inputs have been entered and look correct, click **Run**.
-
-- Since there is no **Review Inputs** tab in the **Standard Workflow**, the **Run** button will not appear until you have entered all inputs and clicked outside of the last box. This is the only notification that an input is missing - there is no warning label. 
+6. **Review Inputs** allows you to check the inputs to ensure they are correct and none are missing.
+    - The **Run** button will remain inactive until all inputs are entered.</i>
+    - The **Review Inputs** tab is only available in the **Guided Workflow**.
+        - Click on **Change Selection** to return to the Input tab to correct it. At this time, clicking the **Change Selection** button opens the original page where you can enter or update input values.
+            - If inputs are missing, the word **Required** ( <img width="84" height="20" alt="Warning that a required input is missing" vsrc="https://github.com/user-attachments/assets/bed9b643-9e85-42cf-9f91-0ad05cda85cc" /> ) appears next to it. 
+        - Use the **Progress Bar** to return to the **Review Inputs** window. 
+    - When all the inputs have been entered and look correct, click **Run**. <i>**Note:** Since there is no **Review Inputs** tab in the **Standard Workflow**, the **Run** button will not appear until you have entered all inputs and clicked outside of the last box. This is the only notification that an input is missing - there is no warning label.</i>
 
 7. **Review Run**
-- The **Review Run** window is included with both workflows. 
-- On this page, you can **Convert to Map Units** for pre-defined outputs (e.g., Spread Distance), verify that the range of outputs looks reasonable, set **Table Shading Filters**, and **Display Graph Results**.
-    - To set **Table Shading Filters**, Check the box under **ENABLED?** for the variables of interest and set the appropriate **MINIMUM** and **MAXIMUM** values for your analysis. 
-    - When Heading, Flanking, Backing surface fire behavior is selected, you will set a single range for all three directions for outputs such as Rate of Spread and Flame Length. Therefore, you can select the entire range of desired fire behavior and identify which types of fire spread meet the criteria. 
+    - The **Review Run** window is included with both workflows. 
+    - On this page, you can **Convert to Map Units** for pre-defined outputs (e.g., Spread Distance), verify that the range of outputs looks reasonable, set **Table Shading Filters**, and **Display Graph Results**.
+        - To set **Table Shading Filters**, check the box under **ENABLED?** for the variables of interest and set the appropriate **MINIMUM** and **MAXIMUM** values for your analysis. 
+        - When the surface fire Direction Mode **Heading, Flanking, Backing** is selected, set a entire range of desired fire behavior in the **Table Shading Filters** all three directions for outputs such as Rate of Spread and Flame Length. Behave<sup>7</sup> will identify which the conditions under which these criteria are met for each direction of spread separately. 
 
 8. **Results** 
-- When you click **Next**, the **Results** appear.<br>
-    - Any notes added during the analysis appear at the top of the page. You can also **Add Notes** on this screen. 
-    - Navigate through the outputs by clicking on the Inputs, Output Tables, and Graphs tabs or scrolling through the window.
-    - Just above the output tables, there is a button to **Download Results Table (csv file)** so that you can use the outputs in other software.
+    - View **Results** by clicking **Next** on the **Review Run** page.<br>
+        - Any notes added throughout the analysis appear at the top of the page. You can also **Add Notes** on this screen. 
+        - Navigate through the outputs by clicking on the **Inputs**, **Output Tables**, and **Graphs** tabs or scrolling through the window.
+    - Just above the output tables is a button to **Download Results Table (csv file)** so that you can use the outputs elsewhere.
     - Finally, **Save** the run as a *.bp7 file, **Print** a PDF of the Results, or return **Home**, clearing all selections so that you can create a new run. <i>Note: Clicking the **Behave<sup>7</sup> logo** does the same thing as clicking on **Home**.
+        - **Save** the run to use later or to share with others. You can also save a run as a template to use in the future.
+        - **Print** a PDF to use as an appendix to a burn plan or as a report to share with others. The PDF will include everything on the **Results** page.
+        - Click **Home** once you have saved or printed to analysis to reset Behave<sup>7</sup> for a new analysis.
+    
 
 ## Progress Bar
 There are three different **Progress Bars** at the top of the window to navigate between various sections of the workflow. You cannot click on sections connected by a light blue line until you have met the requirements (e.g., added all inputs to calculate a run). Clicking at any point on the dark blue line will take you to that section of the analysis.
@@ -159,7 +156,7 @@ The progress bar shown when you are setting up the run contains three sections: 
 Once you have selected a **Run Type** and clicked **Next**, you will get a Progress Bar for either the Guided or Standard Workflow.
 
 #### Progress Bar: Guided Workflow
-The Progress Bar for the Guided Workflow contains five sections: Output Selections, Input Selections, Review Inputs, Review Run, and Results. Each of these sections is described in [Getting Started](#getting-started).
+The Progress Bar for the Guided Workflow contains five sections: Output Selections, Input Selections, Review Inputs, Review Run, and Results. Each of these sections is described in [**Getting Started**](#getting-started).
 
 <p align="center"><img width="494" height="50" alt="Progress Bar for Guided Workflow" src="https://github.com/user-attachments/assets/3ce10ee6-5dff-40b2-8425-3f01df7e41f8" /></p>
 
