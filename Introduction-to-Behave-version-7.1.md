@@ -12,7 +12,7 @@ There have been many changes to Behave – both major and minor. Everything has 
 These changes are organized as follows.
 
 - **[Interface](#interface)**
-- ** [Workflows](#workflows)**
+- **[Workflows](#workflows)**
 - **[Run Types](#run-type)**
 - **[Calculators](#calculators)**
 - **[Code Updates](#code-updates)**
@@ -38,9 +38,9 @@ There are four sections to the interface: **Header**, **Left Panel**, **Working 
 ### Left Panel
 
 3. We reduced the number of modules from eight in BehavePlus v6 to four in Behave<sup>7</sup> by combining outputs into four functional areas: **Surface**, **Crown**, **Contain**, and **Mortality**. 
-    - When you select a [Run Type](#4-run-types), the relevant modules are shown to remind users of the models used in the calculation.<br>
+    - When you select a [**Run Type**](#4-run-types), the relevant modules are shown to remind users of the models used in the calculation.<br>
 
-4. There are currently six [**Calculators**](#2-calculators) in Behave<sup>7</sup> - four tools from BehavePlus v6 and two new ones. Click on the orange calculator ( <img width="25" height="25" alt="Orange Calculator on White Background" src="https://github.com/user-attachments/assets/75a0e209-947b-401a-afbf-fec13e4f970d" /> ) to open the selection window. See [**2. Calculators**](#2-calculators) for more information.<br>
+4. There are currently six [**Calculators**](#2-calculators) in Behave<sup>7</sup> - four tools from BehavePlus v6 and two new ones. Click on the orange calculator ( <img width="25" height="25" alt="Orange Calculator on White Background" src="https://github.com/user-attachments/assets/75a0e209-947b-401a-afbf-fec13e4f970d" /> ) to open the selection window. See [**Calculators**](#calculators) for more information.<br>
 
 5. **Settings** contains three tabs. Click on the light blue gear ( <img width="25" height="25" alt="Light Blue Gear on White box" src="https://github.com/user-attachments/assets/1ddc467e-ef51-4dfe-b0e7-d6729efcbff5" /> ) to open it.
     - **General Units** allows you to switch between English and metric units for selected variables or all variables.
@@ -57,6 +57,7 @@ There are four sections to the interface: **Header**, **Left Panel**, **Working 
     - Open either side panel to view it, which also reduces the size of the Working Area. 
         - Click on the gear ( <img width="20" height="20" alt="White Gear with Orange Background" src="https://github.com/user-attachments/assets/806522ac-af95-4d86-98f8-7a6c4cfbaf42" /> ) on the left-hand side to open the panel containing the Modules, Calculators & Settings.
         - Click on the "i" ( <img width="20" height="20" alt="White i with Orange background" src="https://github.com/user-attachments/assets/7dc34861-374d-4cd9-bc67-c4361ddbd512" /> ) on the right-hand side to open the Help panel.
+
 8. Expand (reduce) the size of the **Working Area** by closing (opening) both size panels at the same time as follows.
     - Click on the white double-arrow ( <img width="20" height="20" alt="White Double Arrow with Dark Blue Background" src="https://github.com/user-attachments/assets/39401abf-adbd-46aa-bad6-ade2b8a64f61" /> ) in the upper right corner of the Working Area window. 
     - Click on the white square in the same location ( <img width="20" height="20" alt="White bracketed square  to reduce Working Area and open side panels and " src="https://github.com/user-attachments/assets/74250c76-ecab-45b1-8e12-1d2797e71be6" /> ) to reduce the size of the Working Area and reopen both side panels.<br>
@@ -81,7 +82,7 @@ Use the **Back** and **Next** buttons at the bottom of the window to navigate to
     - Select a [**Workflow**](#workflows) (Guided or Standard) and click **Next**. 
     - Navigation through a run is determined by the selected [**Workflow**](#workflows) for more information.
 
-<p align="center"><img width="700" height="364" alt="Select Guided or Standard Workflow" src="https://github.com/user-attachments/assets/55c07ff5-4b12-4457-82b3-b8d6ab785200" /></p>
+<p align="center"><img width="700" height="364" alt="Select Guided or Standard Workflow" src="https://github.com/user-attachments/assets/55c07ff5-4b12-4457-82b3-b8d6ab785200" /></p><br>
 
     - **Guided Workflow**: The **Guided Workflow** was created to introduce new users to Behave<sup>7</sup>. 
         - The Guided Workflow contains multiple pages within both the Outputs and the Inputs.
