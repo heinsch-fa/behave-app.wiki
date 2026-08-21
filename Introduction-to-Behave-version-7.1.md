@@ -13,7 +13,7 @@ These changes are organized as follows.
 
 - **[Interface](#interface)**
 - **[Workflows](#workflows)**
-- **[Run Types](#run-type)**
+- **[Create a Run](#create-a-run)**
 - **[Calculators](#calculators)**
 - **[Code Updates](#code-updates)**
 
@@ -80,95 +80,94 @@ To create a Behave<sup>7</sup> Run, select either a **New Run** or **Open an exi
 
 <p align="center"><img width="700" height="354" alt="Select New or Existing Run" src="https://github.com/user-attachments/assets/3bdfd4e6-f16f-4806-97ca-364af6f6c220" /></p>
 
-### Workflow
-The [**Workflow**](#workflows) determines how you will navigate through the run. There are two of them: [Guided Workflows](#guided-workflow) and [Standard Workflows](##standard-workflow).
+### 2. Select a Workflow
+The [**Workflow**](#workflows) determines how you will navigate through the run. There are currently two Workflows: [Guided Workflows](#guided-workflow) and [Standard Workflows](##standard-workflow).
 
-Before doing any analysis, you must identify the question being asked and which fire behavior outputs help you answer that question. Therefore, you select the **Outputs** first regardless of the Workflow you select.
+- The **Guided Workflow** was created to introduce new users to Behave<sup>7</sup> and provide a sequential approach for analyzing fire behavior. 
+- The **Standard Workflow** was created for users who have used BehavePlus version 6 and the BehavePlus v6 worksheet.<br>
 
 - Select a Workflow and click **Next**.
 
-<p align="center"><img width="700" height="364" alt="Select Guided or Standard Workflow" src="https://github.com/user-attachments/assets/55c07ff5-4b12-4457-82b3-b8d6ab785200" /></p>
-
-#### **Guided Workflow**
-The **Guided Workflow** was created to introduce new users to Behave<sup>7</sup> and provide a sequential approach for analyzing fire behavior. 
-
-- There are multiple pages within both **Outputs** and **Inputs**. This differ depending on the Run Type you select.
-- You can navigate through a run using one of three methods.
-    - Combine the **Back** and **Next** buttons with the tabs at the top of the window to navigate through **Outputs** (e.g., Fire Behavior) and **Inputs** (e.g., Fuel Model) sequentially and view every page of the run. 
-    - Use the tabs at the top of each page to view only the categories that you want to view in **Outputs** or and **Inputs** you want to view.
-    - The **Outputs** and **Inputs** tabs in the upper right-hand corner of the **Working Area** allow you to switch between them.
-
-####  2. Standard Workflow
-The **Standard Workflow** was created for users who have used BehavePlus version 6 and the BehavePlus v6 worksheet.<br>
-
-- There are only two pages in the **Standard Workflow**: **Output Selections** and **Input Selections**.
-- The **Run Type** is part of the page name (e.g., Surface & Crown Outputs, Surface & Crown Inputs)
-- Navigation is similar to the **Guided Workflow** with one exception. Within the **Outputs** or **Inputs** page, you can either scroll down the page or use the drop-down menu below the Outputs and Inputs tabs to view a different next category.
-
-Regardless of the Workflow selected, a [**Progress Bar**](#progress-bar) located at the top of the window allowing you to quickly view sections of the analysis you have already completed. 
-
-<i>**Note:** Runs can be opened with either Workflow, regardless of how they were created. In other words, a run created with the Standard Workflow can be opened with the Guided Workflow and vice versa.</i>
-
 ### 3. **Run Type** 
-Select one of the four [**Run Types**](#run-types) and click **Next**.
+Run Types determine what analyses will be done and which outputs are available as part of that analysis.
 
-- Current **Run Types** include: **Surface**, **Surface & Crown**, **Surface & Mortality**, and **Surface & Contain**.
+Once you have selected a **Workflow**, the next step is to select one of the four [**Run Types**](#run-types): - Current [**Run Types**](#run-types) include: **Surface**, **Surface & Crown**, **Surface & Mortality**, and **Surface & Contain**.
 
-### Navigation
+- Select a **Run Type** Click **Next**.
+
+You have the ability to add documentation to a run to describe the associated assumptions and limitations. See [**Show Notes**](#show-notes).
+
+### Navigating through a Run
 Use the **Back** and **Next** buttons at the bottom of the window to navigate to the next tab or screen, one at a time.<br>
-<p align="center"><img width="249" height="40" alt="Back and Next Buttons" src="https://github.com/user-attachments/assets/6d6aadd6-0a37-40f6-ae3c-9a38d4ded245" /></p>
 
-You have the ability to [**Add Notes**](#add-notes) to each page of your run to document assumptions and limitations.
+<p align="center"><img width="249" height="40" alt="Back and Next Buttons" src="https://github.com/user-attachments/assets/6d6aadd6-0a37-40f6-ae3c-9a38d4ded245" /></p>
 
 <p align="center"><img width="700" height="473" alt="Select a Run" src="https://github.com/user-attachments/assets/53304999-469c-4fb0-94a5-f57f4383e869" /></p>
 
 ### 4. **Outputs**
-Once you select a **[Run Types](#run-type)**, all associated **Outputs** will be shown. 
+Once you select a **[Run Type](#run-types)**, all associated **Outputs** are shown. 
 
 - Select **Outputs** of interest. 
-    - Outputs are identified by module, which is indicated by a change in color (see [**Run Types**](#run-types)).
-    - Some outputs are automatically selected, especially in the Mortality module, so you will not see them. You will enter inputs for them.
-- The Outputs you select determine which inputs are required, and you <u>must</u> select at least one Output before you can view the Inputs.
-<i>**Note:** Not all outputs from BehavePlus version 6 have been included in Behave<sup>7</sup> at this time. These include the intermediate values calculated as part of Rothermel's fire spread equation.</i> 
+    - [**Outputs**](#outputs) are identified by module, which is indicated by a change in color.
+    - Some outputs are automatically selected and do not appear in the selection list. 
+        - Automatic outputs are always calculated if a given module is selected. 
+        - These are mainly related to mortality and containment.
 
-### 5. **Inputs** must be entered values for <i>all</i> requested inputs
-Inputs are required for both selected and automatic outputs.
+- The outputs you select determine which inputs are required, and you <u>must</u> select at least one **Output** before you can view the **Inputs**.
+<i>**Note:** Not all outputs from BehavePlus version 6 are available in Behave<sup>7</sup> at this time. These include the intermediate values calculated as part of Rothermel's fire spread equation.</i> 
 
-- The range of valid values is shown in the input box (See example in [**Calculators**](#calculators)).
+### 5. **Inputs**
+Inputs must be entered for <u>all</u> automatic and selected outputs. Enter single values for most inputs, while you can select a range of values for one to three inputs (e.g., Fuel Model, 1-Hr Fuel Moisture, and Wind Speed (Midflame or 20-ft)).
+
+- The range of valid values is shown in the input box (See [**Inputs**](#inputs)).
 - You can change the units (English or metric) for individual inputs when entering data or for all inputs in the **Settings**.
     - The range of valid values will be updated to reflect the units used.
 
-### 6. **Review Inputs** allows you to check the inputs to ensure they are correct and none are missing.
-In both Workflows, the **Run** button remains inactive until all inputs are entered.</i>
+In the **Guided Workflow**, click **Next** to view the **Review Inputs** screen and verify that all inputs have been entered.
 
-The **Review Inputs** tab allows you to view all inputs.
-It is only available in the **Guided Workflow**.
+In the **Standard Workflow**, click **Run** to calculate the run and view the **Review Run** page. <i>***Note:** The **Run** button remains inactive until all inputs are entered.</i>
+    - Since there is no **Review Inputs** tab in the **Standard Workflow**, the **Run** button will not appear until you have entered all inputs <u>and</u> clicked outside of the last box. This is the <u>only</u> notification that an input is missing; there is no warning label.</i>
 
-- Click on **Change Selection** to return to the correct **Input** tab to correct it. 
-    - At this time, clicking the **Change Selection** button opens the original page where you can enter or update input values.
+
+### 6. **Review Inputs**
+The **Review Inputs** tab allows you to view all inputs and is only available in the [**Guided Workflow**](#guided-workflow).
+This page allows you to see all inputs on a single page to verify that they are correct and that none are missing. 
+
+At this time, you cannot edit values on the **Review Inputs** page. Clicking the **Change Selection** button opens the original page where you can enter or update input values.
 
 - If inputs are missing, the word **Required** ( <img width="84" height="20" alt="Warning that a required input is missing" vsrc="https://github.com/user-attachments/assets/bed9b643-9e85-42cf-9f91-0ad05cda85cc" /> ) appears next to it. 
-    - Use the **Progress Bar** to return to the **Review Inputs** window. 
+- Click on **Change Selection** to return to the correct **Input** tab and correct the input values. 
+    - Once the input values have been corrected, use the **Progress Bar** to return to the **Review Inputs** window. 
 
-- When all the inputs have been entered and look correct, click **Run**. 
-    - Since there is no **Review Inputs** tab in the **Standard Workflow**, the **Run** button will not appear until you have entered all inputs <u>and</u> clicked outside of the last box. 
-    - This is the <u>only</u> notification that an input is missing; there is no warning label.</i>
+- When all the inputs have been entered and look correct, click **Run** to open the **Review Run** page. 
 
-### 7. **Review Run** allows you to preview the outputs before producing the final results.
-The **Review Run** window is included with both workflows. 
-- On this page, you can **Convert to Map Units** for pre-defined outputs (e.g., Spread Distance), verify that the range of outputs looks reasonable, set **Table Shading Filters**, and **Display Graph Results**.
-    - To set **Table Shading Filters**, check the box under **ENABLED?** for the variables of interest and set the appropriate **MINIMUM** and **MAXIMUM** values for your analysis. 
-    - When the surface fire Direction Mode **Heading, Flanking, Backing** is selected, set a entire range of desired fire behavior in the **Table Shading Filters** all three directions for outputs such as Rate of Spread and Flame Length. Behave<sup>7</sup> will identify which the conditions under which these criteria are met for each direction of spread separately. 
+### 7. **Review Run**
+The **Review Run** window is included with both workflows and allows you to preview outputs before producing the final results.
 
-### 8. **Results** includes the final tables and graphs generated during the analysis.
-- View **Results** by clicking **Next** on the **Review Run** page.<br>
-    - Any notes added throughout the analysis appear at the top of the page. You can also **Add Notes** on this screen. 
+- On this page, you can do the following.
+    - **Convert to Map Units** for pre-defined outputs (e.g., Spread Distance)
+    - Verify that the range of outputs looks reasonable
+    - Set **Table Shading Filters**
+    - **Display Graph Results**.
+
+- To set **Table Shading Filters**, check the box under **ENABLED?** for the variables of interest and set the appropriate **MINIMUM** and **MAXIMUM** values for your analysis. 
+    - In **Run Types** **Surface Only** and **Surface & Mortality**, you can select the surface fire Direction Mode **Heading, Flanking, Backing**.
+    - If selected, you should set the entire range of desired fire behavior in the **Table Shading Filters** regardless of Direction Mode.
+    - Behave<sup>7</sup> will identify which the conditions under which these criteria are met for each direction of spread separately.
+    - To prevent misinterpretation, only Outputs affected by the calculations will have table shading. This differs from BehavePlus version 6.
+
+### 8. **Results**
+The Results page shows a table of inputs used and outputs. The outputs include a downloaded CSV file, tables, and graphs generated as a result of the analysis. Any notes added throughout the analysis appear at the top of the page. Add additional notes specific to the results by clicking on [**+ Show Notes**](show-notes).
+
+- View **Results** by clicking **Next** on the **Review Run** page.
     - Navigate through the outputs by clicking on the **Inputs**, **Output Tables**, and **Graphs** tabs or scrolling through the window.
-    - Just above the output tables is a button to **Download Results Table (csv file)** so that you can use the outputs elsewhere.
-- Finally, **Save** the run as a *.bp7 file, **Print** a PDF of the Results, or return **Home**, clearing all selections so that you can create a new run. <i>Note: Clicking the **Behave<sup>7</sup> logo** does the same thing as clicking on **Home**.
-    - **Save** the run to use later or to share with others. You can also save a run as a template to use in the future.
+    - Just above the output tables is a button to **Download Results Table (csv file)** to save all of the results in a comma-delimited format.
+
+- Finally, you can return **Home**, **Save**, or **Print**the Run. or return **Home**. 
+    - Click **Home** to clear all selections <u>after</u> you have saved or printed the analysis.
+        - Clicking on **Home** resets Behave<sup>7</sup> for a new analysis. <i>Note: Clicking the **Behave<sup>7</sup> logo** does the same thing as clicking on **Home**.
+    - **Save** the run as a *.bp7 file to use later or to share with others. You can also save a run as a template to use in the future.
     - **Print** a PDF to use as an appendix to a burn plan or as a report to share with others. The PDF will include everything on the **Results** page.
-    - Click **Home** once you have saved or printed to analysis to reset Behave<sup>7</sup> for a new analysis.
 
 ## Progress Bar
 There are three different **Progress Bars** at the top of the window to navigate between various sections of the workflow. You cannot click on sections connected by a light blue line until you have met the requirements (e.g., added all inputs to calculate a run). Clicking at any point on the dark blue line will take you to that section of the analysis.
@@ -191,43 +190,33 @@ Since all inputs are on a single page, there is no need to **Review Inputs**.
 
 <p align="center"><img width="386" height="50" alt="Progress Bar for Standard Workflow" src="https://github.com/user-attachments/assets/15399534-dbb8-4489-8f84-f3fc66d2a4ec" /></p>
 
-## Add Notes
-Documentation is a critical part of any fire behavior run. In Behave<sup>7</sup> you can **Add Notes** on any page. Notes appear in the all output and input tabs as well as the **Review Inputs**, and **Results** pages. You can also **Add Notes** on both the **Review Inputs** and **Results** pages.
-- To create a note, click on the **+ Show Notes** button at the top of the screen.<br> 
-- Then click on the **+ Add Notes** button on a tab.<br>
-- Select a category. Categories change depending on which **Run Type** you select.
-- Enter your note and **Save** it. Once they are created, notes can be edited on any page.<br>
-- Edit or delete notes on the original page, **Review Inputs**, **Review Run**, or **Results**.<br>
-- You can add notes to a tab even if no outputs or inputs are selected.<br>
-- Notes are saved with the run and are included with the PDF when printed.<br>
-
 # Workflows
-The Workflow determines how you navigate through a run as outlined below for both the Guided and Standard Workflows.
+The Workflow determines how you navigate through a run. The **Guided** and **Standard** Workflows are described below.
 
- 
-## Standard Workflow
-Select the Standard Workflow after choosing a new run or to open a saved run. As mentioned previously, the Standard Workflow consists of two pages: Outputs and Inputs. 
+<p align="center"><img width="700" height="364" alt="Select Guided or Standard Workflow" src="https://github.com/user-attachments/assets/55c07ff5-4b12-4457-82b3-b8d6ab785200" /></p>
 
+#### **Guided Workflow**
+The **Guided Workflow** was created to introduce new users to Behave<sup>7</sup> and provide a sequential approach for analyzing fire behavior. 
 
-# Calculators
-The tools in BehavePlus v6 have been renamed **Calculators**, four of which are included in this release. There are also two new calculators. Five of the calculators require you to click **Compute** to get an answer. The only exception is the **1-Hour Fuel Moisture** because it is a series of drop-down lists.
+- There are multiple pages within both **Outputs** and **Inputs**. This differ depending on the Run Type you select.
+- You can navigate through a run using one of three methods.
+    - Combine the **Back** and **Next** buttons with the tabs at the top of the window to navigate through **Outputs** (e.g., Fire Behavior) and **Inputs** (e.g., Fuel Model) sequentially and view every page of the run. 
+    - Use the tabs at the top of each page to view only the categories that you want to view in **Outputs** or and **Inputs** you want to view.
+    - The **Outputs** and **Inputs** tabs in the upper right-hand corner of the **Working Area** allow you to switch between them.
 
-- Select a **Calculator** from the list to open it. It opens in the **Working Area**. Only one Calculator can be open at a time.
--  Calculators cannot be saved at this time, so be sure to take a screenshot of it to save the results. Once you close a Calculator, the information is deleted. In the future, we plan to save these outputs with the associated run. 
+####  2. Standard Workflow
+The **Standard Workflow** was created for users who have used BehavePlus version 6 and the BehavePlus v6 worksheet.<br>
 
-<p align="center"><img width="300" height="274" alt="Select A Calculator from the list." src="https://github.com/user-attachments/assets/d78db8bc-b76f-4a73-a138-1ad1187738e5" /></p>
+There **Standard Workflow** contains two pages: **Output Selections** and **Input Selections**.
+- The **Run Type** is part of the page name (e.g., Surface & Crown Outputs, Surface & Crown Inputs)
+- Navigation is similar to the **Guided Workflow** with one exception. Within the **Outputs** or **Inputs** page, you can either scroll down the page or use the drop-down menu below the Outputs and Inputs tabs to view a different next category.
 
-- **Probability of Ignition** calculates the Probability of Ignition. It is part of the Surface module, so it is available in all four Run Types.<br>
-- **1-Hour Fuel Moisture** contains the same lookup tables as Fine Dead Fuel Moisture in BP v6, the IRPG, NWCG’s Fire Behavior Field Reference Guide (PMS-437), and NWCG’s Guide to Fire Behavior Assessment (PMS-437-1).<br>
-- **Slope from Map Measurements** calculates the slope using map scale, map distance, contour interval, and number of contour intervals.<br>
-- **Vapor Pressure Deficit** (new in B<sup>7</sup>) is commonly reported for fire danger. The higher the VPD, the drier the air. Inputs are Air Temperature and Relative Humidity.<br>
-- **Relative Humidity** is calculated using Dry Bulb Temperature, Wet Bulb Temperature, and Site Elevation. It is needed to calculate **1-Hour Fuel Moisture**.
-- **Safe Separation Distance and Safety Zone Size** (new in B<sup>7</sup>) uses the latest research on safety zones, including the cumulative impact of both radiant <u>and</u> convective energy transfer. Inputs include 20-ft Wind Speed, Slope, Burning Condition, and Vegetation Height. It produces the same outputs as the online [Safe Separation Distance Evaluator](https://firesafetygis.users.earthengine.app/view/ssde-en) and is included in Behave<sup>7</sup> primarily for training purposes.
+Regardless of the Workflow selected, a [**Progress Bar**](#progress-bar) located at the top of the window allowing you to quickly view sections of the analysis you have already completed. 
 
-<p align="center"><img width="700" height="390" alt="Calculators in Behave version 7" src="https://github.com/user-attachments/assets/7a12d9ed-c915-4ced-8f98-e5d267587600" /></p>
+<i>**Note:** Runs can be opened with either Workflow, regardless of how they were created. In other words, a run created with the Standard Workflow can be opened with the Guided Workflow and vice versa.</i>
 
-# Run Types
- Once you select a [**Workflows**](#workflows), you will select a Run Type: **Surface Only**, **Surface & Crown**, **Surface & Mortality**, and [text](url). Each one is described below. Behave7 only requests input values required to calculate outputs you have selected. Available outputs are based on Run Type you select. Some outputs are selected automatically and will always be calculated for a given Run Type.
+# Create a Run
+ Once you select a [**Workflows**](#workflows), you will select a **Run Type**: **Surface Only**, **Surface & Crown**, **Surface & Mortality**, and [text](url). Each one is described below. Behave7 only requests input values required to calculate outputs you have selected. Available outputs are based on Run Type you select. Some outputs are selected automatically and will always be calculated for a given Run Type.
 
 <p align="center"><img width="1000" height="945" alt="Four Modules Included in Behave version 7" src="https://github.com/user-attachments/assets/b893ad4f-7a54-4232-8490-ec6a584cf032" /></p>
 
@@ -252,15 +241,17 @@ The Surface & Contain module includes calculations for surface fire behavior (e.
 - A new option to  Minimum Fireline Production Required for Containment has been developed, in which you do not need to enter any resources. By knowing the minimum fireline protection required, you can better identify the resources actually needed for the projected fire behavior. The method for identifying and entering resources to ensure containment is also available. Note: The Contain Status Withdrawn is now Exhausted as reported in WFIPS. This change clarifies that the resource has timed out.
 
 ## Outputs
-Outputs are related to the selected Run Type and are listed in the same order as they appear in the Guided Workflow. Subheaders are colored-coded by module (Surface is green; Crown is peach; Contain is pink). The Standard Workflow contains a shorter Progress Bar since there are fewer pages. The meaning of each step has not changed. Since all inputs are on a single page, there is no Review Inputs tab.
+Outputs are related to the selected Run Type and are listed in the same order as they appear in both Workflows. In the **Guided Workflow**, outputs appear on several pages by category. In the **Standard Workflow**, all outputs appear on the same page.
+- Outputs appear in the same order in both workflows.
+- Subheaders are colored-coded by module (Surface is green; Crown is peach; Contain is pink). The **Standard Workflow** contains a shorter Progress Bar since there are fewer pages. The meaning of each step has not changed. Since all inputs are on a single page, there is no Review Inputs tab.
  
 The white drop-down menu at the upper right-hand side of the Working Area allows you to navigate to a specific subheader. Once you have selected the outputs, click Next.
  
 ## Inputs
 Once the Outputs are selected, you can enter the Inputs. Most functionality of the **Guided Workflow** is retained. 
 Most Inputs are entered directly.
-    - You can enter a range of values by clicking on **Range Selector**.
-    - Enter values for **From**, **To**, and **Steps**. The **Result** shows the calculation. Click **Insert Range** to add them to the **Values** box.
+- You can enter a range of values by clicking on **Range Selector**.
+- Enter values for **From**, **To**, and **Steps**. The **Result** shows the calculation. Click **Insert Range** to add them to the **Values** box.
 
 <p align="center"><img width="632" height="168" alt="InsertRange_1hFuelMoisture_Final" src="https://github.com/user-attachments/assets/467fe8cb-d3e6-48f9-9e29-f1dedad27d6f" /></p>
 
@@ -273,6 +264,32 @@ Some options are entered directly, and others are selected from a pick list.
         - Click **+ Select More** or the **-** in front of a fuel model to remove it.
 
 - **Moisture Scenarios** can be selected in the same way. Click to select a fuel model.<br>
+
+## Documentation
+Documentation is a critical part of any fire behavior run. In Behave<sup>7</sup> you can add notes by clicking on **+ Show Notes** on any page. Notes appear in the all output and input tabs as well as the **Review Inputs**, and **Results** pages. You can also **Add Notes** on both the **Review Inputs** and **Results** pages.
+- To create a note, click on the **+ Show Notes** button at the top of the screen.<br> 
+- Then click on the **+ Add Notes** button on a tab.<br>
+    - Select a category. Categories change depending on which **Run Type** you select.
+    - Enter your note and **Save** it. Once created, notes can be edited on any page, including **Review Inputs**, **Review Run**, or **Results**.
+- You can add notes to a tab even if no outputs or inputs are selected.
+- Notes are saved with the run and are included with the printed PDF as documentation.
+
+# Calculators
+The tools in BehavePlus v6 have been renamed **Calculators**, four of which are included in this release. There are also two new calculators. Five of the calculators require you to click **Compute** to get an answer. The only exception is the **1-Hour Fuel Moisture** because it is a series of drop-down lists.
+
+- Select a **Calculator** from the list to open it. It opens in the **Working Area**. Only one Calculator can be open at a time.
+-  Calculators cannot be saved at this time, so be sure to take a screenshot of it to save the results. Once you close a Calculator, the information is deleted. In the future, we plan to save these outputs with the associated run. 
+
+<p align="center"><img width="300" height="274" alt="Select A Calculator from the list." src="https://github.com/user-attachments/assets/d78db8bc-b76f-4a73-a138-1ad1187738e5" /></p>
+
+- **Probability of Ignition** calculates the Probability of Ignition. It is part of the Surface module, so it is available in all four Run Types.<br>
+- **1-Hour Fuel Moisture** contains the same lookup tables as Fine Dead Fuel Moisture in BP v6, the IRPG, NWCG’s Fire Behavior Field Reference Guide (PMS-437), and NWCG’s Guide to Fire Behavior Assessment (PMS-437-1).<br>
+- **Slope from Map Measurements** calculates the slope using map scale, map distance, contour interval, and number of contour intervals.<br>
+- **Vapor Pressure Deficit** (new in B<sup>7</sup>) is commonly reported for fire danger. The higher the VPD, the drier the air. Inputs are Air Temperature and Relative Humidity.<br>
+- **Relative Humidity** is calculated using Dry Bulb Temperature, Wet Bulb Temperature, and Site Elevation. It is needed to calculate **1-Hour Fuel Moisture**.
+- **Safe Separation Distance and Safety Zone Size** (new in B<sup>7</sup>) uses the latest research on safety zones, including the cumulative impact of both radiant <u>and</u> convective energy transfer. Inputs include 20-ft Wind Speed, Slope, Burning Condition, and Vegetation Height. It produces the same outputs as the online [Safe Separation Distance Evaluator](https://firesafetygis.users.earthengine.app/view/ssde-en) and is included in Behave<sup>7</sup> primarily for training purposes.
+
+<p align="center"><img width="700" height="390" alt="Calculators in Behave version 7" src="https://github.com/user-attachments/assets/7a12d9ed-c915-4ced-8f98-e5d267587600" /></p>
 
 # Code Updates
 The code for Behave<sup>7</sup> is available in two repositories on the [**RMRS Missoula Fire Sciences Lab GitHub**](https://github.com/firelab/). Scientific code is available in the [**behave**](https://github.com/firelab/behave) repository. Code for the interface is available in [**behave-app**](https://github.com/firelab/behave-app) repository (this repository).
