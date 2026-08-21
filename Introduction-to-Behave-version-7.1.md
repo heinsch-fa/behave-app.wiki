@@ -246,7 +246,7 @@ The tools in BehavePlus v6 have been renamed **Calculators**, four of which are 
 # Run Types
 There are four different types of runs: **Surface Only**, **Surface & Crown**, **Surface & Mortality**, and [text](url). Each one is described below.
 
-<p align="center"><img width="2096" height="1980" alt="Four Modules Included in Behave version 7" src="https://github.com/user-attachments/assets/b893ad4f-7a54-4232-8490-ec6a584cf032" /> </p>
+<p align="center"><img width="1000" height="945" alt="Four Modules Included in Behave version 7" src="https://github.com/user-attachments/assets/b893ad4f-7a54-4232-8490-ec6a584cf032" /></p>
 
 ## Surface Only
 The **Surface Only** module includes calculations for <i>surface fire behavior</u> (e.g., probability of ignition, rate of spread, and flame length), fire size (e.g., fire area and perimeter), and <i>spotting distance</u> from a burning pile or from a wind-driven [grass] fire.
