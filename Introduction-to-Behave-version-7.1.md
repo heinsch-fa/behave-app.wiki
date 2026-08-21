@@ -142,7 +142,7 @@ At this time, you cannot edit values on the **Review Inputs** page. Clicking the
 - When all the inputs have been entered and look correct, click **Run** to open the **Review Run** page. 
 
 ### 7. **Review Run**
-The **Review Run** window is included with both workflows and allows you to preview outputs before producing the final results.
+The **Review Run** window is included with both Workflows and allows you to preview outputs before producing the final results.
 
 - On this page, you can do the following.
     - **Convert to Map Units** for pre-defined outputs (e.g., Spread Distance)
@@ -150,11 +150,16 @@ The **Review Run** window is included with both workflows and allows you to prev
     - Set **Table Shading Filters**
     - **Display Graph Results**.
 
+- To set Convert to Map Units, identify if you want the outputs in English or metric units and set the Map Representative Fraction. For topography maps such as the 7.5-minute quadrangles that are 1:24000, the inputs look like those shown below, with a **Map Representative Fraction** set to inches and the **Map Representative Fraction (1:x)** set to 24000.
+<p align="center"><img width="571" height="150" alt="Convert To Map Units" src="https://github.com/user-attachments/assets/b7038f19-cf51-4697-b3f0-f88197ed3f9b" /></p>
+
 - To set **Table Shading Filters**, check the box under **ENABLED?** for the variables of interest and set the appropriate **MINIMUM** and **MAXIMUM** values for your analysis. 
     - In **Run Types** **Surface Only** and **Surface & Mortality**, you can select the surface fire Direction Mode **Heading, Flanking, Backing**.
     - If selected, you should set the entire range of desired fire behavior in the **Table Shading Filters** regardless of Direction Mode.
     - Behave<sup>7</sup> will identify which the conditions under which these criteria are met for each direction of spread separately.
     - To prevent misinterpretation, only Outputs affected by the calculations will have table shading. This differs from BehavePlus version 6.
+
+<p align="center"><img width="601" height="288" alt="Table Shading Filter Criteria" src="https://github.com/user-attachments/assets/1d1927a0-ec63-4f3b-9849-d33ae4ab5be6" /></p>
 
 ### 8. **Results**
 The Results page shows a table of inputs used and outputs. The outputs include a downloaded CSV file, tables, and graphs generated as a result of the analysis. Any notes added throughout the analysis appear at the top of the page. Add additional notes specific to the results by clicking on [**+ Show Notes**](show-notes).
@@ -243,9 +248,9 @@ The Surface & Contain module includes calculations for surface fire behavior (e.
 ## Outputs
 Outputs are related to the selected Run Type and are listed in the same order as they appear in both Workflows. In the **Guided Workflow**, outputs appear on several pages by category. In the **Standard Workflow**, all outputs appear on the same page.
 - Outputs appear in the same order in both workflows.
-- Subheaders are colored-coded by module (Surface is green; Crown is peach; Contain is pink). The **Standard Workflow** contains a shorter Progress Bar since there are fewer pages. The meaning of each step has not changed. Since all inputs are on a single page, there is no Review Inputs tab.
+- Sub-headers are colored-coded by module (Surface is green; Crown is peach; Contain is pink). The **Standard Workflow** contains a shorter Progress Bar since there are fewer pages. The meaning of each step has not changed. Since all inputs are on a single page, there is no Review Inputs tab.
  
-The white drop-down menu at the upper right-hand side of the Working Area allows you to navigate to a specific subheader. Once you have selected the outputs, click Next.
+The white drop-down menu at the upper right-hand side of the Working Area allows you to navigate to a specific sub-header. Once you have selected the outputs, click **Next**.
  
 ## Inputs
 Once the Outputs are selected, you can enter the Inputs. Most functionality of the **Guided Workflow** is retained. 
@@ -253,7 +258,7 @@ Most Inputs are entered directly.
 - You can enter a range of values by clicking on **Range Selector**.
 - Enter values for **From**, **To**, and **Steps**. The **Result** shows the calculation. Click **Insert Range** to add them to the **Values** box.
 
-<p align="center"><img width="632" height="168" alt="InsertRange_1hFuelMoisture_Final" src="https://github.com/user-attachments/assets/467fe8cb-d3e6-48f9-9e29-f1dedad27d6f" /></p>
+<p align="center"><img width="632" height="168" alt="Insert Range of 1 hour Fuel Moisture" src="https://github.com/user-attachments/assets/467fe8cb-d3e6-48f9-9e29-f1dedad27d6f" /></p>
 
 Some options are entered directly, and others are selected from a pick list.
 - **Fuel Models** can be selected by Fuel Type and Origin. Click on **+ Show Options** lists all of the Fuel Models.
