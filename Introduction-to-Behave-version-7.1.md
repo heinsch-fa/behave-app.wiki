@@ -216,9 +216,9 @@ Regardless of the Workflow selected, a [**Progress Bar**](#progress-bar) located
 <i>**Note:** Runs can be opened with either Workflow, regardless of how they were created. In other words, a run created with the Standard Workflow can be opened with the Guided Workflow and vice versa.</i>
 
 # Create a Run
- Once you select a [**Workflows**](#workflows), you will select a **Run Type**: **Surface Only**, **Surface & Crown**, **Surface & Mortality**, and [text](url). Each one is described below. Behave7 only requests input values required to calculate outputs you have selected. Available outputs are based on Run Type you select. Some outputs are selected automatically and will always be calculated for a given Run Type.
+Once you select a [**Workflows**](#workflows), you will select a **Run Type**: **Surface Only**, **Surface & Crown**, **Surface & Mortality**, and [text](url). Each one is described below. Behave7 only requests input values required to calculate outputs you have selected. Available outputs are based on Run Type you select. Some outputs are selected automatically and will always be calculated for a given Run Type.
 
-<p align="center"><img width="1000" height="945" alt="Four Modules Included in Behave version 7" src="https://github.com/user-attachments/assets/b893ad4f-7a54-4232-8490-ec6a584cf032" /></p>
+<p align="center"><img width="900" height="900" alt="Modules_Colors_Final" src="https://github.com/user-attachments/assets/24f965f2-0dd0-495f-8464-d4e7cb055b3d" /></p>
 
 ## Surface Only
 The **Surface Only** module includes calculations for <i>surface fire behavior</u> (e.g., probability of ignition, rate of spread, and flame length), fire size (e.g., fire area and perimeter), and <i>spotting distance</u> from a burning pile or from a wind-driven [grass] fire.
