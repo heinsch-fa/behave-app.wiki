@@ -1,5 +1,5 @@
 # Introduction
-Behave<sup>7</sup> is a self-contained program that calculates fire behavior and fire effects. The software is driven by Amazon Corretto, allowing users to run Behave<sup>7</sup> on **Windows**, **macOS**, and **Linux**. See [[Installation Instructions]] for more information.
+Behave<sup>7</sup> is a self-contained program that calculates fire behavior and fire effects. The software is driven by Amazon Corretto, allowing users to run Behave<sup>7</sup> on **Windows**, **macOS**, and **Linux**. See **[[Installation Instructions]]** for more information.
 
 To open Behave, navigate to the location where you saved the program (ZIP or JAR) file (e.g, **C:\Workspace\Behave7**). It can take a couple of minutes for Behave<sup>7</sup> to load, so please be patient.
 - If you are using the **ZIP** file, double-click on the file **Behave7.exe**.
@@ -7,15 +7,15 @@ To open Behave, navigate to the location where you saved the program (ZIP or JAR
 
 <p align="center"><img width="900" height="241" alt="File names for ZIP and JAR files end in EXE and JAR, respectively" src="https://github.com/user-attachments/assets/9428ed5a-de62-4a19-8105-4f690790f7f9" /></p>
 
-There have been many changes to Behave – both major and minor. Everything has been redesigned to provide a modern interface, easier navigation, updated code, and new calculation methods. For additional information, view the pages linked on the right-hand side and at the bottom of each page. The [Behave website](https://www.frames.gov/behave/home) contains additional information, including links to videos from past webinars. <i><b>Note:</b> To open the website in a new window, click <b>Ctrl</b> and then the link.</i>
+There have been many changes to Behave – both major and minor. Everything has been redesigned to provide a modern interface, easier navigation, updated code, and new calculation methods. For additional information, view the pages linked on the right-hand side and at the bottom of each page. The [**Behave website**](https://www.frames.gov/behave/home) contains additional information, including links to videos from past webinars. <i><b>Note:</b> To open the website in a new window, click <b>Ctrl</b> and then the link.</i>
 
 These changes are organized as follows.
 
-- [Interface](#interface)<br>
-- [Workflows](#workflows)<br>
-- [Run Types](#run-type)<br>
-- [Calculators](#calculators)<br>
-- [Code Updates](#code-updates)<br>
+- **[Interface](#interface)**
+- ** [Workflows](#workflows)**
+- **[Run Types](#run-type)**
+- **[Calculators](#calculators)**
+- **[Code Updates](#code-updates)**
 
 # 1. Interface
 Behave<sup>7</sup> has been completely redesigned to give users a simpler interface for users. Our goal is to make the software as easy to navigate as possible, allowing users the ability to select from several different workflows.<br> 
