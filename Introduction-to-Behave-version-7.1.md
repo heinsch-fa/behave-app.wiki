@@ -13,7 +13,7 @@ These changes are organized as follows.
 
 - **[Interface](#interface)**
 - **[Workflows](#workflows)**
-- **[Create a Run](#create-a-run)**
+- **[Run Types](#run-types)**
 - **[Calculators](#calculators)**
 - **[Code Updates](#code-updates)**
 
@@ -81,7 +81,7 @@ To create a Behave<sup>7</sup> Run, select either a **New Run** or **Open an exi
 <p align="center"><img width="700" height="354" alt="Select New or Existing Run" src="https://github.com/user-attachments/assets/3bdfd4e6-f16f-4806-97ca-364af6f6c220" /></p>
 
 ### 2. Select a Workflow
-The [**Workflow**](#workflows) determines how you will navigate through the run. There are currently two Workflows: [Guided Workflows](#guided-workflow) and [Standard Workflows](##standard-workflow).
+The [**Workflow**](#workflows) determines how you will navigate through the run. There are currently two Workflows: [**Guided Workflows**](#guided-workflow) and [**Standard Workflows**](##standard-workflow).
 
 - The **Guided Workflow** was created to introduce new users to Behave<sup>7</sup> and provide a sequential approach for analyzing fire behavior. 
 - The **Standard Workflow** was created for users who have used BehavePlus version 6 and the BehavePlus v6 worksheet.<br>
@@ -89,20 +89,20 @@ The [**Workflow**](#workflows) determines how you will navigate through the run.
 - Select a Workflow and click **Next**.
 
 ### 3. **Run Type** 
-Run Types determine what analyses will be done and which outputs are available as part of that analysis.
+**Run Types** determine what analyses will be done and which outputs are available as part of that analysis.
 
-Once you have selected a **Workflow**, the next step is to select one of the four [**Run Types**](#run-types): - Current [**Run Types**](#run-types) include: **Surface**, **Surface & Crown**, **Surface & Mortality**, and **Surface & Contain**.
+Once you have selected a **Workflow**, the next step is to select one of the four [**Run Types**](#run-types). Current [**Run Types**](#run-types) include: **Surface**, **Surface & Crown**, **Surface & Mortality**, and **Surface & Contain**.
 
-- Select a **Run Type** Click **Next**.
+- Select a **Run Type** and click **Next**.
 
-You have the ability to add documentation to a run to describe the associated assumptions and limitations. See [**Show Notes**](#show-notes).
+<p align="center"><img width="700" height="473" alt="Select a Run" src="https://github.com/user-attachments/assets/53304999-469c-4fb0-94a5-f57f4383e869" /></p>
+
+For best practice document the assumptions and limitations associated with the run by adding [**Documentation**](#documentation) notes.
 
 ### Navigating through a Run
 Use the **Back** and **Next** buttons at the bottom of the window to navigate to the next tab or screen, one at a time.<br>
 
 <p align="center"><img width="249" height="40" alt="Back and Next Buttons" src="https://github.com/user-attachments/assets/6d6aadd6-0a37-40f6-ae3c-9a38d4ded245" /></p>
-
-<p align="center"><img width="700" height="473" alt="Select a Run" src="https://github.com/user-attachments/assets/53304999-469c-4fb0-94a5-f57f4383e869" /></p>
 
 ### 4. **Outputs**
 Once you select a **[Run Type](#run-types)**, all associated **Outputs** are shown. 
@@ -215,7 +215,7 @@ Regardless of the Workflow selected, a [**Progress Bar**](#progress-bar) located
 
 <i>**Note:** Runs can be opened with either Workflow, regardless of how they were created. In other words, a run created with the Standard Workflow can be opened with the Guided Workflow and vice versa.</i>
 
-# Create a Run
+# Run Types
 Once you select a [**Workflows**](#workflows), you will select a **Run Type**: **Surface Only**, **Surface & Crown**, **Surface & Mortality**, and [text](url). Each one is described below. Behave7 only requests input values required to calculate outputs you have selected. Available outputs are based on Run Type you select. Some outputs are selected automatically and will always be calculated for a given Run Type.
 
 <p align="center"><img width="900" height="900" alt="Modules_Colors_Final" src="https://github.com/user-attachments/assets/24f965f2-0dd0-495f-8464-d4e7cb055b3d" /></p>
