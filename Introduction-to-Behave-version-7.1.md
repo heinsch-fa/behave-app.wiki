@@ -17,6 +17,9 @@ These changes are organized as follows.
 - **[Calculators](#calculators)**
 - **[Code Updates](#code-updates)**
 
+Most links take you to another locations on this page containing more information. Links to external sources are accompanied by the following statement:
+<i><b>Note:</b> To open the website in a new window, click <b>Ctrl</b> and then the link.</i>
+
 # 1. Interface
 Behave<sup>7</sup> has been completely redesigned to give users a simpler interface for users. Our goal is to make the software as easy to navigate as possible, allowing users the ability to select from several different workflows.<br> 
 
@@ -67,12 +70,9 @@ There are four sections to the interface: **Header**, **Left Panel**, **Working 
 9. The **Help System** is context-sensitive and will change as you move through the variables. We continue to make updates.<br>
 
 ## Creating an analysis
-Use the **Back** and **Next** buttons at the bottom of the window to navigate to the next tab or screen, one at a time.<br>
-<p align="center"><img width="249" height="40" alt="Back and Next Buttons" src="https://github.com/user-attachments/assets/6d6aadd6-0a37-40f6-ae3c-9a38d4ded245" /></p>
+Before beginning any analysis, identify the question you are trying to answer. Which fire behavior or fire effects outputs can help you answer that question? Once you have identified the outputs you need, you can begin an analysis.
 
-<i><b>Note:</b> Links in this section take you to a section of the document with further information unless otherwise noted.</i>
-
-### Getting Started 
+### 1. Getting Started 
 To create a Behave<sup>7</sup> Run, select either a **New Run** or **Open an existing run** and click **Next**. 
 
 - Outputs are stored with a run, so you do not have to recalculate the run when you open it. 
@@ -81,16 +81,18 @@ To create a Behave<sup>7</sup> Run, select either a **New Run** or **Open an exi
 <p align="center"><img width="700" height="354" alt="Select New or Existing Run" src="https://github.com/user-attachments/assets/3bdfd4e6-f16f-4806-97ca-364af6f6c220" /></p>
 
 ### Workflow
-The [**Workflow**](#workflows) determines how you will navigate through the run. There are two of them: [Guided Workflows](#guided-workflow) and [Standard Workflows](##standard-workflow)
+The [**Workflow**](#workflows) determines how you will navigate through the run. There are two of them: [Guided Workflows](#guided-workflow) and [Standard Workflows](##standard-workflow).
+
+Before doing any analysis, you must identify the question being asked and which fire behavior outputs help you answer that question. Therefore, you select the **Outputs** first regardless of the Workflow you select.
 
 - Select a Workflow and click **Next**.
 
 <p align="center"><img width="700" height="364" alt="Select Guided or Standard Workflow" src="https://github.com/user-attachments/assets/55c07ff5-4b12-4457-82b3-b8d6ab785200" /></p>
 
-#### **1. Guided Workflow**
-The **Guided Workflow** was created to introduce new users to Behave<sup>7</sup>.
+#### **Guided Workflow**
+The **Guided Workflow** was created to introduce new users to Behave<sup>7</sup> and provide a sequential approach for analyzing fire behavior. 
 
-- The **Guided Workflow** contains multiple pages within both **Outputs** and **Inputs**.
+- There are multiple pages within both **Outputs** and **Inputs**. This differ depending on the Run Type you select.
 - You can navigate through a run using one of three methods.
     - Combine the **Back** and **Next** buttons with the tabs at the top of the window to navigate through **Outputs** (e.g., Fire Behavior) and **Inputs** (e.g., Fuel Model) sequentially and view every page of the run. 
     - Use the tabs at the top of each page to view only the categories that you want to view in **Outputs** or and **Inputs** you want to view.
@@ -110,16 +112,20 @@ Regardless of the Workflow selected, a [**Progress Bar**](#progress-bar) located
 ### 3. **Run Type** 
 Select one of the four [**Run Types**](#run-types) and click **Next**.
 
-- Current **Run Types** include: Surface, Surface & Crown, Surface & Mortality, and Surface & Contain.
+- Current **Run Types** include: **Surface**, **Surface & Crown**, **Surface & Mortality**, and **Surface & Contain**.
+
+### Navigation
+Use the **Back** and **Next** buttons at the bottom of the window to navigate to the next tab or screen, one at a time.<br>
+<p align="center"><img width="249" height="40" alt="Back and Next Buttons" src="https://github.com/user-attachments/assets/6d6aadd6-0a37-40f6-ae3c-9a38d4ded245" /></p>
 
 You have the ability to [**Add Notes**](#add-notes) to each page of your run to document assumptions and limitations.
 
 <p align="center"><img width="700" height="473" alt="Select a Run" src="https://github.com/user-attachments/assets/53304999-469c-4fb0-94a5-f57f4383e869" /></p>
 
 ### 4. **Outputs**
-Once you select a **Run Type**, all associated **Outputs** will be shown. 
+Once you select a **[Run Types](#run-type)**, all associated **Outputs** will be shown. 
 
-- Select Outputs of interest. 
+- Select **Outputs** of interest. 
     - Outputs are identified by module, which is indicated by a change in color (see [**Run Types**](#run-types)).
     - Some outputs are automatically selected, especially in the Mortality module, so you will not see them. You will enter inputs for them.
 - The Outputs you select determine which inputs are required, and you <u>must</u> select at least one Output before you can view the Inputs.
@@ -196,29 +202,54 @@ Documentation is a critical part of any fire behavior run. In Behave<sup>7</sup>
 - Notes are saved with the run and are included with the PDF when printed.<br>
 
 # Workflows
-## Guided Workflow
-The following screenshots outline elements of the **Guided Workflow**.
+The Workflow determines how you navigate through a run as outlined below for both the Guided and Standard Workflows.
 
-### Four Run Types
-Once you select a [**Workflows**](#workflows), the four types appear. See [**Run Types**](#run-types) for more information.
- 
-### Module Outputs and Notes
-Outputs are requested first as shown below for Surface Only. 
- 
-### Module Inputs Are Based on Selected Outputs
-Behave<sup>7</sup> only requests values for those inputs required to calculate selected outputs.
- 
-### Some Outputs Are Calculated Automatically
-Some outputs are automatically calculated, such as the outputs for Surface & Mortality (below) and Surface & Crown, in which Fire Type is automatically calculated.
- 
-### Inputs for Mortality Are Selected by Geographic Area
-Several inputs allow you to select options by category. Mortality Tree Species is provided by geographic area (GACC). This list was created by FIA staff. 
- 
-### Containment Resources Are Added Individually
-Resources are now added individually by clicking on Add Resource. If they are not added, Behave<sup>7</sup> calculates the Minimum Fireline Production Required for Containment.
  
 ## Standard Workflow
 Select the Standard Workflow after choosing a new run or to open a saved run. As mentioned previously, the Standard Workflow consists of two pages: Outputs and Inputs. 
+
+
+# Calculators
+The tools in BehavePlus v6 have been renamed **Calculators**, four of which are included in this release. There are also two new calculators. Five of the calculators require you to click **Compute** to get an answer. The only exception is the **1-Hour Fuel Moisture** because it is a series of drop-down lists.
+
+- Select a **Calculator** from the list to open it. It opens in the **Working Area**. Only one Calculator can be open at a time.
+-  Calculators cannot be saved at this time, so be sure to take a screenshot of it to save the results. Once you close a Calculator, the information is deleted. In the future, we plan to save these outputs with the associated run. 
+
+<p align="center"><img width="300" height="274" alt="Select A Calculator from the list." src="https://github.com/user-attachments/assets/d78db8bc-b76f-4a73-a138-1ad1187738e5" /></p>
+
+- **Probability of Ignition** calculates the Probability of Ignition. It is part of the Surface module, so it is available in all four Run Types.<br>
+- **1-Hour Fuel Moisture** contains the same lookup tables as Fine Dead Fuel Moisture in BP v6, the IRPG, NWCG’s Fire Behavior Field Reference Guide (PMS-437), and NWCG’s Guide to Fire Behavior Assessment (PMS-437-1).<br>
+- **Slope from Map Measurements** calculates the slope using map scale, map distance, contour interval, and number of contour intervals.<br>
+- **Vapor Pressure Deficit** (new in B<sup>7</sup>) is commonly reported for fire danger. The higher the VPD, the drier the air. Inputs are Air Temperature and Relative Humidity.<br>
+- **Relative Humidity** is calculated using Dry Bulb Temperature, Wet Bulb Temperature, and Site Elevation. It is needed to calculate **1-Hour Fuel Moisture**.
+- **Safe Separation Distance and Safety Zone Size** (new in B<sup>7</sup>) uses the latest research on safety zones, including the cumulative impact of both radiant <u>and</u> convective energy transfer. Inputs include 20-ft Wind Speed, Slope, Burning Condition, and Vegetation Height. It produces the same outputs as the online [Safe Separation Distance Evaluator](https://firesafetygis.users.earthengine.app/view/ssde-en) and is included in Behave<sup>7</sup> primarily for training purposes.
+
+<p align="center"><img width="700" height="390" alt="Calculators in Behave version 7" src="https://github.com/user-attachments/assets/7a12d9ed-c915-4ced-8f98-e5d267587600" /></p>
+
+# Run Types
+ Once you select a [**Workflows**](#workflows), you will select a Run Type: **Surface Only**, **Surface & Crown**, **Surface & Mortality**, and [text](url). Each one is described below. Behave7 only requests input values required to calculate outputs you have selected. Available outputs are based on Run Type you select. Some outputs are selected automatically and will always be calculated for a given Run Type.
+
+<p align="center"><img width="1000" height="945" alt="Four Modules Included in Behave version 7" src="https://github.com/user-attachments/assets/b893ad4f-7a54-4232-8490-ec6a584cf032" /></p>
+
+## Surface Only
+The **Surface Only** module includes calculations for <i>surface fire behavior</u> (e.g., probability of ignition, rate of spread, and flame length), fire size (e.g., fire area and perimeter), and <i>spotting distance</u> from a burning pile or from a wind-driven [grass] fire.
+- To calculate **Maximum Spotting Distance from a Burning Pile**, do not select any fire behavior outputs. The model assumes that fire will not spread between the piles, but it can spread by spotting into receptive fuel.
+- The **Maximum Spotting Distance from a Wind-Driven Surface Fire** model is only valid for grass fires. Therefore, the inputs will only include those fuel models that meet those criteria. 
+
+## Surface & Crown
+The Surface & Crown module includes calculations for surface and crown fire behavior (e.g., probability of ignition, fire type, rate of spread, and flame length), fire size (e.g., fire area and perimeter), spotting distance (from torching trees and from an active crown fire). 
+- A single set of outputs for fire behavior (rate of spread and flame length) for surface and crown fire. 
+- Output values are reported by Fire Type, which is an automatic output.
+
+## Surface & Mortality
+The Surface & Mortality module includes calculations for surface fire behavior (e.g., probability of ignition, rate of spread, and flame length) and first order fire effects (e.g., probability of mortality, scorch height, crown length scorched, and crown volume scorched). 
+- The user selects Surface outputs of interest. 
+- Mortality outputs are generated automatically and are, therefore, not shown in the Output tabs.
+
+## Surface & Contain
+The Surface & Contain module includes calculations for surface fire behavior (e.g., probability of ignition, rate of spread, and flame length) and containment (e.g., contain status, contained area, and fireline constructed). THere are two methods for estimating containment.
+- 
+- A new option to  Minimum Fireline Production Required for Containment has been developed, in which you do not need to enter any resources. By knowing the minimum fireline protection required, you can better identify the resources actually needed for the projected fire behavior. The method for identifying and entering resources to ensure containment is also available. Note: The Contain Status Withdrawn is now Exhausted as reported in WFIPS. This change clarifies that the resource has timed out.
 
 ## Outputs
 Outputs are related to the selected Run Type and are listed in the same order as they appear in the Guided Workflow. Subheaders are colored-coded by module (Surface is green; Crown is peach; Contain is pink). The Standard Workflow contains a shorter Progress Bar since there are fewer pages. The meaning of each step has not changed. Since all inputs are on a single page, there is no Review Inputs tab.
@@ -242,48 +273,6 @@ Some options are entered directly, and others are selected from a pick list.
         - Click **+ Select More** or the **-** in front of a fuel model to remove it.
 
 - **Moisture Scenarios** can be selected in the same way. Click to select a fuel model.<br>
-
-# Calculators
-The tools in BehavePlus v6 have been renamed **Calculators**, four of which are included in this release. There are also two new calculators. Five of the calculators require you to click **Compute** to get an answer. The only exception is the **1-Hour Fuel Moisture** because it is a series of drop-down lists.
-
-- Select a **Calculator** from the list to open it. It opens in the **Working Area**. Only one Calculator can be open at a time.
--  Calculators cannot be saved at this time, so be sure to take a screenshot of it to save the results. Once you close a Calculator, the information is deleted. In the future, we plan to save these outputs with the associated run. 
-
-<p align="center"><img width="300" height="274" alt="Select A Calculator from the list." src="https://github.com/user-attachments/assets/d78db8bc-b76f-4a73-a138-1ad1187738e5" /></p>
-
-- **Probability of Ignition** calculates the Probability of Ignition. It is part of the Surface module, so it is available in all four Run Types.<br>
-- **1-Hour Fuel Moisture** contains the same lookup tables as Fine Dead Fuel Moisture in BP v6, the IRPG, NWCG’s Fire Behavior Field Reference Guide (PMS-437), and NWCG’s Guide to Fire Behavior Assessment (PMS-437-1).<br>
-- **Slope from Map Measurements** calculates the slope using map scale, map distance, contour interval, and number of contour intervals.<br>
-- **Vapor Pressure Deficit** (new in B<sup>7</sup>) is commonly reported for fire danger. The higher the VPD, the drier the air. Inputs are Air Temperature and Relative Humidity.<br>
-- **Relative Humidity** is calculated using Dry Bulb Temperature, Wet Bulb Temperature, and Site Elevation. It is needed to calculate **1-Hour Fuel Moisture**.
-- **Safe Separation Distance and Safety Zone Size** (new in B<sup>7</sup>) uses the latest research on safety zones, including the cumulative impact of both radiant <u>and</u> convective energy transfer. Inputs include 20-ft Wind Speed, Slope, Burning Condition, and Vegetation Height. It produces the same outputs as the online [Safe Separation Distance Evaluator](https://firesafetygis.users.earthengine.app/view/ssde-en) and is included in Behave<sup>7</sup> primarily for training purposes.
-
-<p align="center"><img width="700" height="390" alt="Calculators in Behave version 7" src="https://github.com/user-attachments/assets/7a12d9ed-c915-4ced-8f98-e5d267587600" /></p>
-
-# Run Types
-There are four different types of runs: **Surface Only**, **Surface & Crown**, **Surface & Mortality**, and [text](url). Each one is described below.
-
-<p align="center"><img width="1000" height="945" alt="Four Modules Included in Behave version 7" src="https://github.com/user-attachments/assets/b893ad4f-7a54-4232-8490-ec6a584cf032" /></p>
-
-## Surface Only
-The **Surface Only** module includes calculations for <i>surface fire behavior</u> (e.g., probability of ignition, rate of spread, and flame length), fire size (e.g., fire area and perimeter), and <i>spotting distance</u> from a burning pile or from a wind-driven [grass] fire.
-- To calculate **Maximum Spotting Distance from a Burning Pile**, do not select any fire behavior outputs. The model assumes that fire will not spread between the piles, but it can spread by spotting into receptive fuel.
-- The **Maximum Spotting Distance from a Wind-Driven Surface Fire** model is only valid for grass fires. Therefore, the inputs will only include those fuel models that meet those criteria. 
-
-## Surface & Crown
-The Surface & Crown module includes calculations for surface and crown fire behavior (e.g., probability of ignition, fire type, rate of spread, and flame length), fire size (e.g., fire area and perimeter), spotting distance (from torching trees and from an active crown fire). 
-- A single set of outputs for fire behavior (rate of spread and flame length) for surface and crown fire. 
-- Output values are reported by Fire Type, which is an automatic output.
-
-## Surface & Mortality
-The Surface & Mortality module includes calculations for surface fire behavior (e.g., probability of ignition, rate of spread, and flame length) and first order fire effects (e.g., probability of mortality, scorch height, crown length scorched, and crown volume scorched). 
-- The user selects Surface outputs of interest. 
-- Mortality outputs are generated automatically and are, therefore, not shown in the Output tabs.
-
-## Surface & Contain
-The Surface & Contain module includes calculations for surface fire behavior (e.g., probability of ignition, rate of spread, and flame length) and containment (e.g., contain status, contained area, and fireline constructed). THere are two methods for estimating containment.
-- 
-- A new option to  Minimum Fireline Production Required for Containment has been developed, in which you do not need to enter any resources. By knowing the minimum fireline protection required, you can better identify the resources actually needed for the projected fire behavior. The method for identifying and entering resources to ensure containment is also available. Note: The Contain Status Withdrawn is now Exhausted as reported in WFIPS. This change clarifies that the resource has timed out.
 
 # Code Updates
 The code for Behave<sup>7</sup> is available in two repositories on the [**RMRS Missoula Fire Sciences Lab GitHub**](https://github.com/firelab/). Scientific code is available in the [**behave**](https://github.com/firelab/behave) repository. Code for the interface is available in [**behave-app**](https://github.com/firelab/behave-app) repository (this repository).
