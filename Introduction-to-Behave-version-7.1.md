@@ -20,7 +20,7 @@ These changes are organized as follows.
 Most links take you to another locations on this page containing more information. Links to external sources are accompanied by the following statement:
 <i><b>Note:</b> To open the website in a new window, click <b>Ctrl</b> and then the link.</i>
 
-# 1. Interface
+# Interface
 Behave<sup>7</sup> has been completely redesigned to give users a simpler interface for users. Our goal is to make the software as easy to navigate as possible, allowing users the ability to select from several different workflows.<br> 
 
 ## Navigating through the System 
