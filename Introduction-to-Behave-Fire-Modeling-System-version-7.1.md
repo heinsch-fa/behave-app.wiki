@@ -107,8 +107,6 @@ The two Workflows are slightly different, and therefore, there are differences i
 In general, you can use the **Back** and **Next** buttons at the bottom of the window to navigate to the next tab or screen, one at a time.
 You can also use the Outputs and Inputs tabs in the upper right-hand corner of the run, and the Progress Bar.
 
-
-
 <p align="center"><img width="249" height="40" alt="Back and Next Buttons" src="https://github.com/user-attachments/assets/6d6aadd6-0a37-40f6-ae3c-9a38d4ded245" /></p>
 
 ### 4. **Outputs**
@@ -183,12 +181,12 @@ The Results page shows a table of inputs used and outputs. The outputs include a
 
 # The Nitty Gritty
 
-# Workflows
+## Workflows
 The **Workflow** determines how you navigate through a run. The [**Guided**](#guided-workflow) and [**Standard**](#standard-workflow) Workflows are described below.
 
 <p align="center"><img width="700" height="364" alt="Select Guided or Standard Workflow" src="https://github.com/user-attachments/assets/55c07ff5-4b12-4457-82b3-b8d6ab785200" /></p>
 
-## Guided Workflow
+### Guided Workflow
 The **Guided Workflow** was created to introduce new users to Behave<sup>7</sup> and provide a sequential approach for analyzing fire behavior. 
 
 - There are multiple pages within both **Outputs** and **Inputs**. Each **Run Type** is designed in the same way but limits users to using specific outputs.
@@ -197,7 +195,7 @@ The **Guided Workflow** was created to introduce new users to Behave<sup>7</sup>
     - Use the tabs at the top of each page to view only the categories that you want to view in **Outputs** or and **Inputs** you want to view.
     - The [**Outputs**](#outputs) and [**Inputs**](#inputs) tabs in the upper right-hand corner of the **Working Area** allow you to switch between the two types of variables.
 
-##  Standard Workflow
+###  Standard Workflow
 The **Standard Workflow** was created for users who have used BehavePlus version 6 and the BehavePlus v6 worksheet.<br>
 
 There **Standard Workflow** contains two pages: **Output Selections** and **Input Selections**.
@@ -208,7 +206,7 @@ Regardless of the Workflow selected, a [**Progress Bar**](#progress-bar) located
 
 <i>**Note:** Runs can be opened with either Workflow, regardless of how they were created. In other words, a run created with the Standard Workflow can be opened with the Guided Workflow and vice versa.</i>
 
-## Progress Bars
+### Progress Bars
 There are three different **Progress Bars** at the top of the window to navigate between various sections of the workflow. You cannot click on sections connected by a light blue line until you have met the requirements (e.g., added all inputs to calculate a run). Clicking at any point on the dark blue line will take you to that section of the analysis.
 
 #### Progress Bar: Set-up a Run
@@ -229,39 +227,39 @@ Since all inputs are on a single page, there is no need to **Review Inputs**.
 
 <p align="center"><img width="386" height="50" alt="Progress Bar for Standard Workflow" src="https://github.com/user-attachments/assets/15399534-dbb8-4489-8f84-f3fc66d2a4ec" /></p>
 
-# Run Types
+## Run Types
 Once you select a [**Workflows**](#workflows), you will select a **Run Type**: **Surface Only**, **Surface & Crown**, **Surface & Mortality**, and [text](url). Each one is described below. Behave7 only requests input values required to calculate outputs you have selected. Available outputs are based on Run Type you select. Some outputs are selected automatically and will always be calculated for a given Run Type.
 
 <p align="center"><img width="900" height="900" alt="Modules_Colors_Final" src="https://github.com/user-attachments/assets/24f965f2-0dd0-495f-8464-d4e7cb055b3d" /></p>
 
-## Surface Only
+### Surface Only
 The **Surface Only** module includes calculations for <i>surface fire behavior</u> (e.g., probability of ignition, rate of spread, and flame length), fire size (e.g., fire area and perimeter), and <i>spotting distance</u> from a burning pile or from a wind-driven [grass] fire.
 - To calculate **Maximum Spotting Distance from a Burning Pile**, do not select any fire behavior outputs. The model assumes that fire will not spread between the piles, but it can spread by spotting into receptive fuel.
 - The **Maximum Spotting Distance from a Wind-Driven Surface Fire** model is only valid for grass fires. Therefore, the inputs will only include those fuel models that meet those criteria. 
 
-## Surface & Crown
+### Surface & Crown
 The Surface & Crown module includes calculations for surface and crown fire behavior (e.g., probability of ignition, fire type, rate of spread, and flame length), fire size (e.g., fire area and perimeter), spotting distance (from torching trees and from an active crown fire). 
 - A single set of outputs for fire behavior (rate of spread and flame length) for surface and crown fire. 
 - Output values are reported by Fire Type, which is an automatic output.
 
-## Surface & Mortality
+### Surface & Mortality
 The Surface & Mortality module includes calculations for surface fire behavior (e.g., probability of ignition, rate of spread, and flame length) and first order fire effects (e.g., probability of mortality, scorch height, crown length scorched, and crown volume scorched). 
 - The user selects Surface outputs of interest. 
 - Mortality outputs are generated automatically and are, therefore, not shown in the Output tabs.
 
-## Surface & Contain
+### Surface & Contain
 The Surface & Contain module includes calculations for surface fire behavior (e.g., probability of ignition, rate of spread, and flame length) and containment (e.g., contain status, contained area, and fireline constructed). There are two methods for estimating containment.
 - There is a new option to calculate **Minimum Fireline Production Required for Containment*. Providing basic information, you can estimate the minimum fireline production needed to contain the fire. With this information, you can better determine which contingency resources are needed for the projected fire behavior. 
 - You can also calculate containment based on the type and number of resources available. <i>**Note:** A **Contain Status** of <u>Withdrawn</u> is now <u>Exhausted</u> as was reported in WFIPS. This change more clearly indicates that the resource has timed out.</i>
 
-# Outputs
+## Outputs
 Outputs are related to the selected Run Type and are listed in the same order as they appear in both Workflows. In the **Guided Workflow**, outputs appear on several pages by category. In the **Standard Workflow**, all outputs appear on the same page.
 - Outputs appear in the same order in both workflows.
 - Sub-headers are colored-coded by module (Surface is green; Crown is peach; Contain is pink). The **Standard Workflow** contains a shorter Progress Bar since there are fewer pages. The meaning of each step has not changed. Since all inputs are on a single page, there is no Review Inputs tab.
  
 The white drop-down menu at the upper right-hand side of the Working Area allows you to navigate to a specific sub-header. Once you have selected the outputs, click **Next**.
  
-# Inputs
+## Inputs
 Once the Outputs are selected, you can enter the Inputs. Most functionality of the **Guided Workflow** is retained. 
 Most Inputs are entered directly.
 - You can enter a range of values by clicking on **Range Selector**.
