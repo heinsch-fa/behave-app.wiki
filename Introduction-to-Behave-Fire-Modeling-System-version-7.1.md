@@ -13,7 +13,7 @@ These changes are organized as follows.
 
 - [**Interface**](#interface)
 - [**Creating an Analysis**](#creating-an-analysis)
-- [**The Nitty Gritty](#the-nitty-gritty)
+- [**The Nitty Gritty**](#the-nitty-gritty)
     - [**Workflows**](#workflows)
     - [**Run Types**](#run-types)
     - [**Outputs**](#outputs)
