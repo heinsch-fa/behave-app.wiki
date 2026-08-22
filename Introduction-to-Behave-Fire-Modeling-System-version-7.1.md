@@ -183,29 +183,8 @@ The Results page shows a table of inputs used and outputs. The outputs include a
 
 # The Nitty Gritty
 
-## Progress Bar
-There are three different **Progress Bars** at the top of the window to navigate between various sections of the workflow. You cannot click on sections connected by a light blue line until you have met the requirements (e.g., added all inputs to calculate a run). Clicking at any point on the dark blue line will take you to that section of the analysis.
-
-#### Progress Bar: Set-up a Run
-This progress bar appears when you are setting up the run. It contains three selections: **Home**, **Workflow**, and **Run Selection**.
-
-<p align="center"><img width="221" height="50" alt="Progress Bar to set up a run" src="https://github.com/user-attachments/assets/fa9f5396-8d0c-47fc-b28b-05fd6b9060bc" /></p>
-
-Once you have selected a **Run Type** and clicked **Next**, you will get a Progress Bar for either the Guided or Standard Workflow.
-
-#### Progress Bar: Guided Workflow
-The progress bar for the **Guided Workflow** contains five sections: **Output Selections**, **Input Selections**, **Review Inputs**, **Review Run**, and **Results**.
-
-<p align="center"><img width="494" height="50" alt="Progress Bar for Guided Workflow" src="https://github.com/user-attachments/assets/3ce10ee6-5dff-40b2-8425-3f01df7e41f8" /></p>
-
-#### Progress Bar: Standard Workflow
-The progress bar for the **Standard Workflow** contains four sections: **Output Selections**, **Input Selections**, **Review Run**, and **Results**.
-Since all inputs are on a single page, there is no need to **Review Inputs**.
-
-<p align="center"><img width="386" height="50" alt="Progress Bar for Standard Workflow" src="https://github.com/user-attachments/assets/15399534-dbb8-4489-8f84-f3fc66d2a4ec" /></p>
-
 # Workflows
-The **Workflow** determines how you navigate through a run. The [**Guided**]() and **Standard** Workflows are described below.
+The **Workflow** determines how you navigate through a run. The [**Guided**](#guided-workflow) and [**Standard**](#standard-workflow) Workflows are described below.
 
 <p align="center"><img width="700" height="364" alt="Select Guided or Standard Workflow" src="https://github.com/user-attachments/assets/55c07ff5-4b12-4457-82b3-b8d6ab785200" /></p>
 
@@ -228,6 +207,27 @@ There **Standard Workflow** contains two pages: **Output Selections** and **Inpu
 Regardless of the Workflow selected, a [**Progress Bar**](#progress-bar) located at the top of the window allowing you to quickly view sections of the analysis you have already completed. 
 
 <i>**Note:** Runs can be opened with either Workflow, regardless of how they were created. In other words, a run created with the Standard Workflow can be opened with the Guided Workflow and vice versa.</i>
+
+## Progress Bars
+There are three different **Progress Bars** at the top of the window to navigate between various sections of the workflow. You cannot click on sections connected by a light blue line until you have met the requirements (e.g., added all inputs to calculate a run). Clicking at any point on the dark blue line will take you to that section of the analysis.
+
+#### Progress Bar: Set-up a Run
+This progress bar appears when you are setting up the run. It contains three selections: **Home**, **Workflow**, and **Run Selection**.
+
+<p align="center"><img width="221" height="50" alt="Progress Bar to set up a run" src="https://github.com/user-attachments/assets/fa9f5396-8d0c-47fc-b28b-05fd6b9060bc" /></p>
+
+Once you have selected a **Run Type** and clicked **Next**, you will get a Progress Bar for either the Guided or Standard Workflow.
+
+#### Progress Bar: Guided Workflow
+The progress bar for the **Guided Workflow** contains five sections: **Output Selections**, **Input Selections**, **Review Inputs**, **Review Run**, and **Results**.
+
+<p align="center"><img width="494" height="50" alt="Progress Bar for Guided Workflow" src="https://github.com/user-attachments/assets/3ce10ee6-5dff-40b2-8425-3f01df7e41f8" /></p>
+
+#### Progress Bar: Standard Workflow
+The progress bar for the **Standard Workflow** contains four sections: **Output Selections**, **Input Selections**, **Review Run**, and **Results**.
+Since all inputs are on a single page, there is no need to **Review Inputs**.
+
+<p align="center"><img width="386" height="50" alt="Progress Bar for Standard Workflow" src="https://github.com/user-attachments/assets/15399534-dbb8-4489-8f84-f3fc66d2a4ec" /></p>
 
 # Run Types
 Once you select a [**Workflows**](#workflows), you will select a **Run Type**: **Surface Only**, **Surface & Crown**, **Surface & Mortality**, and [text](url). Each one is described below. Behave7 only requests input values required to calculate outputs you have selected. Available outputs are based on Run Type you select. Some outputs are selected automatically and will always be calculated for a given Run Type.
