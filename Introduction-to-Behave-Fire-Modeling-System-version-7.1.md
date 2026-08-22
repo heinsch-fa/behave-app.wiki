@@ -258,21 +258,21 @@ The Surface & Contain module includes calculations for surface fire behavior (e.
 - You can also calculate containment based on the type and number of resources available. <i>**Note:** A **Contain Status** of <u>Withdrawn</u> is now <u>Exhausted</u> as was reported in WFIPS. This change more clearly indicates that the resource has timed out.</i>
 
 ## Outputs
-Outputs are related to the selected Run Type and are listed in the same order as they appear in both Workflows. In the **Guided Workflow**, outputs appear on several pages by category. In the **Standard Workflow**, all outputs appear on the same page.
+**Outputs** are related to the selected Run Type and are listed in the same order as they appear in both Workflows. In the **Guided Workflow**, outputs appear on several pages by category. In the **Standard Workflow**, all outputs appear on the same page.
 - Outputs appear in the same order in both workflows.
 - Sub-headers are colored-coded by module (Surface is green; Crown is peach; Contain is pink). The **Standard Workflow** contains a shorter Progress Bar since there are fewer pages. The meaning of each step has not changed. Since all inputs are on a single page, there is no Review Inputs tab.
  
 The white drop-down menu at the upper right-hand side of the Working Area allows you to navigate to a specific sub-header. Once you have selected the outputs, click **Next**.
  
 ## Inputs
-Once the Outputs are selected, you can enter the Inputs. Most functionality of the **Guided Workflow** is retained. 
-Most Inputs are entered directly.
-- You can enter a range of values by clicking on **Range Selector**.
-- Enter values for **From**, **To**, and **Steps**. The **Result** shows the calculation. Click **Insert Range** to add them to the **Values** box.
+Once the **Outputs** are selected, you can enter the **Inputs**. Most functionality of the **Guided Workflow** is retained. 
+- Most values are entered directly.
+    - You can enter a range of values by clicking on **Range Selector**.
+    - Enter values for **From**, **To**, and **Steps**. The **Result** shows the calculation. Click **Insert Range** to add them to the **Values** box.
 
 <p align="center"><img width="632" height="168" alt="Insert Range of 1 hour Fuel Moisture" src="https://github.com/user-attachments/assets/467fe8cb-d3e6-48f9-9e29-f1dedad27d6f" /></p>
 
-Some options are entered directly, and others are selected from a pick list.
+- Other Inputs can be selected from a pick list or a drop-down menu.
 - **Fuel Models** can be selected by Fuel Type and Origin. Click on **+ Show Options** lists all of the Fuel Models.
     - Fuel Types include Grass, Grass-Shrub, Shrub, Timber Understory, Timber Litter, and Slash Blowdown.
     - Origins include Standard Fuel Models (US - Anderson, Scott and Burgan), Mediterranean Fuel Models (Fernandes et al; Portugal), and Chaparral & Coastal Sage Shrub (Weise, Southern CA).
