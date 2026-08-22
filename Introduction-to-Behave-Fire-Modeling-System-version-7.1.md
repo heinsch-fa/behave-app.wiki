@@ -301,9 +301,10 @@ The tools in BehavePlus v6 have been renamed **Calculators**, four of which are 
 # Code Updates
 The code for Behave<sup>7</sup> is available in two repositories on the [**RMRS Missoula Fire Sciences Lab GitHub**](https://github.com/firelab/). Scientific code is available in the [**behave**](https://github.com/firelab/behave) repository. Code for the interface is available in [**behave-app**](https://github.com/firelab/behave-app) repository (this repository).
 
+## Code Blocks
 When we started planning development for Behave<sup>7</sup>, the code from BP v6 was reorganized into code blocks separating the scientific code from the original interface. These code blocks can be found in the [**behave**](https://github.com/firelab/behave) repository.
 
-To ensure that Behave<sup>7</sup> Fire Modeling System contains the best available science and is consistent with other fire behavior and fire effects software, we will continue to make modifications. When such changes are made, they will appear in the [[Change Log]], along with a description of the impacts of such changes on results.
+To ensure that Behave<sup>7</sup> Fire Modeling System contains the best available science and is consistent with other fire behavior and fire effects software, we will continue to make modifications. When such changes are made, they will appear in the [[Change Log]], along with a description of the impacts of such changes on results. Major changes will be retained in the [[Summary of Changes]] (under construction) that contains all changes from DOS BEHAVE, BehavePlus Fire Modeling System versions 1-6, and Behave Fire Modeling System version 7.
 
 ## Probability of Containment
 The code for fire containment has already been updated to match that of the [Wildland Fire Investment Planning System (WFIPS)](https://research.fs.usda.gov/firelab/products/dataandtools/wildland-fire-investment-planning-system-wfips).
