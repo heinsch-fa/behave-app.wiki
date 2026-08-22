@@ -49,7 +49,7 @@ There are four sections to the interface: **Header**, **Left Panel**, **Working 
     - **General Units** allows you to switch between English and metric units for selected variables or all variables.
     - **Custom Fuel Models** and **Custom Moisture Scenarios** are not yet active.
         - In an upcoming release, we plan to add the ability to create and use **Custom Fuel Models** and **Custom Moisture Scenarios**. 
-        - For consistency between systems, we will use the FlamMap [Custom Fuel Model File format](https://owfflammaphelp62.firenet.gov/FileTypes/PU_Custom_Fuel_Model_File.htm) and the FlamMap [Initial Fuel Moistures File format](https://owfflammaphelp62.firenet.gov/FileTypes/PU_Initial_Fuel_Moistures.htm). <i><b>Note:</b> To open the websites in a new window, click <b>Ctrl</b> and then the link.</i>
+        - For consistency between systems, we will use the FlamMap [**Custom Fuel Model File format**](https://owfflammaphelp62.firenet.gov/FileTypes/PU_Custom_Fuel_Model_File.htm) and the FlamMap [**Initial Fuel Moistures File format**](https://owfflammaphelp62.firenet.gov/FileTypes/PU_Initial_Fuel_Moistures.htm). <i><b>Note:</b> To open the websites in a new window, click <b>Ctrl</b> and then the link.</i>
 
 ### Center Panel
 
@@ -73,7 +73,7 @@ There are four sections to the interface: **Header**, **Left Panel**, **Working 
 Before beginning any analysis, identify the question you are trying to answer. Which fire behavior or fire effects outputs can help you answer that question? Once you have identified the outputs you need, you can begin an analysis.
 
 ### 1. Getting Started 
-<i>Behave<sup>7</sup> is not backwards compatible</i>; only Behave<sup>7</sup> files can be opened.<br>
+<i>**Behave<sup>7</sup> is not backwards compatible**</i>; only Behave<sup>7</sup> files can be opened.<br>
 <i>**Note:** It is tedious, but you can recover data from BehavePlus version 6 files (*.bpr) files. Since the files are actually XML files, you can open them in Notepad, Microsoft XML Notepad, or an online XML viewer. While it is better to start from scratch with a new run, this may help you recover information you cannot otherwise retrieve. Remember, however, that answers obtained using Behave<sup>7</sup> are likely different from those calculated using BehavePlus version 6.</i>
 
 - To create a Behave<sup>7</sup> Run, select either a **New Run** or **Open an existing run** and click **Next**. 
@@ -81,7 +81,9 @@ Before beginning any analysis, identify the question you are trying to answer. W
 <p align="center"><img width="700" height="354" alt="Select New or Existing Run" src="https://github.com/user-attachments/assets/3bdfd4e6-f16f-4806-97ca-364af6f6c220" /></p>
 
 ### 2. Select a Workflow
-The [**Workflow**](#workflows) determines how you will navigate through the run. There are currently two Workflows: [**Guided Workflows**](#guided-workflow) and [**Standard Workflows**](##standard-workflow).
+The [**Workflow**](#workflows) determines how you will navigate through the run.
+
+There are currently two Workflows: [**Guided Workflows**](#guided-workflow) and [**Standard Workflows**](##standard-workflow).
 
 - The **Guided Workflow** was created to introduce new users to Behave<sup>7</sup> and provide a sequential approach for analyzing fire behavior. 
 - The **Standard Workflow** was created for users who have used BehavePlus version 6 and the BehavePlus v6 worksheet.<br>
@@ -89,18 +91,23 @@ The [**Workflow**](#workflows) determines how you will navigate through the run.
 - Select a Workflow and click **Next**.
 
 ### 3. **Run Type** 
-**Run Types** determine what analyses will be done and which outputs are available as part of that analysis.
+[**Run Types**](#run-types) determine what is included in the analysis and which outputs are available as part of that analysis.
 
-Once you have selected a **Workflow**, the next step is to select one of the four [**Run Types**](#run-types). Current [**Run Types**](#run-types) include: **Surface**, **Surface & Crown**, **Surface & Mortality**, and **Surface & Contain**.
-
-- Select a **Run Type** and click **Next**.
+Current [**Run Types**](#run-types) include: **Surface**, **Surface & Crown**, **Surface & Mortality**, and **Surface & Contain**.
 
 <p align="center"><img width="700" height="473" alt="Select a Run" src="https://github.com/user-attachments/assets/53304999-469c-4fb0-94a5-f57f4383e869" /></p>
 
-For best practice document the assumptions and limitations associated with the run by adding [**Documentation**](#documentation) notes.
+For best practice document the assumptions and limitations associated with the run by adding [**Documentation**](#documentation), called Notes in Behave<sup>7</sup>.
+
+- Select a **Run Type** and click **Next**.
 
 ### Navigating through a Run
-Use the **Back** and **Next** buttons at the bottom of the window to navigate to the next tab or screen, one at a time.<br>
+The two Workflows are slightly different, and therefore, there are differences in how to navigate through them. 
+
+In general, you can use the **Back** and **Next** buttons at the bottom of the window to navigate to the next tab or screen, one at a time.
+You can also use the Outputs and Inputs tabs in the upper right-hand corner of the run, and the Progress Bar.
+
+
 
 <p align="center"><img width="249" height="40" alt="Back and Next Buttons" src="https://github.com/user-attachments/assets/6d6aadd6-0a37-40f6-ae3c-9a38d4ded245" /></p>
 
@@ -198,7 +205,7 @@ Since all inputs are on a single page, there is no need to **Review Inputs**.
 <p align="center"><img width="386" height="50" alt="Progress Bar for Standard Workflow" src="https://github.com/user-attachments/assets/15399534-dbb8-4489-8f84-f3fc66d2a4ec" /></p>
 
 # Workflows
-The **Workflow** determines how you navigate through a run. The **Guided** and **Standard** Workflows are described below.
+The **Workflow** determines how you navigate through a run. The [**Guided**]() and **Standard** Workflows are described below.
 
 <p align="center"><img width="700" height="364" alt="Select Guided or Standard Workflow" src="https://github.com/user-attachments/assets/55c07ff5-4b12-4457-82b3-b8d6ab785200" /></p>
 
@@ -247,14 +254,14 @@ The Surface & Contain module includes calculations for surface fire behavior (e.
 - There is a new option to calculate **Minimum Fireline Production Required for Containment*. Providing basic information, you can estimate the minimum fireline production needed to contain the fire. With this information, you can better determine which contingency resources are needed for the projected fire behavior. 
 - You can also calculate containment based on the type and number of resources available. <i>**Note:** A **Contain Status** of <u>Withdrawn</u> is now <u>Exhausted</u> as was reported in WFIPS. This change more clearly indicates that the resource has timed out.</i>
 
-## Outputs
+# Outputs
 Outputs are related to the selected Run Type and are listed in the same order as they appear in both Workflows. In the **Guided Workflow**, outputs appear on several pages by category. In the **Standard Workflow**, all outputs appear on the same page.
 - Outputs appear in the same order in both workflows.
 - Sub-headers are colored-coded by module (Surface is green; Crown is peach; Contain is pink). The **Standard Workflow** contains a shorter Progress Bar since there are fewer pages. The meaning of each step has not changed. Since all inputs are on a single page, there is no Review Inputs tab.
  
 The white drop-down menu at the upper right-hand side of the Working Area allows you to navigate to a specific sub-header. Once you have selected the outputs, click **Next**.
  
-## Inputs
+# Inputs
 Once the Outputs are selected, you can enter the Inputs. Most functionality of the **Guided Workflow** is retained. 
 Most Inputs are entered directly.
 - You can enter a range of values by clicking on **Range Selector**.
