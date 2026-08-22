@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Introduction to Behave version 7.1]]
+* [[Introduction to Behave Fire Modeling System version 7.1]]
 * [[Frequently Asked Questions (FAQs)]]
 * [[Installation Instructions]]
 * [[Release Notice]]
