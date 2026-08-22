@@ -11,11 +11,16 @@ There have been many changes to Behave – both major and minor. Everything has 
 
 These changes are organized as follows.
 
-- **[Interface](#interface)**
-- **[Workflows](#workflows)**
-- **[Run Types](#run-types)**
-- **[Calculators](#calculators)**
-- **[Code Updates](#code-updates)**
+- [**Interface**](#interface)
+- [**Creating an Analysis**](#creating-an-analysis)
+- [**The Nitty Gritty](#the-nitty-gritty)
+    - [**Workflows**](#workflows)
+    - [**Run Types**](#run-types)
+    - [**Outputs**](#outputs)
+    - [**Inputs**](#inputs)
+    - [**Documentation**](#documentation)
+- [**Calculators**](#calculators)
+- [**Code Updates**](#code-updates)
 
 Most links take you to another locations on this page containing more information. Links to external sources are accompanied by the following statement:
 <i><b>Note:</b> To open the website in a new window, click <b>Ctrl</b> and then the link.</i>
@@ -131,40 +136,40 @@ Inputs must be entered for <u>all</u> automatic and selected outputs. Enter sing
 In the **Guided Workflow**, click **Next** to view the **Review Inputs** screen and verify that all inputs have been entered.
 
 In the **Standard Workflow**, click **Run** to calculate the run and view the **Review Run** page. <i>***Note:** The **Run** button remains inactive until all inputs are entered.</i>
-    - Since there is no **Review Inputs** tab in the **Standard Workflow**, the **Run** button will not appear until you have entered all inputs <u>and</u> clicked outside of the last box. This is the <u>only</u> notification that an input is missing; there is no warning label.</i>
+- Since there is no **Review Inputs** tab in the **Standard Workflow**, the **Run** button will not appear until you have entered all inputs <u>and</u> clicked outside of the last box. This is the <u>only</u> notification that an input is missing; there is no warning label.</i>
 
 
 ### 6. **Review Inputs**
 The **Review Inputs** tab allows you to view all inputs and is only available in the [**Guided Workflow**](#guided-workflow).
 This page allows you to see all inputs on a single page to verify that they are correct and that none are missing. 
 
-At this time, you cannot edit values on the **Review Inputs** page. Clicking the **Change Selection** button opens the original page where you can enter or update input values.
+If inputs are missing, the word **Required** ( <img width="84" height="20" alt="Warning that a required input is missing" vsrc="https://github.com/user-attachments/assets/bed9b643-9e85-42cf-9f91-0ad05cda85cc" /> ) appears next to it. 
 
-- If inputs are missing, the word **Required** ( <img width="84" height="20" alt="Warning that a required input is missing" vsrc="https://github.com/user-attachments/assets/bed9b643-9e85-42cf-9f91-0ad05cda85cc" /> ) appears next to it. 
+At this time, you cannot edit values on the **Review Inputs** page. 
 - Click on **Change Selection** to return to the correct **Input** tab and correct the input values. 
-    - Once the input values have been corrected, use the **Progress Bar** to return to the **Review Inputs** window. 
+- Once the input values have been corrected, use the **Progress Bar** to return to the **Review Inputs** window. 
 
 - When all the inputs have been entered and look correct, click **Run** to open the **Review Run** page. 
 
 ### 7. **Review Run**
-The **Review Run** window is included with both Workflows and allows you to preview outputs before producing the final results.
+The **Review Run** window is included with both workflows and allows you to preview [**Outputs**](#outputs) before producing the final results.
 
 - On this page, you can do the following.
-    - **Convert to Map Units** for pre-defined outputs (e.g., Spread Distance)
+    - Convert distance (e.g., Spread Distance) to map units using **Convert to Map Units**.
     - Verify that the range of outputs looks reasonable
     - Set **Table Shading Filters**
     - **Display Graph Results**.
 
-- To set Convert to Map Units, identify if you want the outputs in English or metric units and set the Map Representative Fraction. For topography maps such as the 7.5-minute quadrangles that are 1:24000, the inputs look like those shown below, with a **Map Representative Fraction** set to inches and the **Map Representative Fraction (1:x)** set to 24000.
+- To set **Convert to Map Units**, identify if you want the outputs in English or metric units and set the **Map Representative Fraction**. For topography maps such as the 7.5-Minute Quadrangles (scale = 1:24000), the inputs look like those shown below, with the **Map Representative Fraction** set to inches and the **Map Representative Fraction (1:x)** set to 24000.
 <p align="center"><img width="571" height="150" alt="Convert To Map Units" src="https://github.com/user-attachments/assets/b7038f19-cf51-4697-b3f0-f88197ed3f9b" /></p>
 
-- To set **Table Shading Filters**, check the box under **ENABLED?** for the variables of interest and set the appropriate **MINIMUM** and **MAXIMUM** values for your analysis. 
+- To set **Table Shading Filters**, first check the box under **ENABLED?** ( <img width="21" height="20" alt="Table Shading Enabled " src="https://github.com/user-attachments/assets/b9d0354a-5bf4-4f58-b5f3-289820327083" /> ) for the variables of interest and set the appropriate **MINIMUM** and **MAXIMUM** values for your analysis. 
     - In **Run Types** **Surface Only** and **Surface & Mortality**, you can select the surface fire Direction Mode **Heading, Flanking, Backing**.
     - If selected, you should set the entire range of desired fire behavior in the **Table Shading Filters** regardless of Direction Mode.
     - Behave<sup>7</sup> will identify which the conditions under which these criteria are met for each direction of spread separately.
     - To prevent misinterpretation, only Outputs affected by the calculations will have table shading. This differs from BehavePlus version 6.
 
-<p align="center"><img width="601" height="288" alt="Table Shading Filter Criteria" src="https://github.com/user-attachments/assets/1d1927a0-ec63-4f3b-9849-d33ae4ab5be6" /></p>
+<p align="center"><img width="558" height="200" alt="Table Shading Criteria set for Flame Length and Area" src="https://github.com/user-attachments/assets/92a7764c-1ed7-4366-b5f5-af9a28e1a9e8" /></p>
 
 ### 8. **Results**
 The Results page shows a table of inputs used and outputs. The outputs include a downloaded CSV file, tables, and graphs generated as a result of the analysis. Any notes added throughout the analysis appear at the top of the page. Add additional notes specific to the results by clicking on [**+ Show Notes**](show-notes).
