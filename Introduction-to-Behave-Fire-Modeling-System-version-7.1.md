@@ -10,7 +10,7 @@ To open Behave, navigate to the location where you saved the program (ZIP or JAR
 There have been many changes to Behave – both major and minor. Everything has been redesigned to provide a modern interface, easier navigation, updated code, and new calculation methods. For additional information, view the pages linked on the right-hand side and at the bottom of each page. The [**Behave website**](https://www.frames.gov/behave/home) contains additional information, including links to videos from past webinars. <i><b>Note:</b> To open the website in a new window, click <b>Ctrl</b> and then the link.</i>
 
 These changes are organized as follows.
-<i>**NOte: Creating an Analysis* provides a general overview and links to more detailed information, including screenshots, in **The Nitty Gritty**.</i>
+<i>**Note: [Creating an Analysis](#creating-an-analysis)** provides a general overview and links to more detailed information, including screenshots, in [**The Nitty Gritty**](#the-nitty-gritty).</i>
 
 - [**Interface**](#interface)
 - [**Creating an Analysis**](#creating-an-analysis)
