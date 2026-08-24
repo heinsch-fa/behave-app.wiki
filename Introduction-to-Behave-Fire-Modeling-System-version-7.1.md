@@ -156,21 +156,36 @@ At this time, you cannot edit values on the **Review Inputs** page.
 The **Review Run** window is included with both workflows and allows you to preview [**Outputs**](#outputs) before producing the final results.
 
 - On this page, you can do the following.
-    - Convert distance (e.g., Spread Distance) to map units using **Convert to Map Units**.
-    - Verify that the range of outputs looks reasonable
-    - Set **Table Shading Filters**
-    - **Display Graph Results**.
+    - **Table Settings** (Off by default)
+        - Convert distance (e.g., Spread Distance) to map units using **Convert to Map Units**.
+        - Verify that the range of outputs looks reasonable
+        - Set **Table Shading Filters**
+  - **Show Graphs **  (On by default)
+        - **Display Graph Results**.
+    - Modify additional **Table Settings** on the **Results** page.
 
-- To set **Convert to Map Units**, identify if you want the outputs in English or metric units and set the **Map Representative Fraction**. For topography maps such as the 7.5-Minute Quadrangles (scale = 1:24000), the inputs look like those shown below, with the **Map Representative Fraction** set to inches and the **Map Representative Fraction (1:x)** set to 24000.
-<p align="center"><img width="571" height="150" alt="Convert To Map Units" src="https://github.com/user-attachments/assets/b7038f19-cf51-4697-b3f0-f88197ed3f9b" /></p>
+- **Convert to Map Units** option is turned <u>off</u> by default. 
+    - To calculate map units, check the box to the left of the title.
+    - Select Map Units of inches (in, English) or centimeters (cm, metric). 
+    - Set the **Map Representative Fraction**. For topography maps such as the 7.5-Minute Quadrangles (scale = 1:24000)
+    - Inputs look like those shown below, with the **Map Units** set to inches and the **Map Representative Fraction (1:x)** set to 24000.
 
-- To set **Table Shading Filters**, first check the box under **ENABLED?** ( <img width="21" height="20" alt="Table Shading Enabled " src="https://github.com/user-attachments/assets/b9d0354a-5bf4-4f58-b5f3-289820327083" /> ) for the variables of interest and set the appropriate **MINIMUM** and **MAXIMUM** values for your analysis. 
+<p align="center"><img width=380" height="100" alt="Convert To Map Units" src="https://github.com/user-attachments/assets/b7038f19-cf51-4697-b3f0-f88197ed3f9b" /></p>
+
+- **Table Shading Filters** are turned <u>off</u> by default. To set **Table Shading Filters**, first check the box under **ENABLED?** ( <img width="21" height="20" alt="Table Shading Enabled " src="https://github.com/user-attachments/assets/b9d0354a-5bf4-4f58-b5f3-289820327083" /> ) for the variables of interest and set the appropriate **MINIMUM** and **MAXIMUM** values for your analysis. 
     - In **Run Types** **Surface Only** and **Surface & Mortality**, you can select the surface fire Direction Mode **Heading, Flanking, Backing**.
     - If selected, you should set the entire range of desired fire behavior in the **Table Shading Filters** regardless of Direction Mode.
     - Behave<sup>7</sup> will identify which the conditions under which these criteria are met for each direction of spread separately.
-    - To prevent misinterpretation, only Outputs affected by the calculations will have table shading. This differs from BehavePlus version 6.
+    - To prevent misinterpretation, only **Outputs** affected by the calculations will have table shading. This differs from BehavePlus version 6.
+    - An example is shown below in which **Flame Length** must be less than or equal to 7 feet and **Fire Area** must be less than or equal to 1200 acres. <i>**Note: **This is only an example. It is rare to set Table Shading based on Fire Area.</i>
 
 <p align="center"><img width="558" height="200" alt="Table Shading Criteria set for Flame Length and Area" src="https://github.com/user-attachments/assets/92a7764c-1ed7-4366-b5f5-af9a28e1a9e8" /></p>
+
+- **Display Graph Results** is turned <u>on</u> by default.
+    - Modify **Graph Settings** on the **Results** page.
+
+<p align="center"><img width="267" height="100" alt="Show Graphs" src="https://github.com/user-attachments/assets/72370dee-ead1-4ef7-96d0-5b3a5acedf9c" /></p>
+
 
 ### 8. **Results**
 The Results page shows a table of inputs used and outputs. The outputs include a downloaded CSV file, tables, and graphs generated as a result of the analysis. Any notes added throughout the analysis appear at the top of the page. Add additional notes specific to the results by clicking on [**+ Show Notes**](show-notes).
