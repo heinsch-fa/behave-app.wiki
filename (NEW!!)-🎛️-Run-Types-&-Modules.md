@@ -24,9 +24,8 @@ Understand why certain variables are calculated without user selection.
 ---
 
 ## 🖼️ User Interface Reference
-*Insert your relevant cropped software screenshot directly beneath this heading.*
 
-🖼️ `![Behave7 Interface Crop Description](your_image_url_here)`
+<p align="center"><img width="700" height="473" alt="Select a Run" src="https://github.com/user-attachments/assets/53304999-469c-4fb0-94a5-f57f4383e869" /></p>
 
 ### 🔍 Run Selection Control Matrix
 * **Surface Only:** Calculates core spread variables, size tracking (area/perimeter), and pile/wind-driven spotting limits.
