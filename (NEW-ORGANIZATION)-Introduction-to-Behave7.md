@@ -1,0 +1,34 @@
+Welcome to the **Behave Fire Modeling System version 7.1 wiki**. **Behave<sup>7</sup>** is a completely redesigned, self-contained application that calculates fire behavior and first-order fire effects.
+
+# 💻 System Requirements & Installation
+This software is driven by either **Java** or **Amazon Corretto** using the Java Development Kit (JDK), allowing you to seamlessly run Behave<sup>7</sup> across **Windows**, **macOS**, and **Linux** desktop environments. _**For complete deployment steps, please consult our dedicated [Installation Instructions] page.**_
+
+# 🚀 Launching the Software
+> [!Note]
+> _Initial startup can take up to a couple of minutes to load external environment dependencies, so please be patient._
+
+Navigate to the directory where you saved your program package (e.g., <mark>C:\Workspace\Behave7</mark>).
+* **ZIP Distribution:** Double-click <mark>**Behave7.exe**</mark>. This version contains all software needed to run Behave<sup>7</sup>.
+* **JAR Distribution:** Open the <mark>app</mark> subfolder and double-click on the <mark>**behave7.jar**</mark>.
+> [!Note]
+> _Before you begin, ensure either Java or Amazon Corretto and a web browser (Chrome is preferred) have been installed on your computer._
+
+
+## 🗺️ User Guide Navigation Directory
+Explore the core components of the Behave<sup>7</sup> architecture through _**dedicated module guides**_:
+
+### 📁 Getting Started
+* [Interface Overview] Learn about the four primary screen panels and window layouts.
+
+### 📁 Running an Analysis
+* [Workflows & Navigation] - Differentiate between the Guided and Standard Workflows and track your progress.
+* [Run Types & Modules] - Explore calculations for Surface, Crown, Mortality, and Containment.
+> [!Note]
+> _Surface fire behavior is included in all four modules._
+
+* [Managing Inputs & Outputs] - Master the numeric Range Selector, fuel catalogs, and data tables.
+* [Reviewing & Shading Results] - Learn how to apply custom spatial map units and table visualization filters.
+
+### 📁 Advanced Reference
+* [System Calculators] - Access _**utility toolsets**_ including calculations of Relative Humidity and Safety Zone Size.
+* [System Documentation (Notes)] - Document your core data and model assumptions and interpret the results. Then, export structured PDF reports.
