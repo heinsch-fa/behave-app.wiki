@@ -13,8 +13,8 @@ The Behave<sup>7</sup> user interface has been completely redesigned to provide 
 
 ### 1️⃣ Optimizing Your Viewable Working Area
 Maximize your central screen space by dynamically opening and closing side panels.
-* **Action Required:** Click the white "X" icon ( 🅍 ) on either side panel to collapse it.
-* **To Reopen Panels:** Click the light blue Gear icon ( ⚙️ ) on the left to reveal settings, or the orange "_i_" icon ( ⓘ ) on the right to reveal help.
+* **Action Required:** Click the white "**X**" icon ( 🅍 ) on either side panel to collapse it.
+* **To Reopen Panels:** Click the light blue **Gear** icon ( ⚙️ ) on the left to reveal settings, or the orange "**i**" icon ( ⓘ ) on the right to reveal help.
 * **Quick Toggle:** Click the white **Double-Arrow** icon ( ↔️ ) in the top-right corner of the Working Area to instantly collapse or expand both panels at once.
 
 ### 2️⃣ Navigating Global Controls
