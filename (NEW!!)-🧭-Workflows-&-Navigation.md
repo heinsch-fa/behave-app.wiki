@@ -7,7 +7,7 @@
 ---
 
 ## 🧭 Functional Overview
-The Workflow determines how you navigate through a fire behavior run. Behave7 supports two distinct workflows tailored to different experience levels. Runs are fully interchangeable: a file created in one workflow can be opened in the other at any time.
+The Workflow determines how you navigate through a fire behavior run. Behave<sup>7</sup> supports two distinct workflows tailored to different experience levels. Runs are fully interchangeable: a file created in one workflow can be opened in the other at any time.
 
 ## 🛠️ Step-by-Step Instructions
 
