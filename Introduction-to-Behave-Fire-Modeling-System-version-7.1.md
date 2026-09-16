@@ -1,15 +1,15 @@
 # Introduction
 Behave<sup>7</sup> is a self-contained program that calculates fire behavior and fire effects. The software is driven by Amazon Corretto, allowing users to run Behave<sup>7</sup> on **Windows**, **macOS**, and **Linux**. See **[[Installation Instructions]]** for more information.
 
-To open Behave, navigate to the location where you saved the program (ZIP or JAR) file (e.g, **C:\Workspace\Behave7**). It can take a couple of minutes for Behave<sup>7</sup> to load, so please be patient.
+To open Behave<sup>7</sup>, navigate to the location where you saved the program (ZIP or JAR) file (e.g, **C:\Workspace\Behave7**). It can take a couple of minutes for Behave<sup>7</sup> to load, so please be patient.
 - If you are using the **ZIP** file, double-click on the file **Behave7.exe**.
 - If you are using the **JAR** file, navigate to the app folder and click on **behave7.jar**.
 
 <p align="center"><img width="900" height="241" alt="File names for ZIP and JAR files end in EXE and JAR, respectively" src="https://github.com/user-attachments/assets/9428ed5a-de62-4a19-8105-4f690790f7f9" /></p>
 
-There have been many changes to Behave – both major and minor. Everything has been redesigned to provide a modern interface, easier navigation, updated code, and new calculation methods. For additional information, view the pages linked on the right-hand side and at the bottom of each page. The [**Behave website**](https://www.frames.gov/behave/home) contains additional information, including links to videos from past webinars. <i><b>Note:</b> To open the website in a new window, click <b>Ctrl</b> and then the link.</i>
+Everything has been redesigned to provide a modern interface, easier navigation, updated code, and new calculation methods. Given the many changes – both major and minor, we have created this wiki to introduce you to Behave<sup>7</sup>. Pages are linked on the right-hand side and at the bottom of each wiki page. The [**Behave website**](https://www.frames.gov/behave/home) contains additional information, including links to videos from past webinars. <i><b>Note:</b> To open the website in a new window, click <b>Ctrl</b> and then the link.</i>
 
-These changes are organized as follows.
+Changes are organized as follows.
 <i>**Note: [Creating an Analysis](#creating-an-analysis)** provides a general overview and links to more detailed information, including screenshots, in [**The Nitty Gritty**](#the-nitty-gritty).</i>
 
 - [**Interface**](#interface)
@@ -23,7 +23,7 @@ These changes are organized as follows.
 - [**Calculators**](#calculators)
 - [**Code Updates**](#code-updates)
 
-Most links take you to another locations on this page containing more information. Links to external sources are accompanied by the following statement:
+Most links take you to another locations on this page. Links to external sources are accompanied by the following statement:
 <i><b>Note:</b> To open the website in a new window, click <b>Ctrl</b> and then the link.</i>
 
 # Interface
