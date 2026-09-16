@@ -30,9 +30,7 @@ Execute program-wide actions using the static controls in the top header.
 The software splits tasks into four distinct zones.
 🖼️
 
-## 🖼️ User Interface Reference
-
-### 🔍 Static Interface Layout Blocks
+### 🔍 Detailed Starting Window Callouts
 Match these numbers directly to the active elements on your screen.
 🖼️
 
