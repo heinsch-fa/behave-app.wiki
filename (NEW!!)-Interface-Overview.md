@@ -49,5 +49,5 @@ Match these numbers directly to the active elements on your screen.
 ---
 
 ## 🔗 Related Resources
-* 📄 [Introduction to Behave7] — Review initial installation steps.
-* 📄 [Workflows & Navigation] — Next step: Choose your interface navigation path. step.
+* 📄 [[Introduction to Behave7]] — Review initial installation steps.
+* 📄 [[Workflows & Navigation]] — Next step: Choose your interface navigation path. step.
