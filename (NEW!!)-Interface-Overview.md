@@ -12,10 +12,10 @@ The Behave7 user interface has been completely redesigned to provide a modern, s
 ## 🛠️ Step-by-Step Instructions
 
 ### 1️⃣ Optimizing Your Viewable Working Area
-Write a very brief conceptual sentence explaining the action item.
-* **Action Required:** Clear, bold instruction on what button to press or fields to fill.
-* **Important Detail:** Mention any constraints (e.g., "The Run button will remain inactive until all required entries are populated").
-* **Pro-Tip / Alert:** Highlight edge cases or critical technical warnings using italics.
+Maximize your central screen space by dynamically opening and closing side panels.
+* **Action Required:** Click the white "X" icon ( 🅍 ) on either side panel to collapse it.
+* **To Reopen Panels:** Click the light blue Gear icon ( ⚙️ ) on the left to reveal settings, or the orange "_i_" icon ( ⓘ ) on the right to reveal help.
+* **Quick Toggle:** Click the white **Double-Arrow** icon ( ↔️ ) in the top-right corner of the Working Area to instantly collapse or expand both panels at once.
 
 ### 2️⃣ Navigating Global Controls
 Execute program-wide actions using the static controls in the top header.
