@@ -28,10 +28,12 @@ Execute program-wide actions using the static controls in the top header.
 
 ### 🔍 Static Interface Layout Blocks
 The software splits tasks into four distinct zones.
+
 🖼️
 
 ### 🔍 Detailed Starting Window Callouts
 Match these numbers directly to the active elements on your screen.
+
 🖼️
 
 1. **Behave7 Logo:** Clears all active selections and resets the run back to the main screen.
