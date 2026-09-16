@@ -1,6 +1,6 @@
 * [[Home]]
 * [[Introduction to Behave Fire Modeling System version 7.1]]
-* [[(NEW!! Introduction to Behave7]]
+* [[(NEW!!) Introduction to Behave7]]
     * [[Managing Inputs & Outputs]]
 * [[Frequently Asked Questions (FAQs)]]
 * [[Installation Instructions]]
