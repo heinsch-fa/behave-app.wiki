@@ -1,5 +1,3 @@
-# [Page Title: 💻 Interface Overview]
-
 <!-- Visual Anchor Box for Context -->
 > ### 📖 In This Section
 > * **Core Objective:** Familiarize yourself with the four primary workspace panels and global header buttons.
