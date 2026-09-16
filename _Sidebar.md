@@ -9,7 +9,7 @@ Back to original pages
 * [[Frequently Asked Questions (FAQs)]]
 * [[Installation Instructions]]
 * [[Release Notice]]
-* [[Known Bugs]] (No Content)
+* [[Known Bugs]] _**(No Content)**_
 * [[License]]
-* [[Change Log]] (No Content)
-* [[Summary of Changes]] (No Content)
+* [[Change Log]] _**(No Content)**_
+* [[Summary of Changes]] _**(No Content)**_
