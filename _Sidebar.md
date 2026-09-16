@@ -2,11 +2,11 @@
 * [[Introduction to Behave Fire Modeling System version 7.1]]
 
 The following pages replace the original 4,200 word document
-* **[[(NEW!!) Introduction to Behave7]]**
-    * **[[(NEW!!) Interface Overview]]**
+* **[[(NEW!!) 📝 Introduction to Behave7]]**
+    * **[[(NEW!!) 💻 Interface Overview]]**
     * **[[(NEW!!) Workflows & Navigation]]**
-    * **[[(NEW!!) Run Types & Modules]]**
-    * **[[(NEW!!) Managing Inputs & Outputs]]**
+    * **[[(NEW!!) 🎛️ Run Types & Modules]]**
+    * **[[(NEW!!) 🎛️ Managing Inputs & Outputs]]**
     * **[[(NEW!!) 📊 Reviewing, Mapping, & Shading Results**]]
 
 Back to original pages
