@@ -8,6 +8,7 @@ The following pages replace the original 4,200 word document
     * **[[(NEW!!) 🎛️ Run Types & Modules]]**
     * **[[(NEW!!) 🎛️ Managing Inputs & Outputs]]**
     * **[[(NEW!!) 📊 Reviewing, Mapping, & Shading Results]]**
+    * **[[(NEW!!) 🧮 System Calculators]]**
 
 Back to original pages
 * [[Frequently Asked Questions (FAQs)]]
