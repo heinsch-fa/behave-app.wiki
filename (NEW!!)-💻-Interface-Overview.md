@@ -29,12 +29,12 @@ Execute program-wide actions using the static controls in the top header.
 ### 🔍 Static Interface Layout Blocks
 The software splits tasks into four distinct zones.
 
-🖼️
+<p align="center"><img width="600" height="401" alt="Behave7_HomeScreen_Map" src="https://github.com/user-attachments/assets/4f97a385-8321-43d4-9b87-3fca9258b550" /></p>
 
 ### 🔍 Detailed Starting Window Callouts
 Match these numbers directly to the active elements on your screen.
 
-🖼️
+<p align="center"><img width="900" height="602" alt="Behave version 7 Home Screen with numbers marking elements described below" src="https://github.com/user-attachments/assets/19e8dbee-841a-46e9-ba58-b63850d870d0" /></p>
 
 1. **Behave7 Logo:** Clears all active selections and resets the run back to the main screen.
 2. **Global Actions:** Quick access toggles to Return Home, Save a run file, or Print a results PDF.
