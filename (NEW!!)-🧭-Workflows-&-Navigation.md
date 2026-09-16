@@ -28,14 +28,18 @@ Monitor completed data requirements using the dynamic progress indicator at the 
 
 ### 🔍 Setup Run Progress Bar
 This initial progress bar shows options available when initiating a run.
+
 <p align="center"><img width="221" height="50" alt="Progress Bar to set up a run" src="https://github.com/user-attachments/assets/fa9f5396-8d0c-47fc-b28b-05fd6b9060bc" /></p>
+
 * **Home:** Resets Behave<sup>7</sup> and completely clears all active selections.
 * **Workflow:** One short, punchy sentence fragment explaining what this specific toggle or button does.
 * **Run Selection:** One short, punchy sentence fragment explaining what this specific toggle or button does.
 
 ### 🔍 Guided Workflow Progress Bar
 This expanded bar tracks your progress through the Guided Workflow step-by-step.
+
 <p align="center"><img width="494" height="50" alt="Progress Bar for Guided Workflow" src="https://github.com/user-attachments/assets/3ce10ee6-5dff-40b2-8425-3f01df7e41f8" /></p>
+
 * **Output Selections:** Multi-page layout for isolating your targets.
 * **Input Selections:** Multi-page layout for manual data entries.
 * **Review Inputs:** A dedicated validation screen highlighting missing fields.
@@ -43,14 +47,15 @@ This expanded bar tracks your progress through the Guided Workflow step-by-step.
 * **Results:** Displays final input tables, output tables, and graphs.
 
 ### 🔍 Standard Workflow Progress Bar
-This streamlined bar inludes only those elements relevant to the more general Standard Workflow.
+This streamlined bar includes only those elements relevant to the more general Standard Workflow.
+
 <p align="center"><img width="386" height="50" alt="Progress Bar for Standard Workflow" src="https://github.com/user-attachments/assets/15399534-dbb8-4489-8f84-f3fc66d2a4ec" /></p>
-This expanded bar tracks granular layout progress step-by-step.
+
 * **Streamlined Outputs:** All outputs available in the module are on a single page.
 * **Streamlined Inputs:** All inputs are contained on a single page, removing the need for a standalone _Review Inputs_ tab.
 
 ---
 
 ## 🔗 Related Resources
-* 📄 [Interface Overview] — Learn about the four workspace panels.
-* 📄 [Run Types & Modules] — Next step: Choose your calculations.
+* 📄 [[Interface Overview]] — Learn about the four workspace panels.
+* 📄 [[Run Types & Modules]] — Next step: Choose your calculations.
