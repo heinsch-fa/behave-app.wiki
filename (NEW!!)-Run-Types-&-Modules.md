@@ -1,0 +1,52 @@
+<!-- Visual Anchor Box for Context -->
+> ### 📖 In This Section
+> * **Core Objective:** Select a modeling configuration and understand how Behave7 groups calculation formulas.
+> * **Estimated Reading Time:** 4 minutes.
+> * **Prerequisites:** Review [Workflows & Navigation] to pick your basic setup and Run Type.
+
+---
+
+## 🧭 Functional Overview
+**Run Types** dictate what models are included in your analysis and filter which inputs are required. Behave7 reduces software clutter by condensing legacy BehavePlus v6 calculations into **four consolidated mathematical modules**.
+
+## 🛠️ Step-by-Step Instructions
+
+### 1️⃣ Selecting Your Modeling Framework
+Isolate the specific fire physics equations required for your objective.
+* **Action Required:** From the setup screen, select one of the four available **Run Types**, then click **Next**.
+* **Important Detail:** _You must select at least one explicit Output checkbox on the following screens before the system will unlock the dynamic Inputs data fields._
+
+### 2️⃣ Identifying Automatic Outputs
+Understand why certain variables are calculated without user selection.
+
+* **Important Detail:** System modules automatically calculate foundational variables (primarily in mortality and containment). These essential metrics bypass the explicit selection panels and will always generate in your final report.
+
+---
+
+## 🖼️ User Interface Reference
+*Insert your relevant cropped software screenshot directly beneath this heading.*
+
+🖼️ `![Behave7 Interface Crop Description](your_image_url_here)`
+
+### 🔍 Run Selection Control Matrix
+* **Surface Only:** Calculates core spread variables, size tracking (area/perimeter), and pile/wind-driven spotting limits.
+    * **New Feature:** Wind-driven spotting model strictly validate grass configurations and automatically filter compatible fuel models.
+* **Surface & Crown:** Combines surface fire calculations with active/torching canopy crown spread equations.
+    * **New Feature:** Fire behavior metrics are automatically structured and reported by active **Fire Type**.
+* **Surface & Mortality:** Simulates first-order fire effects on **local timber profiles**.
+    * **New Feature:** Surface parameters are user-selected; **tree death probability metrics** automatically are generated.
+* **Surface & Contain:** Estimates wildland containment tracking thresholds and resource timelines.
+    * **New Feature:** Features a new "Minimum Fireline Production Required" math model to identify contingency resource counts.
+
+### 🔍 System-Wide Color Scheme Rules
+Behave<sup>7</sup> visually color-codes calculation categories across every input tab, output table line, and workflow indicator bar to speed up data tracking.
+* 🟩 Surface Module: Identified by clean green interface accents.
+* 🟧 Crown Module: Identified by soft peach interface accents.
+* 🟫 Mortality Module: Identified by muted brown interface accents.
+* 🟥 Contain Module: Identified by distinct pink interface accents.
+
+---
+
+## 🔗 Related Resources
+* 📄 [Workflows & Navigation] — Choose how to step through your active workspace.
+* 📄 [Managing Inputs & Outputs] — Next step: Input manual variables and apply the numeric Range Selector.
