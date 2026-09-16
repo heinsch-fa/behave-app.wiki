@@ -5,6 +5,7 @@ The following pages replace the original 4,200 word document
 * **[[(NEW!!) Introduction to Behave7]]**
     * **[[(NEW!!) Interface Overview]]**
     * **[[(NEW!!) Managing Inputs & Outputs]]**
+    * **[[(NEW!!) Run Types & Modules]]**
 
 Back to original pages
 * [[Frequently Asked Questions (FAQs)]]
