@@ -4,7 +4,7 @@
 The following pages replace the original 4,200 word document
 * **[[(NEW!!) 📝 Introduction to Behave7]]**
     * **[[(NEW!!) 💻 Interface Overview]]**
-    * **[[(NEW!!) Workflows & Navigation]]**
+    * **[[(NEW!!) 🧭 Workflows & Navigation]]**
     * **[[(NEW!!) 🎛️ Run Types & Modules]]**
     * **[[(NEW!!) 🎛️ Managing Inputs & Outputs]]**
     * **[[(NEW!!) 📊 Reviewing, Mapping, & Shading Results**]]
