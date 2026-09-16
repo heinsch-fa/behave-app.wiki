@@ -7,7 +7,7 @@
 ---
 
 ## 🧭 Functional Overview
-The Behave<sup>7<sup> user interface has been completely redesigned to provide a modern, simple experience. It consolidates complex calculations into a clean four-panel layout. The system allows you to open or collapse side panels to optimize your working space.
+The Behave<sup>7</sup> user interface has been completely redesigned to provide a modern, simple experience. It consolidates complex calculations into a clean four-panel layout. The system allows you to open or collapse side panels to optimize your working space.
 
 ## 🛠️ Step-by-Step Instructions
 
