@@ -12,7 +12,7 @@ The original 4,200 word Introduction
     * **[[🎛️ Managing Outputs & Inputs]]**
     * **[[📊 Reviewing, Mapping, & Shading Results]]**
     * **[[🧮 System Calculators]]**
-    * **[[🗒️ System Documentation (Notes)]]**
+    * **[[(NEW!!)🗒️ System Documentation (Notes)]]**
 
 Back to original pages
 * [[Frequently Asked Questions (FAQs)]]
