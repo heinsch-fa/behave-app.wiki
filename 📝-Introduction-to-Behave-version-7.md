@@ -19,8 +19,6 @@ Navigate to the directory where you saved your program package (e.g., **`C:\Work
 ## 🗺️ User Guide Navigation Directory
 Explore the core components of the Behave<sup>7</sup> architecture through _**dedicated module guides**_:
 
-$\Large\color{rgb(194,0,0)}{\textsf{!! LINKS BELOW DO NOT WORK; USE LINKS ON RIGHT-HAND SIDE FOR NOW !!}}$
-
 ### 📁 Getting Started
 * [[💻 Interface Overview]] Learn about the four primary screen panels and window layouts.
 
