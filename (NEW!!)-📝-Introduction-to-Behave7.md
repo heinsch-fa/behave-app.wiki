@@ -5,13 +5,13 @@ This software is driven by either **Java** or **Amazon Corretto** using the Java
 
 # 🚀 Launching the Software
 > [!Note]
-> _Initial startup can take up to a couple of minutes to load external environment dependencies, so please be patient._
+> **Initial Startup:** _Behave<sup>7</sup> can take up to a couple of minutes to load external environment dependencies, so please be patient._
 
 Navigate to the directory where you saved your program package (e.g., <mark>C:\Workspace\Behave7</mark>).
 * **ZIP Distribution:** Double-click <mark>**Behave7.exe**</mark>. This version contains all software needed to run Behave<sup>7</sup>.
 * **JAR Distribution:** Open the <mark>**app**</mark> subfolder and double-click on the <mark>**behave7.jar**</mark>.
 > [!Note]
-> _Before you begin, ensure either Java or Amazon Corretto and a web browser (Chrome is preferred) have been installed on your computer._
+> **Before you begin:** _Ensure either Java or Amazon Corretto and a web browser (Chrome is preferred) have been installed on your computer._
 
 
 ## 🗺️ User Guide Navigation Directory
