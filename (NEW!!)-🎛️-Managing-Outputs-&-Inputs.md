@@ -7,7 +7,7 @@
 ---
 
 ## 🧭 Functional Overview
-Your selected **Run Type** limits your available choices, and the exact outputs you select dictate which inputs are strictly required. Behave<sup>7</sup> supports single-value data entries, manual selection drop-down menus, and multi-value mathematical sequence generation.
+Your selected **Run Type** determines the available choices, while the exact outputs you select dictate which inputs are required. Behave<sup>7</sup> supports single-value data entries, manual selection drop-down menus, and multi-value mathematical sequence generation.
 
 ## 🛠️ Step-by-Step Instructions
 
@@ -15,7 +15,7 @@ Your selected **Run Type** limits your available choices, and the exact outputs 
 Filter down your modeling targets before entering physical site environmental criteria.
 * **Action Required:** Check the explicit boxes for your outputs of interest.
 * **Important Detail:** Outputs are organized by category and distinctly color-coded by module to reduce confusion.
-* **Technical Constraint:** Some intermediate values from previous versions (like Rothermel’s fire spread equation steps) are omitted from Behave<sup>7</sup>.
+* **Technical Constraint:** Some intermediate values from previous versions such as those in Rothermel’s fire spread equation, are omitted from Behave<sup>7</sup>.
 
 ### 2️⃣ Generating Input Sequences with the Range Selector
 Calculate multiple scenario variations simultaneously by establishing variable ranges for up to three inputs.
