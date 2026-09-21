@@ -37,10 +37,10 @@ Match these numbers directly to the active elements on your screen.
 <p align="center"><img width="900" height="602" alt="Behave version 7 Home Screen with numbers marking elements described below" src="https://github.com/user-attachments/assets/19e8dbee-841a-46e9-ba58-b63850d870d0" /></p>
 
 1. **Behave<sup>7</sup> Logo:** Resets the run by clearing all active selections and returning to the main screen.
-_**Note:** Clicking the **Behave<sup>7</sup> Logo** is the same as clicking the **Home** button._
 
 2. **Global Actions:** Quick access toggles to return **Home** and reset the run, **Save** a run file, or **Print** a PDF of results.
-_**Note:** Clicking on **Home** is the same as clicking on the **Behave<sup>7</sup> Logo**._
+
+        _**Note:** Clicking on **Home** is the same as clicking on the **Behave<sup>7</sup> Logo**._
 
 3. **Modules Toggle:** Displays the four core **Run Types**: **Surface**, **Surface & Crown**, **Surface & Contain**, and **Surface & Mortality**.
 
