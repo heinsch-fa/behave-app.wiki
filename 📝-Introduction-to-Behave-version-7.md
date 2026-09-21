@@ -13,7 +13,7 @@ Navigate to the directory where you saved your program package (e.g., **`C:\Work
 * **JAR Distribution:** Open the **`app**`** subfolder and double-click on the **`behave7.jar`**.
 ---
 > [!Note]
-> **Before You Begin:** _Ensure either Java or Amazon Corretto and a web browser (Chrome is preferred) have been installed on your computer._
+> **Using the JAR File?** _Ensure either Java or Amazon Corretto and a web browser (Chrome is preferred) have been installed on your computer._
 ---
 
 ## 🗺️ User Guide Navigation Directory
