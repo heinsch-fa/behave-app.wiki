@@ -23,8 +23,8 @@ $\Large\color{rgb(194,0,0)}{\textsf{!! LINKS BELOW DO NOT WORK; USE LINKS ON RIG
 * [[Interface Overview]] Learn about the four primary screen panels and window layouts.
 
 ### 📁 Running an Analysis
-* [[Workflows & Navigation]] - Differentiate between the Guided and Standard Workflows and track your progress.
-* [[Run Types & Modules]] - Explore calculations for Surface, Crown, Mortality, and Containment.
+* [[Workflows & Navigation]] - Differentiate between the **Guided** and Standard **Workflows** and track your progress.
+* [[Run Types & Modules]] - Explore calculations for **Surface**, **Crown**, **Mortality**, and **Containment**.
 > [!Note]
 > _Surface fire behavior is included in all four modules._
 
