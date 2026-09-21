@@ -9,7 +9,7 @@ The following pages replace the original 4,200 word document
     * **[[(NEW!!) 💻 Interface Overview]]**
     * **[[(NEW!!) 🧭 Workflows & Navigation]]**
     * **[[(NEW!!) 🎛️ Run Types & Modules]]**
-    * **[[(NEW!!) 🎛️ Managing Inputs & Outputs]]**
+    * **[[(NEW!!) 🎛️ Managing Outputs & Inputs]]**
     * **[[(NEW!!) 📊 Reviewing, Mapping, & Shading Results]]**
     * **[[(NEW!!) 🧮 System Calculators]]**
     * **[[(NEW!!) 🗒️ System Documentation (Notes)]]**
