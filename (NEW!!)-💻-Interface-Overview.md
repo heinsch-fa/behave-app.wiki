@@ -36,14 +36,16 @@ Match these numbers directly to the active elements on your screen.
 
 <p align="center"><img width="900" height="602" alt="Behave version 7 Home Screen with numbers marking elements described below" src="https://github.com/user-attachments/assets/19e8dbee-841a-46e9-ba58-b63850d870d0" /></p>
 
-1. **Behave<sup>7</sup> Logo:** Resets the run by clearing all active selections and returning to the main screen.
+1. **Behave<sup>7</sup> Logo:** Resets the run by clearing all active selections and returning to the startup screen.
 
 2. **Global Actions:** Quick access toggles to return **Home** and reset the run, **Save** a run file, or **Print** a PDF of results.
+----
 
-```
-**Note:** Clicking on **Home** is the same as clicking on the **Behave<sup>7</sup> Logo**.
-```
+> [!Note]
+>💡 **Resetting Behave v7:**
+>_Clicking on either the **Behave<sup>7</sup> Logo** or **Home** has the same effect. Both of them clear all inputs and reset the run to the initial screen. Any changes you make are not saved, so save any analyses you want to keep._
 
+---
 3. **Modules Toggle:** Displays the four core **Run Types**: **Surface**, **Surface & Crown**, **Surface & Contain**, and **Surface & Mortality**.
 
 4. **Calculators Icon:** Opens the standalone suite of calculators for rapid, un-saved computations.
