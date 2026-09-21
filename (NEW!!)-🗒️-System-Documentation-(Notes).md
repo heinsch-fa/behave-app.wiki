@@ -10,7 +10,7 @@
 Documentation is a critical part of any fire behavior run. In Behave7, the traditional comment fields are replaced by a centralized Notes framework. Notes allow you to record operational limitations and environmental assumptions directly within the workflow. They track with your active data file and attach cleanly to your final hardcopy printouts.
 
 > [!Note]
->💡 **Key Workspace Capability**
+>💡 **Key Workspace Capability:**
 >_You can add notes to a tab even if you have not selected any outputs or inputs for that specific category yet._
 
 ## 🛠️ Step-by-Step Instructions
