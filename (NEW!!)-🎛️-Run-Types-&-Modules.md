@@ -37,7 +37,7 @@ Understand why certain variables are calculated without user selection.
 * **Surface & Contain:** Estimates wildland containment tracking thresholds and resource timelines.
     * **New Feature:** Features a new "Minimum Fireline Production Required" calculation to help identify required contingency resources.
 
-### 🔍 System-Wide Color Scheme Rules
+### 🔍 System-Wide Color Scheme
 Behave<sup>7</sup> visually color-codes calculation categories across every input tab, output table line, and workflow indicator bar to speed up data tracking.
 * <img width="15" height="15" alt="SURFACE module color is light green" src="https://github.com/user-attachments/assets/c078e3c0-48c3-4ab2-9144-d3688b22077a" /> Surface Module: Identified by clean light green interface accents.
 * <img width="15" height="15" alt="CROWN module color is peach" src="https://github.com/user-attachments/assets/b14ffbbf-f14b-472d-ad22-323afd468edc" /> Crown Module: Identified by soft peach interface accents.
