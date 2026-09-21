@@ -13,7 +13,7 @@ The **Review Run** screen acts as a vital data verification checkpoint before yo
 
 ### 1️⃣ Reviewing Results
 Look at the results carefully. Do they appear reasonable? Do they match fire observations? 
-* **Action Required:** _Add something here._
+* **Action Required:** 
 * **Action Required:** _Add something here._
 * **Action Required:** _Add something here?_
 
