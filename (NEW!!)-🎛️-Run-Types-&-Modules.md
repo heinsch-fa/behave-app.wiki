@@ -35,7 +35,7 @@ Understand why certain variables are calculated without user selection.
 * **Surface & Mortality:** Simulates first-order fire effects on **local timber profiles**.
     * **New Feature:** Surface parameters are user-selected; **tree death probability metrics** automatically are generated.
 * **Surface & Contain:** Estimates wildland containment tracking thresholds and resource timelines.
-    * **New Feature:** Features a new "Minimum Fireline Production Required" math model to identify contingency resource counts.
+    * **New Feature:** Features a new "Minimum Fireline Production Required" calculation to help identify required contingency resources.
 
 ### 🔍 System-Wide Color Scheme Rules
 Behave<sup>7</sup> visually color-codes calculation categories across every input tab, output table line, and workflow indicator bar to speed up data tracking.
