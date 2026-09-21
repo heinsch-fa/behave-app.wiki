@@ -42,5 +42,5 @@ Assemble your final data outputs and attached text notes into a clean, sharing-r
 ---
 
 ## 🔗 Related Resources
-* 📄 [[Reviewing & Shading Results]] — Review parameters before finalizing a run and printing your final document.
+* 📄 [[Reviewing, Mapping, & Shading Results]] — Review parameters before finalizing a run and printing your final document.
 * 📄 [[System Calculators]] — Use rapid tools to test variables before typing permanent notes.
