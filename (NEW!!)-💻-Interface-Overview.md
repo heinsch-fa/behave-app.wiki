@@ -36,8 +36,9 @@ Match these numbers directly to the active elements on your screen.
 
 <p align="center"><img width="900" height="602" alt="Behave version 7 Home Screen with numbers marking elements described below" src="https://github.com/user-attachments/assets/19e8dbee-841a-46e9-ba58-b63850d870d0" /></p>
 
-1. **Behave7 Logo:** Clears all active selections and resets the run back to the main screen. Clicking the logo is the same as clicking the **Home** button.
-2. **Global Actions:** Quick access toggles to return **Home**, **Save** a run file, or **Print** a PDF of results.
+1. **Behave<sup>7</sup> Logo:** Resets the run by clearing all active selections and returning to the main screen. Clicking the **Behave<sup>7</sup> Logo** is the same as clicking the **Home** button.
+2. **Global Actions:** Quick access toggles to return **Home** and reset the run, **Save** a run file, or **Print** a PDF of results.
+        _Note: Clicking on **Home** is the same as clicking on the **Behave<sup>7</sup> Logo**,
 3. **Modules Toggle:** Displays the four core **Run Types**: **Surface**, **Surface & Crown**, **Surface & Contain**, and **Surface & Mortality**.
 4. **Calculators Icon:** Opens the standalone suite of calculators for rapid, un-saved computations.
 5. **Settings Gear:** Configures English/Metric unit rules and, in the future, custom fuel model and moisture scenario profiles.
