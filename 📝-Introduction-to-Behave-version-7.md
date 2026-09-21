@@ -25,17 +25,17 @@ $\Large\color{rgb(194,0,0)}{\textsf{!! LINKS BELOW DO NOT WORK; USE LINKS ON RIG
 * [[💻 Interface Overview]] Learn about the four primary screen panels and window layouts.
 
 ### 📁 Running an Analysis
-* [[Workflows & Navigation]] - Differentiate between the **Guided** and Standard **Workflows** and track your progress.
-* [[Run Types & Modules]] - Explore calculations for **Surface**, **Crown**, **Mortality**, and **Containment**.
+* [[🧭 Workflows & Navigation]] - Differentiate between the **Guided** and Standard **Workflows** and track your progress.
+* [[🎛️ Run Types & Modules]] - Explore calculations for **Surface**, **Crown**, **Mortality**, and **Containment**.
 
 ---
 > [!Note]
 > **Calculations:** _Surface fire behavior is included in all four modules._
 ---
 
-* [[Managing Inputs & Outputs]] - Master the numeric Range Selector, fuel catalogs, and data tables.
-* [[Reviewing, Mapping, & Shading Results]] - Learn how to apply custom spatial map units and table visualization filters.
+* [[🎛️ Managing Outputs & Inputs]] - Master the numeric Range Selector, fuel catalogs, and data tables.
+* [[📊 Reviewing, Mapping, & Shading Results]] - Learn how to apply custom spatial map units and table visualization filters.
 
 ### 📁 Additional Options
-* [[System Calculators]] - Access _**utility toolsets**_ including calculations of Relative Humidity and Safety Zone Size.
-* [[System Documentation (Notes)]] - Document your core data and model assumptions and interpret the results. Then, export structured PDF reports.
+* [[🧮 System Calculators]] - Access _**utility toolsets**_ including calculations of Relative Humidity and Safety Zone Size.
+* [[🗒️ System Documentation (Notes)]] - Document your core data and model assumptions and interpret the results. Then, export structured PDF reports.
