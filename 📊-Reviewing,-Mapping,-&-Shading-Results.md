@@ -48,5 +48,5 @@ Highlight specific dangerous thresholds or prescriptive burn parameters inside y
 ---
 
 ## 🔗 Related Resources
-* 📄 [Managing Inputs & Outputs] — Generate variables via the step Range Selector.
-* 📄 [Standalone Calculators] — Next step: Use standalone tools to compute values like Relative Humidity.
+* 📄 [[🎛️ Managing Outputs & Inputs]] — Generate variables via the step Range Selector.
+* 📄 [[🧮 Standalone Calculators]] — Next step: Use standalone tools to compute values like Relative Humidity.
