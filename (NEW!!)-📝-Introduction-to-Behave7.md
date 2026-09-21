@@ -30,7 +30,7 @@ $\Large\color{rgb(194,0,0)}{\textsf{!! LINKS BELOW DO NOT WORK; USE LINKS ON RIG
 
 ---
 > [!Note]
-> _Surface fire behavior is included in all four modules._
+> **Calculations:** _Surface fire behavior is included in all four modules._
 ---
 
 * [[Managing Inputs & Outputs]] - Master the numeric Range Selector, fuel catalogs, and data tables.
