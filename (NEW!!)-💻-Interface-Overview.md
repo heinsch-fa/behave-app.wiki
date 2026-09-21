@@ -36,12 +36,12 @@ Match these numbers directly to the active elements on your screen.
 
 <p align="center"><img width="900" height="602" alt="Behave version 7 Home Screen with numbers marking elements described below" src="https://github.com/user-attachments/assets/19e8dbee-841a-46e9-ba58-b63850d870d0" /></p>
 
-1. **Behave7 Logo:** Clears all active selections and resets the run back to the main screen.
-2. **Global Actions:** Quick access toggles to Return Home, Save a run file, or Print a results PDF.
-3. **Modules Toggle:** Displays the four core Run Types: **Surface**, **Surface & Crown**, **Surface & Contain**, and **Surface & Mortality**.
-4. **Calculators Icon:** Opens the standalone tool suite window for rapid, un-saved computations.
-5. **Settings Gear:** Configures English/Metric unit rules and future custom fuel model and moisture scenario profiles.
-6. **Working Area:** The primary workspace tab loop used to configure, input, and analyze data.
+1. **Behave7 Logo:** Clears all active selections and resets the run back to the main screen. Clicking the logo is the same as clicking the **Home** button.
+2. **Global Actions:** Quick access toggles to return **Home**, **Save** a run file, or **Print** a PDF of results.
+3. **Modules Toggle:** Displays the four core **Run Types**: **Surface**, **Surface & Crown**, **Surface & Contain**, and **Surface & Mortality**.
+4. **Calculators Icon:** Opens the standalone suite of calculators for rapid, un-saved computations.
+5. **Settings Gear:** Configures English/Metric unit rules and, in the future, custom fuel model and moisture scenario profiles.
+6. **Working Area:** The primary Workspace where users configure, input, and analyze data.
 7. **Panel Collapse Toggles:** Closes the individual Left Panel or Right Panel blocks to expand the workspace.
 8. **Double Arrow Toggle:** Instantly forces the Working Area to expand full-screen or shrink back down.
 9. **Help System Panel:** Context-sensitive instructional text that changes automatically based on your active variable.
