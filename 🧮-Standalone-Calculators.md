@@ -39,5 +39,5 @@ Open a calculator block, configure its environment fields, and trigger the math 
 ---
 
 ## 🔗 Related Resources
-* 📄 [[Interface Overview]] — Learn where the global calculator launch button resides.
-* 📄 [[System Documentation (Notes)]] — Next step: Catalog field assumptions and generate your final PDF report appendix.
+* 📄 [[💻 Interface Overview]] — Learn where the global calculator launch button resides.
+* 📄 [[🗒️ Documenting a Run (Notes)]] — Next step: Identify assumptions and generate your final PDF report appendix.
