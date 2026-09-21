@@ -34,7 +34,7 @@ $\Large\color{rgb(194,0,0)}{\textsf{!! LINKS BELOW DO NOT WORK; USE LINKS ON RIG
 ---
 
 * [[Managing Inputs & Outputs]] - Master the numeric Range Selector, fuel catalogs, and data tables.
-* [[Reviewing & Shading Results]] - Learn how to apply custom spatial map units and table visualization filters.
+* [[Reviewing, Mapping, & Shading Results]] - Learn how to apply custom spatial map units and table visualization filters.
 
 ### 📁 Additional Options
 * [[System Calculators]] - Access _**utility toolsets**_ including calculations of Relative Humidity and Safety Zone Size.
