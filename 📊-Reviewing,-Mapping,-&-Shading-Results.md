@@ -13,9 +13,9 @@ The **Review Run** screen acts as a vital data verification checkpoint before yo
 
 ### 1️⃣ Reviewing Results
 Look at the results carefully. Do they appear reasonable? Do they match fire observations? 
-* **Action Required:** 
-* **Action Required:** _Add something here._
-* **Action Required:** _Add something here?_
+* **Action Required:** <mark>_Add something here._</mark>
+* **Action Required:** <mark>_Add something here._</mark>
+* **Action Required:** <mark>_Add something here?_</mark>
 
 ### 2️⃣ Converting Run Values to Paper Map Units
 Translate real-world linear distance variables into raw measuring scale dimensions for tactical hardcopy maps.* **Action Required:** Clear, bold instruction on what button to press or fields to fill.
