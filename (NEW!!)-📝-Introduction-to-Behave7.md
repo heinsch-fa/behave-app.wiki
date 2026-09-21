@@ -1,4 +1,4 @@
-Welcome to the **Behave Fire Modeling System version 7.1 wiki**. **Behave<sup>7</sup>** is a completely redesigned, self-contained application that calculates fire behavior and first-order fire effects.
+Welcome to the **Behave Fire Modeling System version 7.1 wiki**. **Behave<sup>7</sup>** is a completely redesigned, self-contained application that calculates fire behavior and first-order fire effects. It is not backwards-compatible; previous runs cannot be imported.
 
 # 💻 System Requirements & Installation
 This software is driven by either **Java** or **Amazon Corretto** using the Java Development Kit (JDK), allowing you to seamlessly run Behave<sup>7</sup> across **Windows**, **macOS**, and **Linux** desktop environments. _**For complete deployment steps, please visit the [[Installation Instructions]] page.**_
