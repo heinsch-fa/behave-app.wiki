@@ -2,7 +2,7 @@
 > ### 📖 In This Section
 > * **Core Objective:** Familiarize yourself with the four primary workspace panels and global header buttons.
 > * **Estimated Reading Time:** 3 minutes.
-> * **Prerequisites:** Complete the [[Introduction to Behave7]] setup instructions.
+> * **Prerequisites:** Complete the [[📝 Introduction to Behave version 7]] setup instructions.
 
 ---
 
@@ -63,5 +63,5 @@ Match these numbers directly to the active elements on your screen.
 ---
 
 ## 🔗 Related Resources
-* 📄 [[Introduction to Behave7]] — Review initial installation steps.
-* 📄 [[Workflows & Navigation]] — Next step: Choose your interface navigation path. step.
+* 📄 [[📝 Introduction to Behave version 7]] — Review initial installation steps.
+* 📄 [[🧭 Workflows & Navigation]] — Next step: Choose your interface navigation path. step.
