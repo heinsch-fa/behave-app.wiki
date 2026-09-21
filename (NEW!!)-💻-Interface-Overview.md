@@ -40,7 +40,7 @@ Match these numbers directly to the active elements on your screen.
 
 2. **Global Actions:** Quick access toggles to return **Home** and reset the run, **Save** a run file, or **Print** a PDF of results.
 
-        _**Note:** Clicking on **Home** is the same as clicking on the **Behave<sup>7</sup> Logo**._
+_        **Note:** Clicking on **Home** is the same as clicking on the **Behave<sup>7</sup> Logo**._
 
 3. **Modules Toggle:** Displays the four core **Run Types**: **Surface**, **Surface & Crown**, **Surface & Contain**, and **Surface & Mortality**.
 
