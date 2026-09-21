@@ -5,7 +5,7 @@ The original 4,200 word Introduction
 * [[(OLD!!) Introduction to Behave Fire Modeling System version 7.1]]
 
 **[[(NEW!!) The following pages replace the original 4,200 word document
-* 📝 Introduction to Behave7]]**
+* **[[📝 Introduction to Behave version 7]]**]]**
     * **[[💻 Interface Overview]]**
     * **[[🧭 Workflows & Navigation]]**
     * **[[🎛️ Run Types & Modules]]**
