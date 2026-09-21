@@ -2,7 +2,7 @@
 > ### 📖 In This Section
 > * **Core Objective:** Familiarize yourself with the four primary workspace panels and global header buttons.
 > * **Estimated Reading Time:** 3 minutes.
-> * **Prerequisites:** Complete the [Introduction to Behave7] setup instructions.
+> * **Prerequisites:** Complete the [[Introduction to Behave7]] setup instructions.
 
 ---
 
@@ -13,13 +13,13 @@ The Behave<sup>7</sup> user interface has been completely redesigned to provide 
 
 ### 1️⃣ Optimizing Your Viewable Working Area
 Maximize your central screen space by dynamically opening and closing side panels.
-* **Action Required:** Click the white "**X**" icon ( 🅍 ) on either side panel to collapse it.
-* **To Reopen Panels:** Click the light blue **Gear** icon ( ⚙️ ) on the left to reveal settings, or the orange "**i**" icon ( ⓘ ) on the right to reveal help.
-* **Quick Toggle:** Click the white **Double-Arrow** icon ( ↔️ ) in the top-right corner of the Working Area to instantly collapse or expand both panels at once.
+* **Action Required:** Click the white "**X**" icon ( <img width="20" height="20" alt="White X with Dark Blue Background" src="https://github.com/user-attachments/assets/2a3a81e4-7446-49c9-b05d-c8ba3b02d5eb" /> ) on either side panel to collapse it.
+* **To Reopen Panels:** Click the **Gear** icon ( <img width="20" height="20" alt="White Gear with Orange Background" src="https://github.com/user-attachments/assets/806522ac-af95-4d86-98f8-7a6c4cfbaf42" /> ) on the left to reveal settings, or the orange "**i**" icon ( <img width="20" height="20" alt="White i with Orange background" src="https://github.com/user-attachments/assets/7dc34861-374d-4cd9-bc67-c4361ddbd512" /> ) on the right to reveal help.
+* **Quick Toggle:** Click the white **Double-Arrow** icon ( <img width="20" height="20" alt="White Double Arrow with Dark Blue Background" src="https://github.com/user-attachments/assets/39401abf-adbd-46aa-bad6-ade2b8a64f61" /> ) in the top-right corner of the Working Area to instantly collapse both side panels at once. Click on the white square ( <img width="20" height="20" alt="White bracketed square to reduce Working Area and open side panels and " src="https://github.com/user-attachments/assets/74250c76-ecab-45b1-8e12-1d2797e71be6" /> ) to expand them.
 
 ### 2️⃣ Navigating Global Controls
 Execute program-wide actions using the static controls in the top header.
-* **Action Required:** Click the **Behave<sup>7</sup> Logo** or the **Home** button to wipe your active session and return to the start screen.
+* **Action Required:** Click the **Behave<sup>7</sup> Logo** or the **Home** button to clear your active session and return to the start screen.
 * **Action Required:** Click **Save** to export your run file, or **Print** to generate an appendix-ready formatted PDF report.
 
 ---
