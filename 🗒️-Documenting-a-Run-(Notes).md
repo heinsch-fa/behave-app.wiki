@@ -17,8 +17,8 @@ Documentation is a critical part of any fire behavior run. In Behave7, the tradi
 
 ### 1️⃣ Creating and Categorizing a Local Note
 Attach a custom observation log to your active workspace module.
-* **Action Required:** Click the <mark>+ Show Notes</mark> button located at the top of any configuration page
-* **Action Required:** Click <mark>+ Add Notes</mark> inside the target tab panel.
+* **Action Required:** Click the **`+ Show Notes`** button located at the top of any configuration page
+* **Action Required:** Click **`+ Add Notes`** inside the target tab panel.
 * **Action Required:** Choose a descriptive group from the dropdown list. Available categories dynamically change depending on your active **Run Type**.
 * **Action Required:** Type your tracking context into the free-form text box, then click **Save**.
 
