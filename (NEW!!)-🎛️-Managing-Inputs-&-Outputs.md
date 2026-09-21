@@ -42,11 +42,9 @@ Quickly reference standard environmental archetypes without manual typing.
 * **Insert Range Button:** Saves your progress and updates the variable profile.
 
 ### 🔍 Active Validation States
-* **Standard Workflow Block:** The core Run button stays entirely hidden and inactive until every required entry field is successfully populated and you click out of the final box.
-* **Guided Workflow Block:** Missing parameters are explicitly marked with a bright orange **Required** warning tag 
-    (<img width="84" height="20" alt="Required input is missing" src="https://github.com/user-attachments/assets/a05639fa-cefc-4061-b964-bd93c34d1860" />) on the summary pages.
+* **Standard Workflow Block:** The core Run button stays entirely hidden and inactive until every required entry field is successfully populated and you click out of the final input box.
+* **Guided Workflow Block:** Missing parameters are explicitly marked with a bright orange **Required** warning tag (<img width="84" height="20" alt="Required input is missing" src="https://github.com/user-attachments/assets/a05639fa-cefc-4061-b964-bd93c34d1860" />)   on the summary pages.
 
-  
 ---
 
 ## 🔗 Related Resources
