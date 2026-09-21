@@ -23,11 +23,11 @@ Understand why certain variables are calculated without user selection.
 
 ---
 
-## 🖼️ User Interface Reference
+## 🖼️ User Interface
 
 <p align="center"><img width="700" height="473" alt="Select a Run" src="https://github.com/user-attachments/assets/53304999-469c-4fb0-94a5-f57f4383e869" /></p>
 
-### 🔍 Run Selection Control Matrix
+### 🔍 Run Selection
 * **Surface Only:** Calculates core spread variables, size tracking (area/perimeter), and pile/wind-driven spotting limits.
     * **New Feature:** Wind-driven spotting model strictly validate grass configurations and automatically filter compatible fuel models.
 * **Surface & Crown:** Combines surface fire calculations with active/torching canopy crown spread equations.
