@@ -22,7 +22,7 @@ Explore the core components of the Behave<sup>7</sup> architecture through _**de
 $\Large\color{rgb(194,0,0)}{\textsf{!! LINKS BELOW DO NOT WORK; USE LINKS ON RIGHT-HAND SIDE FOR NOW !!}}$
 
 ### 📁 Getting Started
-* [[Interface Overview]] Learn about the four primary screen panels and window layouts.
+* [[💻 Interface Overview]] Learn about the four primary screen panels and window layouts.
 
 ### 📁 Running an Analysis
 * [[Workflows & Navigation]] - Differentiate between the **Guided** and Standard **Workflows** and track your progress.
