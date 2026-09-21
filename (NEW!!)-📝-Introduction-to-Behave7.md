@@ -27,8 +27,11 @@ $\Large\color{rgb(194,0,0)}{\textsf{!! LINKS BELOW DO NOT WORK; USE LINKS ON RIG
 ### 📁 Running an Analysis
 * [[Workflows & Navigation]] - Differentiate between the **Guided** and Standard **Workflows** and track your progress.
 * [[Run Types & Modules]] - Explore calculations for **Surface**, **Crown**, **Mortality**, and **Containment**.
+
+---
 > [!Note]
 > _Surface fire behavior is included in all four modules._
+---
 
 * [[Managing Inputs & Outputs]] - Master the numeric Range Selector, fuel catalogs, and data tables.
 * [[Reviewing & Shading Results]] - Learn how to apply custom spatial map units and table visualization filters.
