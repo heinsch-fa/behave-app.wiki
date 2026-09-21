@@ -11,8 +11,8 @@ The original 4,200 word Introduction
     * **[[🎛️ Run Types & Modules]]**
     * **[[🎛️ Managing Outputs & Inputs]]**
     * **[[📊 Reviewing, Mapping, & Shading Results]]**
-    * **[[🧮 System Calculators]]**
-    * **[[🗒️ System Documentation (Notes)]]**
+    * **[[🧮 Standalone Calculators]]**
+    * **[[🗒️ Documenting a Run (Notes)]]**
 
 Back to original pages
 * [[Frequently Asked Questions (FAQs)]]
