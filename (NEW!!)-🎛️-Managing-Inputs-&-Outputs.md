@@ -34,7 +34,9 @@ Quickly reference standard environmental archetypes without manual typing.
 ## 🖼️ User Interface Reference
 
 ### 🔍 Standard Range Selector Tool
-🖼️  
+
+<p align="center"><img width="632" height="168" alt="Insert Range of 1 hour Fuel Moisture" src="https://github.com/user-attachments/assets/467fe8cb-d3e6-48f9-9e29-f1dedad27d6f" /></p>
+
 * **Values Box:** Holds your current active string of data arrays separated by commas.
 * **From / To / Steps Fields:** Controls the lower ceiling, upper floor, and math progression rate.
 * **Insert Range Button:** Saves your progress and updates the variable profile.
@@ -46,5 +48,5 @@ Quickly reference standard environmental archetypes without manual typing.
 ---
 
 ## 🔗 Related Resources
-* 📄 [Run Types & Modules] — Verify module color assignments.
-* 📄 [Reviewing & Shading Results] — Next step: Apply spatial scaling maps and set conditional visualization colors.
+* 📄 [[Run Types & Modules]] — Verify module color assignments.
+* 📄 [[Reviewing, Mapping, & Shading Results]] — Next step: Apply spatial scaling maps and set conditional visualization colors.
