@@ -1,4 +1,4 @@
-# [Page Title: e.g., Managing Inputs & Outputs]
+# [Page Title: e.g., Introduction to Behave version 7]
 
 <!-- Visual Anchor Box for Context -->
 > ### 📖 In This Section
