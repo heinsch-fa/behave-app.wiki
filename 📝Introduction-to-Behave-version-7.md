@@ -1,4 +1,4 @@
-Welcome to the **Behave Fire Modeling System version 7.1 wiki**. **Behave<sup>7</sup>** is a completely redesigned, self-contained application that calculates fire behavior and first-order fire effects. It is not backwards-compatible; previous runs cannot be imported.
+**Behave<sup>7</sup>** is a completely redesigned, self-contained application that calculates fire behavior and first-order fire effects. While the underlying science has not changed, the interface is new. Because the interface is so different, we were unable to make Behave<sup>7</sup> backwards-compatible, and previous runs cannot be imported.
 
 # 💻 System Requirements & Installation
 This software is driven by either **Java** or **Amazon Corretto** using the Java Development Kit (JDK), allowing you to seamlessly run Behave<sup>7</sup> across **Windows**, **macOS**, and **Linux** desktop environments. _**For complete deployment steps, please visit the [[Installation Instructions]] page.**_
@@ -6,7 +6,7 @@ This software is driven by either **Java** or **Amazon Corretto** using the Java
 # 🚀 Launching the Software
 ---
 > [!Note]
-> **Initial Startup:** _Behave<sup>7</sup> can take a couple of minutes to load external environment dependencies, so please be patient._
+> **Initial Startup:** _Behave<sup>7</sup> can take a couple of minutes to load the environment dependencies, so please be patient._
 ---
 Navigate to the directory where you saved your program package (e.g., **`C:\Workspace\Behave7`**).
 * **ZIP Distribution:** Double-click **`Behave7.exe`**. This version contains all software needed to run Behave<sup>7</sup>.
@@ -35,5 +35,5 @@ Explore the core components of the Behave<sup>7</sup> architecture using the fol
 * [[📊 Reviewing, Mapping, & Shading Results]] — Learn how to apply custom spatial map units and table visualization filters.
 
 ### 📁 Additional Options
-* [[🧮 Standalone Calculators]] — Access _**utility toolsets**_ including calculations of Relative Humidity and Safety Zone Size.
+* [[🧮 Standalone Calculators]] — Access _**toolsets**_ to independently calculate some fire behavior outputs, including 1-hr Fuel Moisture, Probability of Ignition, and Safety Zone Size.
 * [[🗒️ Documenting a Run (Notes)]] — Document your core data and model assumptions and interpret the results. Then, export structured PDF reports.
