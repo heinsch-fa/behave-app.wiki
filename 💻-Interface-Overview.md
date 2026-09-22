@@ -64,4 +64,4 @@ Match these numbers directly to the active elements on your screen.
 
 ## 🔗 Related Resources
 * 📄 **Previous:** [[📝 Introduction to Behave version 7]] — Review initial installation steps.
-* 📄 **Next:** [[🧭 Workflows & Navigation]] — Choose your interface navigation path. step.
+* 📄 **Next:** [[🧭 Workflows & Navigation]] — Choose your interface navigation path.
