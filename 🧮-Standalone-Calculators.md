@@ -27,7 +27,9 @@ Open a calculator block, configure its environment fields, and trigger the math 
 ## 🖼️ User Interface Reference
 
 ### 🔍 Calculator Selection Directory Menu🖼️ 🔍 The Six Mathematical Toolsets
-🖼️
+
+<img width="1440" height="803" alt="Calculators_Behave7_Final" src="https://github.com/user-attachments/assets/4ae7c849-3645-4b17-a9ae-3269a76c630f" />
+
 * **Probability of Ignition:** Calculates the likelihood of fire starting from a firebrand. It is also available as a core component inside all four master **Run Types**.
 * **1-Hour Fuel Moisture:** Replicates the traditional reference tables found in the IRPG, NWCG Fire Behavior Field Reference Guide (PMS-437), and Guide to Fire Behavior Assessment (PMS-437-1).
     * _Note: This is the only calculator that updates automatically using sequential drop-down selections instead of a manual **Compute** button._
