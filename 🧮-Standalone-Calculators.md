@@ -47,5 +47,5 @@ There are six calculators related to fire behavior.
 ---
 
 ## 🔗 Related Resources
-* 📄 [[💻 Interface Overview]] — Learn where the global calculator launch button resides.
-* 📄 [[🗒️ Documenting a Run (Notes)]] — Next step: Identify assumptions and generate your final PDF report appendix.
+* 📄 **Previous:** [[💻 Interface Overview]] — Learn where the global calculator launch button resides.
+* 📄 **Next:** [[🗒️ Documenting a Run (Notes)]] — Identify assumptions and generate your final PDF report.
