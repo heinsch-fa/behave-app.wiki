@@ -47,7 +47,7 @@ Highlight specific thresholds for change or prescribed fire parameters values in
 
 ## 🖼️ User Interface Reference
 
-<mark>**??? WHAT IS THIS IMAGE???**</mark> I think it is an example of what the "Review Run" page loooks like.
+<mark>**??? WHAT IS THIS IMAGE???**</mark> I think it is an example of what the "Review Run" page looks like.
 
 🖼️ `![Behave7 Interface Crop Description](your_image_url_here)`
 
