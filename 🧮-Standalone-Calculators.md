@@ -2,7 +2,7 @@
 > ### 📖 In This Section
 > * **Core Objective:** Launch individual tool for rapid environmental computations.
 > * **Estimated Reading Time:** 4 minutes.
-> * **Prerequisites:** Familiarize yourself with the [Interface Overview] panel locations.
+> * **Prerequisites:** Familiarize yourself with the [[💻 Interface Overview]] panel locations.
 
 ---
 
