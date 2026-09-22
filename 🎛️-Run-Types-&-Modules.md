@@ -47,5 +47,5 @@ Behave<sup>7</sup> visually color-codes calculation categories across every inpu
 ---
 
 ## 🔗 Related Resources
-* 📄 [[🧭 Workflows & Navigation]] — Choose how to step through your active workspace.
-* 📄 [[🎛️ Managing Outputs & Inputs]] — Next step: Input manual variables and apply the numeric Range Selector.
+* 📄 **Previous:** [[🧭 Workflows & Navigation]] — Choose how to navigate through a run.
+* 📄 **Next:** [[🎛️ Managing Outputs & Inputs]] — Select outputs and enter inputs in one of three ways: direct input, drop-down menus, ranges.
