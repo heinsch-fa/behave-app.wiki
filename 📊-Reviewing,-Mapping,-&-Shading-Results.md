@@ -68,5 +68,5 @@ Highlight specific thresholds for change or prescribed fire parameters values in
 ---
 
 ## 🔗 Related Resources
-* 📄 [[🎛️ Managing Outputs & Inputs]] — Generate variables via the step Range Selector.
-* 📄 [[🧮 Standalone Calculators]] — Next step: Use standalone tools to compute values like Relative Humidity.
+* 📄 **Previous:** [[🎛️ Managing Outputs & Inputs]] — Generate variables via the step Range Selector.
+* 📄 **Next:** [[🧮 Standalone Calculators]] — Use standalone tools to compute values such as 1-Hour Fuel Moisture, Slope from Map Measurements, or Safe Separation Distance and Safety Zone Size.
