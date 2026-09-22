@@ -13,27 +13,41 @@ The **Review Run** screen acts as a vital data verification checkpoint before yo
 
 ### 1️⃣ Reviewing Results
 Look at the results carefully. Do they appear reasonable? Do they match fire observations? 
-* **Action Required:** <mark>_Add something here._</mark>
-* **Action Required:** <mark>_Add something here._</mark>
-* **Action Required:** <mark>_Add something here?_</mark>
+* **Action Required:** Are all required outputs included?
+* **Action Required:** Is the range of outputs outputs reasonable when compared to current or past fire behavior. 
+* **Action Required:** Verify that the inputs are reasonable for the time of year. 
 
-### 2️⃣ Converting Run Values to Paper Map Units
-Translate real-world linear distance variables into raw measuring scale dimensions for tactical hardcopy maps.* **Action Required:** Clear, bold instruction on what button to press or fields to fill.
+If outputs are not reasonable, think about the following while you are 
+* _How_ are the results different than expected? 
+    * Were site conditions different than those in the model? 
+    * How well did the fuel models capture fire behavior? 
+    * Which inputs are used to calculate that output? 
+* Do the inputs make sense?
+    * Are the inputs based on measurements taken at the time of the burn? 
+    * Were they been obtained from a nearby weather station or based on historical values for the time of year?
+    * If taken from a SPOT forecast, have you provided feedback (good or bad) to the local National Weather Service Office about the accuracy of the forecast? 
+
+### 2️⃣ Converting Spread Distance to Map Units
+Translate real-world linear distances into map distances based on the scale of the map you will be using.
+* **Action Required:** Ensure the run includes outputs that are measured in distance. This can be Spread Distance calculated for Heading, Flanking, or Backing fire, or for fire burning in a specified direction.
 * **Action Required:** Check the box next to **Convert To Map Units** (turned off by default).
-* **Action Required:** Toggle the radio button to select your desired spatial units: **in** (English inches) or _cm_ (Metric centimeters).
-* **Action Required:** Type your target layout scale into the **Map Representative Fraction (1:x)** field (e.g., input 24000 to match standard USGS 7.5-Minute Topographic Quadrangles).
+* **Action Required:** Toggle the radio button to select your desired spatial units: **in** (inches) or _cm_ (centimeters).
+* **Action Required:** Enter the target layout scale into the **Map Representative Fraction (1:x)** field (e.g., input 24000 to match standard USGS 7.5-Minute Topographic Quadrangles).
+
+When you generate the final results, a separate table is produced for spread distance in map units.
 
 ### 3️⃣ Setting Up Table Shading Filters
-Highlight specific dangerous thresholds or prescriptive burn parameters inside your spreadsheet cells.
-* **Action Required:** Locate your target tracking variable line, then check the box under the **ENABLED?** column.
-* **Action Required:** Type your boundary thresholds directly into the manual **MINIMUM** and **MAXIMUM** entry boxes.
-* **Important Detail:** _To prevent dangerous misinterpretation, Behave7 strictly shades columns explicitly affected by your active **Direction Mode** (Heading, Flanking, Backing). Unaffected values will not display color shading._
+Highlight specific thresholds for change or prescribed fire parameters values in the 
+* **Action Required:** Locate your target tracking variable in the table, and then check the box under the **ENABLED?** column.
+* **Action Required:** Type your boundary thresholds directly into the **MINIMUM** and **MAXIMUM** boxes.
+* **Important Detail:** _To prevent misinterpretation, Behave<sup>7</sup> shades columns in all directions that meet the criteria. Table shading is extended to related boxes. If any value is shaded, it is shaded in all related boxes. If a specific output (e.g., rate of spread) does not meet the specified criteria, all related outputs (e.g., flame length) will also be marked as not meeting the criteria. 
+**Note:** Variables not related to the selected outputs (e.g., **???**) will not display color shading.
 
 ---
 
 ## 🖼️ User Interface Reference
 
-<mark>**??? WHAT IS THIS???**</mark>
+<mark>**??? WHAT IS THIS IMAGE???**</mark> I think it is an example of what the "Review Run" page loooks like.
 
 🖼️ `![Behave7 Interface Crop Description](your_image_url_here)`
 
