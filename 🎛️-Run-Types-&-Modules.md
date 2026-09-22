@@ -2,7 +2,7 @@
 > ### 📖 In This Section
 > * **Core Objective:** Select a modeling configuration and understand how Behave7 groups calculation formulas.
 > * **Estimated Reading Time:** 4 minutes.
-> * **Prerequisites:** Review [Workflows & Navigation] to pick your basic setup and Run Type.
+> * **Prerequisites:** Review [[🧭 Workflows & Navigation]] to pick your basic setup and Run Type.
 
 ---
 
