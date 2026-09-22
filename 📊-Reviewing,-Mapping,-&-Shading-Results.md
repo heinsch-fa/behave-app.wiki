@@ -2,7 +2,7 @@
 > ### 📖 In This Section
 > * **Core Objective:** Preview tabular calculations, convert physical run distance to paper map scales, and apply conditional visualization filters.
 > * **Estimated Reading Time:** 4 minutes.
-> * **Prerequisites:** Complete your variable configurations in [Managing Inputs & Outputs].
+> * **Prerequisites:** Complete your variable configurations in [[🎛️ Managing Outputs & Inputs]].
 
 ---
 
