@@ -57,5 +57,5 @@ This streamlined bar includes only those elements relevant to the more general S
 ---
 
 ## 🔗 Related Resources
-* 📄 **Previous:** [[💻 Interface Overview]] — Learn about the four workspace panels.
+* 📄 **Previous:** [[💻 Interface Overview]] — Learn about the main window layout.
 * 📄 **Next:** [[🎛️ Run Types & Modules]] — Choose your calculations.
