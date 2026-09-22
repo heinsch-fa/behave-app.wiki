@@ -48,5 +48,5 @@ Quickly reference standard environmental archetypes without manual typing.
 ---
 
 ## 🔗 Related Resources
-* 📄 [[🎛️ Run Types & Modules]] — Verify module color assignments.
-* 📄 [[📊 Reviewing, Mapping, & Shading Results]] — Next step: Apply spatial scaling maps and set conditional visualization colors.
+* 📄 **Previous:** [[🎛️ Run Types & Modules]] — Verify module color assignments.
+* 📄 **Next:** [[📊 Reviewing, Mapping, & Shading Results]] — Apply spatial scaling maps and set conditional visualization colors.
