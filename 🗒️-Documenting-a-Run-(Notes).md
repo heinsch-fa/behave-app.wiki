@@ -2,7 +2,7 @@
 > ### 📖 In This Section
 > * **Core Objective:** Document core run assumptions, describe results, and compile structured PDF report appendices.
 > * **Estimated Reading Time:** 3 minutes.
-> * **Prerequisites:** Complete your calculation checks on the [Reviewing & Shading Results] dashboard.
+> * **Prerequisites:** Complete your calculation checks on the [[📊 Reviewing, Mapping, & Shading Results]] dashboard.
 
 ---
 
