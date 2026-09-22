@@ -2,7 +2,7 @@
 > ### 📖 In This Section
 > * **Core Objective:** Select fire behavior outputs, enter required variables, and use the automated numeric Range Selector.
 > * **Estimated Reading Time:** 4 minutes.
-> * **Prerequisites:** Review [Run Types & Modules] to establish the outputs required for your analysis.
+> * **Prerequisites:** Review [[🎛️ Run Types & Modules]] to establish the outputs required for your analysis.
 
 ---
 
