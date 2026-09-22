@@ -20,20 +20,20 @@ Navigate to the directory where you saved your program package (e.g., **`C:\Work
 Explore the core components of the Behave<sup>7</sup> architecture using the following guides.
 
 ### 📁 Getting Started
-* [[💻 Interface Overview]] Learn about the four primary screen panels and window layouts.
+* [[💻 Interface Overview]] — Learn about the Behave<sup>7</sup> window layouts, including the four primary panels.
 
 ### 📁 Running an Analysis
-* [[🧭 Workflows & Navigation]] - Differentiate between the **Guided** and Standard **Workflows** and track your progress.
-* [[🎛️ Run Types & Modules]] - Explore calculations for **Surface**, **Crown**, **Mortality**, and **Containment**.
+* [[🧭 Workflows & Navigation]] — Differentiate between the **Guided** and Standard **Workflows** and track your progress.
+* [[🎛️ Run Types & Modules]] — Explore calculations for **Surface**, **Crown**, **Mortality**, and **Containment**.
 
 ---
 > [!Note]
-> **Calculations:** _Surface fire behavior is included in all four modules._
+> **Calculations:** _Surface fire behavior calculations are included in all four modules._
 ---
 
-* [[🎛️ Managing Outputs & Inputs]] - Master the numeric Range Selector, fuel catalogs, and data tables.
-* [[📊 Reviewing, Mapping, & Shading Results]] - Learn how to apply custom spatial map units and table visualization filters.
+* [[🎛️ Managing Outputs & Inputs]] — Master the numeric Range Selector, fuel model selection, and data tables.
+* [[📊 Reviewing, Mapping, & Shading Results]] — Learn how to apply custom spatial map units and table visualization filters.
 
 ### 📁 Additional Options
-* [[🧮 Standalone Calculators]] - Access _**utility toolsets**_ including calculations of Relative Humidity and Safety Zone Size.
-* [[🗒️ Documenting a Run (Notes)]] - Document your core data and model assumptions and interpret the results. Then, export structured PDF reports.
+* [[🧮 Standalone Calculators]] — Access _**utility toolsets**_ including calculations of Relative Humidity and Safety Zone Size.
+* [[🗒️ Documenting a Run (Notes)]] — Document your core data and model assumptions and interpret the results. Then, export structured PDF reports.
