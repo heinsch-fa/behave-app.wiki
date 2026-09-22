@@ -42,6 +42,6 @@ Assemble your final data outputs and attached text notes into a clean, sharing-r
 ---
 
 ## 🔗 Related Resources
-* 📄 [[🎛️ Managing Outputs & Inputs]] - Verify that desired outputs are selected and inputs are correct.
+* 📄 [[🎛️ Managing Outputs & Inputs]] — Verify that desired outputs are selected and inputs are correct.
 * 📄 [[📊 Reviewing, Mapping, & Shading Results]] — Review parameters before finalizing a run and printing your final document.
 * 📄 [[🧮 Standalone Calculators]] — Use calculators to verify variables before entering final notes.
