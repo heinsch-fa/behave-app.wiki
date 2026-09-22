@@ -11,14 +11,25 @@
 ## 🧭 Functional Overview
 A Functional Overview is "a high-level summary that explains what a system, software, or product does and how its features work from a user or operational perspective, without getting bogged down in deep technical code." In our case, we use it to describe this specific portion of the software.
 
+---
 > [!NOTE]
 > 💡 **Key Workspace Capability**
-> Notes can be added to draw attention to any topic.
-> Other options include Warning and Tip
+> Notes can be added to draw attention to any topic. You can use sizing with a hashtag or bold the font with double asterisks before and after.
+>  Add gray lines above and below a NOTE to split it from surrounding text using three dashes. Add a blank line above and below the note.
+---
 
+---
 > [!WARNING]
+> ### ⚠️ Critical Constraint: Example
+> Add text about the warning here.
+---
 
+---
 > [!TIP]
+> Enter the title and then the tip.
+---
+
+
 
 ## 🛠️ Step-by-Step Instructions
 
