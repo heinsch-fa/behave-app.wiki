@@ -2,7 +2,7 @@
 > ### 📖 In This Section
 > * **Core Objective:** Select an interface navigation path and track your configuration progress.
 > * **Estimated Reading Time:** 3 minutes.
-> * **Prerequisites:** Review the [Interface Overview] to familiarize yourself with the basic panel layouts.
+> * **Prerequisites:** Review the [[💻 Interface Overview]] to familiarize yourself with the basic panel layouts.
 
 ---
 
