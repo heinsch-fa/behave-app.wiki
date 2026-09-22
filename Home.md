@@ -19,7 +19,7 @@ For additional information, view other pages in the wiki. They are linked both o
 
 * The **[Behave website](https://www.frames.gov/behave/home)** contains additional information, including links to recordings of past webinars. 
 
-* There are two introductory courses on the Wildland Fire Learning Portal. You can self-register to take the courses at any time.
+* There are two introductory courses on the Wildland Fire Learning Portal. Originally created as pre-work for Rx300 and S-490, anyone can self-register to take them at any time.
     * **[Behave v7 Surface and Crown Fire](https://www.wildlandfirelearningportal.net/course/view.php?id=4142)**
         * This course is the first course you take and is a prerequisite for the Prescribed Fire course. 
         * It is useful for anyone wanting to learn how to navigate through Behave and learn about the **Surface** and **Surface and Crown** modules. 
