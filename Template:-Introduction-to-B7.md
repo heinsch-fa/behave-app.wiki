@@ -2,18 +2,23 @@
 
 <!-- Visual Anchor Box for Context -->
 > ### 📖 In This Section
-> * **Core Objective:** Document core run assumptions, describe results, and compile structured PDF report appendices.
-> * **Estimated Reading Time:** 3 minutes.
-> * **Prerequisites:** Complete your calculation checks on the [Reviewing & Shading Results] dashboard.
+> * **Core Objective:** Enter an objective relevant to the topic on the page.
+> * **Estimated Reading Time:** x minutes.
+> * **Prerequisites:** What page do they need to review prior to viewing this one? Enter the link.
 
 ---
 
 ## 🧭 Functional Overview
-Documentation is a critical part of any fire behavior run. In Behave7, the traditional comment fields are replaced by a centralized Notes framework. Notes allow you to record operational limitations and environmental assumptions directly within the workflow. They track with your active data file and attach cleanly to your final hardcopy printouts.
+A Functional Overview is "a high-level summary that explains what a system, software, or product does and how its features work from a user or operational perspective, without getting bogged down in deep technical code." In our case, we use it to describe this specific portion of the software.
 
-[!NOTE]
-💡 **Key Workspace Capability**
-You can add notes to a tab even if you have not selected any outputs or inputs for that specific category yet.
+> [!NOTE]
+> 💡 **Key Workspace Capability**
+> Notes can be added to draw attention to any topic.
+> Other options include Warning and Tip
+
+> [!WARNING]
+
+> [!TIP]
 
 ## 🛠️ Step-by-Step Instructions
 
@@ -35,13 +40,48 @@ Write a very brief conceptual sentence explaining the action item.
 * **Important Detail:** Mention any constraints.+
 * **Pro-Tip / Alert:** Highlight edge cases or critical technical warnings using italics.
 
+The numbers are standard Unicode keycap emoji. To get additional numbers, do one of the following. 
+
+**Copy & Paste:** 
+* There are 13 keycap emoji:
+
+<div align="center">
+
+| Keycap | Emoji |
+| -- | -- |
+| Keycap 0 | 0️⃣ |
+| Keycap 1 | 1️⃣ |
+| Keycap 2 | 2️⃣ |
+| Keycap 3 | 3️⃣ |
+| Keycap 4 | 4️⃣ |
+| Keycap 5 | 5️⃣ |
+| Keycap 6 | 6️⃣ |
+| Keycap 7 | 7️⃣ |
+| Keycap 8 | 8️⃣ |
+| Keycap 9 | 9️⃣ |
+| Keycap 10 | 🔟 |
+| Hash / Number Sign | #️⃣ |
+| Asterisk | *️⃣ |
+
+</div>
+
+* Copy an emoji directly from web results. Once you identify a format, add an existing number emoji as an example to limit results.
+
+**Keyboard Shortcut:**
+* On an **iPhone** or **Android**, open your emoji keyboard and search for "one", "two", or "three" to find them. 
+* On **Windows**, press the **Windows Key + Period (.)** to open the emoji panel. 
+    * Search for the number (e.g., four, 4, five, 5, six, or 6) and click on the emoji (e.g., 4️⃣, 5️⃣, or 6️⃣). 
+    * They will resize with the accompanying text.
+
+* On a **Mac**, press **Control + Command + Spacebar**.
 
 ---
 
 ## 🖼️ User Interface Reference
-*Insert your relevant cropped software screenshot directly beneath this heading.*
+*Insert a relevant cropped software screenshot directly beneath this heading.*
+For multiple references, enter a screenshot beneath each element.
 
-🖼️ `![Behave7 Interface Crop Description](your_image_url_here)`
+🖼️ `![Image Description](your_image_url_here)`
 
 ### 🔍 Layout Elements Breakdown
 * **Element Name:** One short, punchy sentence fragment explaining what this specific toggle or button does.
