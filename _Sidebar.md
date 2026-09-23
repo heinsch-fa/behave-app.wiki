@@ -13,7 +13,7 @@ The original 4,200 word Introduction
     * **[[🎛️ Managing Outputs & Inputs]]**
     * **[[📊 Reviewing, Mapping, & Shading Results]]**
     * **[[🧮 Standalone Calculators]]**
-    * **[[🗒️ Documenting a Run (Notes)]]
+    * **[[🗒️ Documenting a Run (Notes)]]**
     * **[[Frequently Asked Questions (FAQs)]]**
 
 ### Software Installation and Release Notice
