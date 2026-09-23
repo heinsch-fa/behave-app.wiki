@@ -28,11 +28,11 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 | Chaparral special case fuel model | Rothermel and Philpot 1973 <br> Cohen 1986 |
 | Palmetto-gallberry special case fuel model | Hough and Albini 1978 |
 | Western aspen special case fuel model | Brown and Simmerman 1986 <br> Brown and Debyle 1987 |
-| Spotting distance from torching trees |  |
-| Probability of ignition from firebrand | (Schroeder 1969) |
-|  |  |
-|  |  |
-|  |  |
+| Probability of ignition from firebrand | Schroeder 1969 |
+| Spotting distance from torching trees | Albini 1979 <br> Chase 1981 |
+| Spotting distance from active crown fire | Albini and others 2012 |
+| Spotting distance from a burning pile | Albini 1981 |
+| Spotting distance from a wind-driven surface fire | Albini 1983a <br> Albini 1983b <br> Chase 1984 <br> Morris 1987 |
 
 ## CROWN
 | **MODELS** | **REFERENCES** |
