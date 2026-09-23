@@ -10,7 +10,7 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 | Direction of maximum spread | Finney 1998 <br> Rothermel 1983 |
 | Spread in direction from ignition point (point source fire) | Andrews 1986 |
 | Spread in direction from fire perimeter (normal to perimeter) | Catchpole and others 1982 |
-| Flame length based on flaming segment in direction from ignition point | Andrews 1986 |
+| Flame length based on flaming segment in direction from ignition point⠀⠀⠀⠀⠀⠀ | Andrews 1986 |
 | Flame length based on flaming segment perpendicular to perimeter | Catchpole and others 1982 <br> Catchpole and <br> others 1992 |
 | Effective wind speed | Albini 1976b |
 | Wind speed limit function | Rothermel 1972 <br> Andrews and others 2013 |
@@ -49,7 +49,7 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 ## CONTAIN
 | **MODELS** | **REFERENCES** |
 | :--- | :--- |
-| Wildfire containment ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀| Albini and others 1978 <br> Fried and Fried 1996 <br> Fried and Fried 2010 <br> Finney and others 2025+⠀⠀ |
+| Wildfire containment ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀| Albini and others 1978 <br> Fried and Fried 1996 <br> Fried and Fried 2010 <br> Finney and others 2025+⠀⠀ |
 
 
 ## CALCULATORS
@@ -57,11 +57,11 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 | CALCULATOR | **MODELS** | **REFERENCES** |
 | :--- | :--- | :--- |
 | PROBABILITY OF IGNITION | Probability of ignition from firebrand | Schroeder 1969 |
-| 1-HOUR FUEL MOISTURE | Fine Dead Fuel Moisture (Reference Fuel Moisture and Correction) | Rothermel 1983 |
-| SLOPE FROM MAP MEASUREMENTS | Calculation using Map Distance, # Contour Intervals, Contour Interval  | As shown in NWCG 2007+ |
+| 1-HOUR FUEL MOISTURE | Fine Dead Fuel Moisture <br> (Reference Fuel Moisture and Correction) | Rothermel 1983 |
+| SLOPE FROM MAP MEASUREMENTS | Calculation using Map Distance, <br> Contour Interval, # Contours  | As described in NWCG 2016 |
 | VAPOR PRESSURE DEFICIT |  |  |
 | RELATIVE HUMIDITY |  |  |
-| SAFE SEPARATION DISTANCE & SAFETY ZONE SIZE |  |  |
+| SAFE SEPARATION DISTANCE <br> & SAFETY ZONE SIZE |  |  |
 
 
 ### References cited in the tables above
