@@ -13,9 +13,9 @@ The Behave Fire Modeling System version 7 (Behave<sup>7</sup>) has been approved
 > **Links:** _To open a link below in a new window, click <b>Ctrl</b> and then the link._
 ---
 
-For additional information, view other pages in the wiki. They are linked both on the right-hand side and at the bottom of each page. Information is available on other websites, as well. 
+For additional information, view other pages in the wiki. The content list is linked on the right-hand side of every page. Information is also available on other websites. 
 
-* The **[Behave website](https://www.frames.gov/behave/home)** contains additional information, including links to recordings of past webinars. 
+* The **[Behave website](https://www.frames.gov/behave/home)** contains additional information, including links to recordings of past webinars that describe the system and provide demonstrations of operation. 
 
 * There are two introductory courses on the Wildland Fire Learning Portal. Originally created as pre-work for Rx300 and S-490, anyone can self-register to take them at any time.
     * **[Behave v7 Surface and Crown Fire](https://www.wildlandfirelearningportal.net/course/view.php?id=4142)**
