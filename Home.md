@@ -4,11 +4,9 @@
 
 </div>
 
-The Behave Fire Modeling System version 7 (Behave<sup>7</sup> or B<sup>7</sup>) is a collection of models that describe wildland fire and the fire environment. The software has been completely redesigned, with a new interface and streamlined code. It is compatible with the Windows, macOS and Linux Operating Systems. Because of the many changes, Behave<sup>7</sup> is <u><b>not</b></u> backwards compatible, meaning that you cannot upload runs created in BehavePlus version 6 into Behave<sup>7</sup>.
+The Behave Fire Modeling System version 7 (Behave<sup>7</sup> or B<sup>7</sup>) is a collection of models that describe wildland fire and the fire environment. Behave<sup>7</sup> is flexible, producing tables, graphs, and diagrams of fire behavior (surface and crown fire rate of spread and flame length; fire growth; maximum spotting distance; probability of containment); and fire effects (scorch height and probability of mortality). It can be used for a variety of wildland fire management applications. The Behave<sup>7</sup> software has been completely redesigned, with a new interface and streamlined code. It is compatible with the Windows, macOS and Linux Operating Systems. It is the successor to BehavePlus Fire Modeling System versions 1-6 (2001-2025) for Windows and the original BEHAVE fire behavior prediction and fuel modeling system (1984-2001) for DOS. 
 
-Behave<sup>7</sup> is flexible, producing tables, graphs, and diagrams of fire behavior (surface and crown fire rate of spread and flame length; fire growth; maximum spotting distance; probability of containment); and fire effects (scorch height and probability of mortality). It can be used for a variety of wildland fire management applications. Behave<sup>7</sup> is the successor to the BehavePlus Fire Modeling System versions 1-6 (2001-2025) and BEHAVE fire behavior prediction and fuel modeling system (1984-2001).
-
-The Behave Fire Modeling System version 7 (Behave<sup>7</sup>) has been approved for use by all federal land management agencies. Let us know if you have issues installing it on your computer. We will work with the appropriate oversight group to get it approved.
+The Behave Fire Modeling System version 7 (Behave<sup>7</sup>) has been approved for use by all federal land management agencies and should be available from your Software Center. If you work for another agency and have issues installing it on your computer, we can work with the appropriate oversight group to try and get it approved for use.
 
 ---
 > [!Note]
