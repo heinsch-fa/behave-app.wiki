@@ -157,7 +157,7 @@ Morris, Glen A. 1987. A simple method for computing spotting distances from wind
 
 National Wildfire Coordinating Group. 2004. Fireline Handbook. PMS 410-1. Boise, ID.
 
-National Wildfire Coordinating Group. 2007. Basic Land Navigation. PMS 475. Boise, ID.
+National Wildfire Coordinating Group. 2016. Basic Land Navigation. PMS 475. Boise, ID. 172 p.
 
 Reinhardt, Elizabeth D.; Crookston, Nicholas L. 2003. The Fire and Fuels Extension to the Forest Vegetation Simulator. Gen. Tech. Rep. RMRS-GTR-116. Ogden, UT: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 209 p.
 
