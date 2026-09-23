@@ -22,9 +22,8 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 | 5 Southern California Coastal models **(name?)** | **ADD** |
 | Custom fire behavior fuel models | Burgan 1987 <br> Burgan and Rothermel 1984 |
 | Dynamic fuel load transfer | Burgan 1979 <br> Andrews 1986 <br> Burgan and Rothermel 1984 <br> Scott and Burgan 2005 |
-| Two fuel models, weighted rate of spread | Rothermel 1983 |
-| Two fuel models, harmonic mean | Fujioka 1985 |
-| Two fuel models, 2-dimensional expected spread | Finney 2003 |
+| Combining two fuel models, harmonic mean | Fujioka 1985 |
+| Combining two fuel models, 2-dimensional expected spread | Finney 2003 |
 | Chaparral special case fuel model | Rothermel and Philpot 1973 <br> Cohen 1986 |
 | Palmetto-gallberry special case fuel model | Hough and Albini 1978 |
 | Western aspen special case fuel model | Brown and Simmerman 1986 <br> Brown and Debyle 1987 |
@@ -50,7 +49,7 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 ## CONTAIN
 | **MODELS** | **REFERENCES** |
 | :--- | :--- |
-| Wildfire containment ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀| Albini and others 1978 <br> Fried and Fried 1996 <br> Fried and Fried 2010 <br> Finney and others 2025 <br> Trethewey and Finney (MS)⠀⠀ |
+| Wildfire containment ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀| Albini and others 1978 <br> Fried and Fried 1996 <br> Fried and Fried 2010 <br> Finney and others 2025+⠀⠀ |
 
 
 ## CALCULATORS
@@ -58,11 +57,11 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 | CALCULATOR | **MODELS** | **REFERENCES** |
 | :--- | :--- | :--- |
 | PROBABILITY OF IGNITION | Probability of ignition from firebrand | Schroeder 1969 |
-| 1-HOUR FUEL MOISTURE |  |  |
-| SLOPE FROM MAP MEASUREMENTS |  |  |
+| 1-HOUR FUEL MOISTURE | Fine Dead Fuel Moisture (Reference Fuel Moisture and Correction) | Rothermel 1983 |
+| SLOPE FROM MAP MEASUREMENTS | Calculation using Map Distance, # Contour Intervals, Contour Interval  | As shown in NWCG 2007+ |
 | VAPOR PRESSURE DEFICIT |  |  |
 | RELATIVE HUMIDITY |  |  |
-| SAFE SEPARATION DISTANCE <br> & SAFETY ZONE SIZE |  |  |
+| SAFE SEPARATION DISTANCE & SAFETY ZONE SIZE |  |  |
 
 
 ### References cited in the tables above
@@ -157,6 +156,8 @@ Lutes, Duncan C. 2013. FOFEM 6.0 User's Guide. Unpublished report on file at: U.
 Morris, Glen A. 1987. A simple method for computing spotting distances from wind-driven surface fires. Res. Note. INT-374. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station. 6 p.
 
 National Wildfire Coordinating Group. 2004. Fireline Handbook. PMS 410-1. Boise, ID.
+
+National Wildfire Coordinating Group. 2007. Basic Land Navigation. PMS 475. Boise, ID.
 
 Reinhardt, Elizabeth D.; Crookston, Nicholas L. 2003. The Fire and Fuels Extension to the Forest Vegetation Simulator. Gen. Tech. Rep. RMRS-GTR-116. Ogden, UT: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 209 p.
 
