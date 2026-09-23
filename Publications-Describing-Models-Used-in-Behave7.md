@@ -18,8 +18,8 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 | Wind speed at 10-meters adjusted to 20-feet | Turner and Lawson 1978 <br> Lawson and Armitage 2008 |
 | 13 standard fire behavior fuel models | Rothermel 1972 <br> Albini 1976b <br> Anderson 1982 |
 | 40 standard fire behavior fuel models | Scott and Burgan 2005 |
-| 19 Mediterranean fuel models | ADD |
-| 5 Southern California Coastal models (name?) | ADD |
+| 19 Mediterranean fuel models | **ADD** |
+| 5 Southern California Coastal models **(name?)** | **ADD** |
 | Custom fire behavior fuel models | Burgan 1987 <br> Burgan and Rothermel 1984 |
 | Dynamic fuel load transfer | Burgan 1979 <br> Andrews 1986 <br> Burgan and Rothermel 1984 <br> Scott and Burgan 2005 |
 | Two fuel models, weighted rate of spread | Rothermel 1983 |
@@ -33,6 +33,7 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 | Spotting distance from active crown fire | Albini and others 2012 |
 | Spotting distance from a burning pile | Albini 1981 |
 | Spotting distance from a wind-driven surface fire | Albini 1983a <br> Albini 1983b <br> Chase 1984 <br> Morris 1987 |
+| Elliptical fire size and shape, area, perimeter, length-to-width ratio | Anderson 1983 <br> Andrews 1986 |
 
 ## CROWN
 | **MODELS** | **REFERENCES** |
