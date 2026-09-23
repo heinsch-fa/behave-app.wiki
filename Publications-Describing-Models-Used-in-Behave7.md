@@ -49,14 +49,14 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 ## CONTAIN
 | **MODELS** | **REFERENCES** |
 | :--- | :--- |
-|  |  |
+| Fire containment | Albini and others 1978 <br> Fried and Fried 1996 <br> Trethewey (unpublished) |
 
 
 ## CALCULATORS
 ### PROBABILITY OF IGNITION
 | CALCULATOR | **MODELS** | **REFERENCES** |
 | :--- | :--- | :--- |
-| PROBABILITY OF IGNITION | Probability of ignition from firebrand | (Schroeder 1969) |
+| PROBABILITY OF IGNITION | Probability of ignition from firebrand | Schroeder 1969 |
 | 1-HOUR FUEL MOISTURE |  |  |
 | SLOPE FROM MAP MEASUREMENTS |  |  |
 | VAPOR PRESSURE DEFICIT |  |  |
