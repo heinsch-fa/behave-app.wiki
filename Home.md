@@ -10,7 +10,7 @@ The Behave Fire Modeling System version 7 (Behave<sup>7</sup>) has been approved
 
 ---
 > [!Note]
-> **Calculations:** _To open a website in a new window, click <b>Ctrl</b> and then the link._
+> **Links:** _To open a link below in a new window, click <b>Ctrl</b> and then the link._
 ---
 
 For additional information, view other pages in the wiki. They are linked both on the right-hand side and at the bottom of each page. Information is available on other websites, as well. 
