@@ -22,7 +22,7 @@ The original 4,200 word Introduction
 * [[License]]
 
 ### Additional Information (COMING SOON)
-* [[Publications]] related to the code used in Behave<sup>7</sup>
+* [[Publications: Models Used in Behave7]] related to the code used in Behave<sup>7</sup>
 * [[Known Bugs]] _**(No Content)**_
 * [[Change Log]] _**(No Content)**_
 * [[Summary of Changes]] _**(No Content)**_
