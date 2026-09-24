@@ -37,7 +37,14 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 ## CROWN
 | **MODELS** | **REFERENCES** |
 | :--- | :--- |
-|  |  |
+| Critical surface intensity needed for transition from surface to crown fire | Van Wagner 1977 |
+| Transition to crown fire, relationship of surface fire intensity and critical surface ⠀<br> fire intensity | Van Wagner 1989 <br> Van Wagner 1993 <br> Finney 1998 <br> Scott and Reinhardt 2001 |
+| Crown fire rate of spread, area, and perimeter | Rothermel 1991 |
+| Critical crown fire rate of spread, needed for an active crown fire | Van Wagner 1977 |
+| Active crown fire condition, relationship of crown fire rate of spread and critical <br> crown fire rate of spread | Van Wagner 1989 <br> Van Wagner 1993 <br> Finney 1998 <br> Scott and Reinhardt 2001 |
+| Fire type: surface, torching, conditional crown, crowning | Van Wagner 1993 <br> Finney 1998 <br> Scott and Reinhardt 2001⠀⠀⠀ |
+| Crown fire flame length | Thomas 1963 |
+| Crown fire intensity | Rothermel 1991 |
 
 
 ## MORTALITY (SCORCH, MORTALITY)
