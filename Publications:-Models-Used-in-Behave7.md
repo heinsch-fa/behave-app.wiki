@@ -4,7 +4,7 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 
 | **MODELS** | **REFERENCES** |
 | :--- | :--- |
-| _**etc**_ Surface head fire rate of spread, reaction intensity, <br> characteristic dead fuel moisture, live fuel moisture of extinction, etc. | Rothermel 1972 <br> Albini 1976a <br> Finney 1998 |
+| _**etc???**_ Surface head fire rate of spread, reaction intensity, <br> characteristic dead fuel moisture, live fuel moisture of extinction, etc. | Rothermel 1972 <br> Albini 1976a <br> Finney 1998 <br> Andrews 2018 |
 | Fireline intensity, flame length | Byram 1959 <br> Albini 1976b |
 | Surface fire flame residence time (to calculate fireline intensity) | Anderson 1969 |
 | Direction of maximum spread | Rothermel 1983 <br> Finney 1998 |
@@ -74,7 +74,7 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 ### References cited in the tables above
 Albini, Frank A. 1976a. Computer-based models of wildland fire behavior: a user's manual. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 68 p.
 
-Albini, Frank A. 1976b. Estimating wildfire behavior and effects. Gen. Tech. Rep. INT-30. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 97 p.
+Albini, Frank A. 1976b. Estimating wildfire behavior and effects. Gen. Tech. Rep. INT-30. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 97 p. [Link on TreeSearch](https://research.fs.usda.gov/treesearch/29574)
 
 Albini, Frank A. 1979. Spot fire distance from burning trees -- a predictive model. Gen. Tech. Rep. INT-56. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 73 p.
 
@@ -82,9 +82,9 @@ Albini, Frank A. 1981. Spot fire distance from isolated sources -- extensions of
 
 Albini, Frank A. 1983a. Potential spotting distance from wind-driven surface fires. Res. Pap. INT-309. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 27 p.
 
-Albini, Frank A. 1983b. Transport of firebrands by line thermals. Combustion Science and Technology. 32: 277-288.
+Albini, Frank A. 1983b. Transport of firebrands by line thermals. Combustion Science and Technology. 32: 277-288. [DOI: 10.1080/00102208308923662](https://doi.org/10.1080/00102208308923662)
 
-Albini, Frank A.; Alexander, Martin E.; Cruz, Miguel G. 2012. A mathematical model for predicting the maximum potential spotting distance from a crown fire. International Journal of Wildland Fire. 21(5): 609-627.
+Albini, Frank A.; Alexander, Martin E.; Cruz, Miguel G. 2012. A mathematical model for predicting the maximum potential spotting distance from a crown fire. International Journal of Wildland Fire. 21(5): 609-627. [DOI: 10.1071/WF11020](https://doi.org/10.1071/WF11020)
 
 Albini, Frank A.; Baughman, Robert G. 1979. Estimating windspeeds for predicting wildland fire behavior. Res. Pap. INT-221. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 12 p.
 
@@ -92,35 +92,37 @@ Albini, Frank A.; Brown, James K. 1978. Predicting slash depth for fire modeling
 
 Albini, Frank A.; Korovin, G. N.; Gorovaya, E. H. 1978. Mathematical analysis of forest fire suppression. Res. Pap. INT-207. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 19 p.
 
-Anderson, Hal E. 1969. Heat transfer and fire spread. Res. Pap. INT-69. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 20 p.
+Anderson, Hal E. 1969. Heat transfer and fire spread. Res. Pap. INT-69. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 20 p. [Link on TreeSerch](https://research.fs.usda.gov/treesearch/40489)
 
 Anderson, Hal E. 1982. Aids to determining fuel models for estimating fire behavior. Gen. Tech. Rep. INT-122. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 22 p.
 
 Anderson, Hal E. 1983. Predicting wind-driven wild land fire size and shape. Res. Pap. INT-305. Ogden, Utah: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 26 p.
 
-Andrews, Patricia L. 1986. BEHAVE: fire behavior prediction and fuel modeling system--BURN Subsystem, Part 1. Gen. Tech. Rep. INT-194. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station. 130 p.
+Andrews, Patricia L. 1986. BEHAVE: fire behavior prediction and fuel modeling system--BURN Subsystem, Part 1. Gen. Tech. Rep. INT-194. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station. 130 p. [DOI: 10.2737/INT-GTR-194}(https://doi.org/10.2737/INT-GTR-194)
 
-_**KEEP? DELETE?**_ Andrews, Patricia L. 2007. BehavePlus fire modeling system: past, present, and future. In: Proceedings of Seventh Symposium on Fire and Forest Meteorology; 2007 October 23-25; Bar Harbor, ME. Boston, MA: American Meteorological Society. 13 p.
+_**KEEP? DELETE?**_ Andrews, Patricia L. 2007. BehavePlus fire modeling system: past, present, and future. In: Proceedings of Seventh Symposium on Fire and Forest Meteorology; 2007 October 23-25; Bar Harbor, ME. Boston, MA: American Meteorological Society. 13 p. [Link on TreeSearch](https://research.fs.usda.gov/treesearch/31549)
 
-Andrews, Patricia L. 2012. Modeling wind adjustment factor and midflame wind speed for Rothermel's surface fire spread model. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 39 p.
+Andrews, Patricia L. 2012. Modeling wind adjustment factor and midflame wind speed for Rothermel's surface fire spread model. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 39 p. [DOI: 10.2737/RMRS-GTR-266](https://doi.org/10.2737/RMRS-GTR-266)
 
-Andrews, Patricia L. 2014. Current status and future needs of the BehavePlus Fire Modeling System. International Journal of Wildland Fire. 23(1): 21-33.
+Andrews, Patricia L. 2014. Current status and future needs of the BehavePlus Fire Modeling System. International Journal of Wildland Fire. 23(1): 21-33. [DOI: 10.1071/WF12167](https://doi.org/10.1071/WF12167)
 
-Andrews, Patricia L.; Anderson, Stuart A.J.; Anderson, Wendy R. 2006. Evaluation of a dynamic load transfer function using grassland curing data. In: Andrews, Patricia L.; Butler, Bret W., comps. Fuels management-how to measure success: Conference Proceedings. 2006 March 28-30; Portland, OR. Proc. RMRS-P-41. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 381-394.
+Andrews, Patricia L. 2018. The Rothermel surface fire spread model and associated developments: A comprehensive explanation. Gen. Tech. Rep. RMRS-GTR-371. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 121 p. [DOI: 10.2737/RMRS-GTR-371](https://doi.org/10.2737/RMRS-GTR-371)
 
-Andrews, Patricia L.; Cruz, Miguel G.; Rothermel, Richard C. 2013. Examination of the wind speed limit function in the Rothermel surface fire spread model. International Journal of Wildland Fire. 22(7): 959-969.
+Andrews, Patricia L.; Anderson, Stuart A.J.; Anderson, Wendy R. 2006. Evaluation of a dynamic load transfer function using grassland curing data. In: Andrews, Patricia L.; Butler, Bret W., comps. Fuels management-how to measure success: Conference Proceedings. 2006 March 28-30; Portland, OR. Proc. RMRS-P-41. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 381-394. [Link on TreeSearch](https://research.fs.usda.gov/treesearch/25963)
+
+Andrews, Patricia L.; Cruz, Miguel G.; Rothermel, Richard C. 2013. Examination of the wind speed limit function in the Rothermel surface fire spread model. International Journal of Wildland Fire. 22(7): 959-969. [DOI: 10.1071/WF12122](https://doi.org/10.1071/WF12122)
 
 Baughman, Robert G.; Albini, Frank A. 1980. Estimating midflame windspeeds. In: Martin, R.E.; Edmonds, R.L.; Faulkner, D.A.; Harrington, J.B.; Fuquay, D.M.; Stocks, B.J.; Barr, S., eds. Proceedings of the Sixth Conference on Fire and Forest Meteorology; 1980 April 22-24; Seattle, WA. Washington DC: Society of American Foresters: 88-92.
 
-Bradshaw, Larry S.; Deeming, John E.; Burgan, Robert E.; Cohen, Jack D., comps. 1983. The 1978 National Fire-Danger Rating System: technical documentation. Gen. Tech. Rep. INT-169. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 44 p.
+Bradshaw, Larry S.; Deeming, John E.; Burgan, Robert E.; Cohen, Jack D., comps. 1983. The 1978 National Fire-Danger Rating System: technical documentation. Gen. Tech. Rep. INT-169. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 44 p. [Link on Treesearch](https://doi.org/10.2737/INT-GTR-169)
 
-_**KEEP? DELETE?**_ Brown, James K. 1974. Handbook for inventorying downed woody material. Gen. Tech. Rep. INT-16. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 24 p.
+_**KEEP? DELETE?**_ Brown, James K. 1974. Handbook for inventorying downed woody material. Gen. Tech. Rep. INT-16. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 24 p. [Link on Treesearch](https://research.fs.usda.gov/treesearch/28647)
 
-Brown, James K.; Debyle, Norbert V. 1987. Fire damage, mortality, and suckering in aspen. Canadian Journal of Forest Research. 17(9): 1100-1109.
+Brown, James K.; Debyle, Norbert V. 1987. Fire damage, mortality, and suckering in aspen. Canadian Journal of Forest Research. 17(9): 1100-1109. [DOI: 10.1139/x87-168](https://doi.org/10.1139/x87-168)
 
-Brown, James K.; Simmerman, Dennis G. 1986. Appraising fuels and flammability in western aspen: a prescribed fire guide. Gen. Tech. Rep. INT-205. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station. 48 p.
+Brown, James K.; Simmerman, Dennis G. 1986. Appraising fuels and flammability in western aspen: a prescribed fire guide. Gen. Tech. Rep. INT-205. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station. 48 p. [DOI: 10.2737/INT-GTR-205](https://doi.org/10.2737/INT-GTR-205)
 
-Broyles, George. 2011. Fireline Production Rates. 1151 1805-SDTDC. San Dimas, CA: U.S. Department of Agriculture, Forest Service, San Dimas Technology and Development Center. 19 p.
+Broyles, George. 2011. Fireline Production Rates. 1151 1805-SDTDC. San Dimas, CA: U.S. Department of Agriculture, Forest Service, San Dimas Technology and Development Center. 19 p. [Link to NTDP, USFS](https://www.fs.usda.gov/t-d/pubs//pdf/11511805.pdf)
 
 Burgan, Robert E. 1979. Estimating live fuel moisture for the 1978 National Fire Danger Rating System. Res. Pap. INT-226. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 16 p.
 
@@ -165,7 +167,7 @@ Fujioka, Francis M. 1985. Estimating wildland fire rate of spread in a spatially
 
 Hood, Sharon M.; McHugh, Charles; Ryan, Kevin C.; Reinhardt, Elizabeth; Smith, Sheri. 2007. Evaluation of a post-fire tree mortality model for western U.S. conifers. International Journal of Wildland Fire. 16: 679-689.
 
-Hough, Walter A.; Albini, Frank A. 1978. Predicting fire behavior in palmetto-gallberry fuel complexes. Res. Pap. SE-174. Asheville, NC: U.S. Department of Agriculture, Forest Service, Southeastern Forest Experiment Station. 44 p.
+Hough, Walter A.; Albini, Frank A. 1978. Predicting fire behavior in palmetto-gallberry fuel complexes. Res. Pap. SE-174. Asheville, NC: U.S. Department of Agriculture, Forest Service, Southeastern Forest Experiment Station. 44 p. [Link on TreeSearch](https://research.fs.usda.gov/treesearch/45139)
 
 Jimenez, Dan. 2023. The Safe Separation Distance Evaluator: Is my safety zone big enough? Science You Can Use (in 5 Minutes), February 2023. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 2 p.
 
@@ -180,6 +182,8 @@ Morris, Glen A. 1987. A simple method for computing spotting distances from wind
 _**KEEP? DELETE?**_ National Wildfire Coordinating Group. 2004. Fireline Handbook. PMS 410-1. Boise, ID.
 
 National Wildfire Coordinating Group. 2016. Basic Land Navigation. PMS 475. Boise, ID. 172 p.
+
+National Wildfire Coordinating Group Fuels Management Committee. 2021. Fireline Production Tables. PMS 210 (Discontinued). Boise, ID. 172 p. [Link to NTDP, USFS](https://www.fs.usda.gov/t-d/nwcg/files/NWCG_production_tables_2021.pdf)
 
 Reinhardt, Elizabeth D.; Crookston, Nicholas L. 2003. The Fire and Fuels Extension to the Forest Vegetation Simulator. Gen. Tech. Rep. RMRS-GTR-116. Ogden, UT: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 209 p.
 
@@ -201,7 +205,7 @@ Schroeder, Mark J., & Buck, Charles C. (1970). Fire weather: A guide for applica
 
 _**KEEP? DELETE?**_ Scott, Joe H.; Burgan, Robert E. 2005. Standard fire behavior fuel models: a comprehensive set for use with Rothermel's surface fire spread model. Gen. Tech. Rep. RMRS-GTR-153. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 72 p.
 
-Scott, Joe H.; Reinhardt, Elizabeth D. 2001. Assessing crown fire potential by linking models of surface and crown fire behavior. Res. Pap. RMRS-RP-29. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 59 p.
+Scott, Joe H.; Reinhardt, Elizabeth D. 2001. Assessing crown fire potential by linking models of surface and crown fire behavior. Res. Pap. RMRS-RP-29. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 59 p. [DOI: 10.2737/RMRS-RP-29](https://doi.org/10.2737/RMRS-RP-29)
 
 Scott, Joe H.; Reinhardt, Elizabeth D. 2005. Stereo photo guide for estimating canopy fuel characteristics in conifer stands. Gen. Tech. Rep. RMRS-GTR-145. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 49 p.
 
