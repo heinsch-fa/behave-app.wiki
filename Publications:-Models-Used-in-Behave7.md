@@ -72,6 +72,10 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 
 
 ### References cited in the tables above
+---
+> [!NOTE]
+> **Web Links:** Links to the reference documents are provided where possible.
+---
 Albini, Frank A. 1976a. Computer-based models of wildland fire behavior: a user's manual. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 68 p.
 
 Albini, Frank A. 1976b. Estimating wildfire behavior and effects. Gen. Tech. Rep. INT-30. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 97 p. [Link on TreeSearch](https://research.fs.usda.gov/treesearch/29574)
