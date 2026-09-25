@@ -4,10 +4,10 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 
 | **MODELS** | **REFERENCES** |
 | :--- | :--- |
-| Surface head fire rate of spread, reaction intensity, <br> characteristic dead fuel moisture, live fuel moisture of extinction, etc. | Rothermel 1972 <br> Albini 1976a <br> Finney 1998 |
+| _**etc**_ Surface head fire rate of spread, reaction intensity, <br> characteristic dead fuel moisture, live fuel moisture of extinction, etc. | Rothermel 1972 <br> Albini 1976a <br> Finney 1998 |
 | Fireline intensity, flame length | Byram 1959 <br> Albini 1976b |
 | Surface fire flame residence time (to calculate fireline intensity) | Anderson 1969 |
-| Direction of maximum spread | Finney 1998 <br> Rothermel 1983 |
+| Direction of maximum spread | Rothermel 1983 <br> Finney 1998 |
 | Spread in direction from ignition point (point source fire) | Andrews 1986 |
 | Spread in direction from fire perimeter (normal to perimeter) | Catchpole and others 1982 |
 | Flame length based on flaming segment in direction from ignition point⠀⠀⠀⠀⠀⠀ | Andrews 1986 |
@@ -20,8 +20,8 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 | 40 standard fire behavior fuel models | Scott and Burgan 2005 |
 | 19 Mediterranean fuel models | **ADD** |
 | 5 Southern California Coastal models **(name?)** | **ADD** |
-| Custom fire behavior fuel models | Burgan 1987 <br> Burgan and Rothermel 1984 |
-| Dynamic fuel load transfer | Burgan 1979 <br> Andrews 1986 <br> Burgan and Rothermel 1984 <br> Scott and Burgan 2005 |
+| Custom fire behavior fuel models | Burgan and Rothermel 1984 <br> Burgan 1987 |
+| Dynamic fuel load transfer | Burgan 1979 <br> Bradshaw and others 1983 <br> Burgan and Rothermel 1984 <br> Andrews 1986 <br> Scott and Burgan 2005 <br> Andrews and others 2006 |
 | Combining two fuel models, harmonic mean | Fujioka 1985 |
 | Combining two fuel models, 2-dimensional expected spread | Finney 2003 |
 | Chaparral special case fuel model | Rothermel and Philpot 1973 <br> Cohen 1986 |
@@ -100,7 +100,7 @@ Anderson, Hal E. 1983. Predicting wind-driven wild land fire size and shape. Res
 
 Andrews, Patricia L. 1986. BEHAVE: fire behavior prediction and fuel modeling system--BURN Subsystem, Part 1. Gen. Tech. Rep. INT-194. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station. 130 p.
 
-Andrews, Patricia L. 2007. BehavePlus fire modeling system: past, present, and future. In: Proceedings of Seventh Symposium on Fire and Forest Meteorology; 2007 October 23-25; Bar Harbor, ME. Boston, MA: American Meteorological Society. 13 p.
+_**KEEP? DELETE?**_ Andrews, Patricia L. 2007. BehavePlus fire modeling system: past, present, and future. In: Proceedings of Seventh Symposium on Fire and Forest Meteorology; 2007 October 23-25; Bar Harbor, ME. Boston, MA: American Meteorological Society. 13 p.
 
 Andrews, Patricia L. 2012. Modeling wind adjustment factor and midflame wind speed for Rothermel's surface fire spread model. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 39 p.
 
@@ -114,7 +114,7 @@ Baughman, Robert G.; Albini, Frank A. 1980. Estimating midflame windspeeds. In: 
 
 Bradshaw, Larry S.; Deeming, John E.; Burgan, Robert E.; Cohen, Jack D., comps. 1983. The 1978 National Fire-Danger Rating System: technical documentation. Gen. Tech. Rep. INT-169. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 44 p.
 
-Brown, James K. 1974. Handbook for inventorying downed woody material. Gen. Tech. Rep. INT-16. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 24 p.
+_**KEEP? DELETE?**_ Brown, James K. 1974. Handbook for inventorying downed woody material. Gen. Tech. Rep. INT-16. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 24 p.
 
 Brown, James K.; Debyle, Norbert V. 1987. Fire damage, mortality, and suckering in aspen. Canadian Journal of Forest Research. 17(9): 1100-1109.
 
@@ -146,7 +146,7 @@ Cohen, Jack D. 1986. Estimating fire behavior with FIRECAST: user's manual. Gen.
 
 Finney, Mark A. 1998. FARSITE: Fire Area Simulator-model development and evaluation . Res. Pap. RMRS-RP-4, Revised 2004, Ogden, UT: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 47 p.
 
-Finney, Mark A. 2002. Fire growth using minimum travel time methods. Canadian Journal of Forest Research. 32: 1420-1424.
+_**KEEP? DELETE?**_ Finney, Mark A. 2002. Fire growth using minimum travel time methods. Canadian Journal of Forest Research. 32: 1420-1424.
 
 Finney, Mark A. 2003. Calculation of fire spread rates across random landscapes. International Journal of Wildland Fire. 12: 167-174.
 
@@ -160,17 +160,15 @@ Hough, Walter A.; Albini, Frank A. 1978. Predicting fire behavior in palmetto-ga
 
 Jimenez, Dan. 2023. The Safe Separation Distance Evaluator: Is my safety zone big enough? Science You Can Use (in 5 Minutes), February 2023. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 2 p.
 
-Jolly, William M. 2005. Sensitivity of a fire behavior model to changes in live fuel moisture. In: Proceedings of the Sixth Symposium on Fire and Forest Meteorology; 2005 October 25-27; Canmore, AB, Canada. Boston, MA: American Meteorological Society. 5 p.
-
-Latham, Don J.; Schlieter, Joyce A. 1989. Ignition probabilities of wildland fuels based on simulated lightning discharges. Res. Pap. INT-411. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station. 16 p.
+_**KEEP? DELETE?**_ Jolly, William M. 2005. Sensitivity of a fire behavior model to changes in live fuel moisture. In: Proceedings of the Sixth Symposium on Fire and Forest Meteorology; 2005 October 25-27; Canmore, AB, Canada. Boston, MA: American Meteorological Society. 5 p.
 
 Lawson, Bruce D.; Armitage, O. Brad. 2008. Weather guide for the Canadian forest fire danger rating system. Edmonton, AB, Canada: National Resources Canada, Canadian Forest Service, Northern Forestry Centre. 73 p.
 
-Lutes, Duncan C. 2013. FOFEM 6.0 User's Guide. Unpublished report on file at: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station, Missoula, MT. 66 p.
+_**UPDATE**_ Lutes, Duncan C. 2013. FOFEM 6.0 User's Guide. Unpublished report on file at: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station, Missoula, MT. 66 p.
 
 Morris, Glen A. 1987. A simple method for computing spotting distances from wind-driven surface fires. Res. Note. INT-374. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station. 6 p.
 
-National Wildfire Coordinating Group. 2004. Fireline Handbook. PMS 410-1. Boise, ID.
+_**KEEP? DELETE?**_ National Wildfire Coordinating Group. 2004. Fireline Handbook. PMS 410-1. Boise, ID.
 
 National Wildfire Coordinating Group. 2016. Basic Land Navigation. PMS 475. Boise, ID. 172 p.
 
@@ -192,7 +190,7 @@ Schroeder, Mark J. 1969. Ignition probability. Unpublished report on file at: U.
 
 Schroeder, Mark J., & Buck, Charles C. (1970). Fire weather: A guide for application of meteorological information to forest fire control operations (Agriculture Handbook 360). U.S. Department of Agriculture, Forest Service. 229 p. https://www.nwcg.gov/publications/pms425-1/fire-weather-pms-425-1
 
-Scott, Joe H.; Burgan, Robert E. 2005. Standard fire behavior fuel models: a comprehensive set for use with Rothermel's surface fire spread model. Gen. Tech. Rep. RMRS-GTR-153. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 72 p.
+_**KEEP? DELETE?**_ Scott, Joe H.; Burgan, Robert E. 2005. Standard fire behavior fuel models: a comprehensive set for use with Rothermel's surface fire spread model. Gen. Tech. Rep. RMRS-GTR-153. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 72 p.
 
 Scott, Joe H.; Reinhardt, Elizabeth D. 2001. Assessing crown fire potential by linking models of surface and crown fire behavior. Res. Pap. RMRS-RP-29. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 59 p.
 
