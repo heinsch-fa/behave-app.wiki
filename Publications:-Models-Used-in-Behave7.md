@@ -66,7 +66,7 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 | PROBABILITY OF IGNITION | Probability of ignition from firebrand⠀⠀⠀ | Schroeder 1969 |
 | 1-HOUR FUEL MOISTURE | Fine Dead Fuel Moisture <br> (Reference Fuel Moisture and  <br> Correction) | Rothermel 1983 |
 | SLOPE FROM MAP MEASUREMENTS | Calculation using Map Distance, <br> Contour Interval, # Contours  | As described in NWCG 2016⠀ |
-| VAPOR PRESSURE DEFICIT |  |  |
+| VAPOR PRESSURE DEFICIT | Calculation using  | As described in <br> Sellers 1965 |
 | RELATIVE HUMIDITY | Calculation using Dry Bulb and <br> Wet Bulb Temperature | As described in <br> Schroeder and Buck (1970) |
 | SAFE SEPARATION DISTANCE <br> & SAFETY ZONE SIZE | Calculation using Wind Speed, Slope, <br> Vegetation Height, Burn Conditions. <br> Includes both radiant and convective <br> heating | Butler 2014 <br> Campbell and others 2016 <br> Campbell and others 2022 <br> Jimenez 2023 |
 
@@ -106,9 +106,9 @@ Andrews, Patricia L. 2012. Modeling wind adjustment factor and midflame wind spe
 
 Andrews, Patricia L. 2014. Current status and future needs of the BehavePlus Fire Modeling System. International Journal of Wildland Fire. 23(1): 21-33.
 
-Andrews, Patricia L.; Cruz, Miguel G.; Rothermel, Richard C. 2013. Examination of the wind speed limit function in the Rothermel surface fire spread model. International Journal of Wildland Fire. 22(7): 959-969.
-
 Andrews, Patricia L.; Anderson, Stuart A.J.; Anderson, Wendy R. 2006. Evaluation of a dynamic load transfer function using grassland curing data. In: Andrews, Patricia L.; Butler, Bret W., comps. Fuels management-how to measure success: Conference Proceedings. 2006 March 28-30; Portland, OR. Proc. RMRS-P-41. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 381-394.
+
+Andrews, Patricia L.; Cruz, Miguel G.; Rothermel, Richard C. 2013. Examination of the wind speed limit function in the Rothermel surface fire spread model. International Journal of Wildland Fire. 22(7): 959-969.
 
 Baughman, Robert G.; Albini, Frank A. 1980. Estimating midflame windspeeds. In: Martin, R.E.; Edmonds, R.L.; Faulkner, D.A.; Harrington, J.B.; Fuquay, D.M.; Stocks, B.J.; Barr, S., eds. Proceedings of the Sixth Conference on Fire and Forest Meteorology; 1980 April 22-24; Seattle, WA. Washington DC: Society of American Foresters: 88-92.
 
@@ -197,6 +197,8 @@ Scott, Joe H.; Burgan, Robert E. 2005. Standard fire behavior fuel models: a com
 Scott, Joe H.; Reinhardt, Elizabeth D. 2001. Assessing crown fire potential by linking models of surface and crown fire behavior. Res. Pap. RMRS-RP-29. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 59 p.
 
 Scott, Joe H.; Reinhardt, Elizabeth D. 2005. Stereo photo guide for estimating canopy fuel characteristics in conifer stands. Gen. Tech. Rep. RMRS-GTR-145. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 49 p.
+
+Sellers, William D. 1965. Physical Climatology. Chicago, IL. The University of Chicago Press. 272 p.
 
 Thomas, Philip H. 1963. The size of flames from natural fires. In: Proceedings, 9th International Symposium on Combustion; 1962; Ithaca, NY: Academic Press: 844-859.
 
