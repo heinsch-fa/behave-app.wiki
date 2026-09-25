@@ -8,18 +8,18 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 | Fireline intensity, flame length | Byram 1959 <br> Albini 1976b |
 | Surface fire flame residence time (to calculate fireline intensity) | Anderson 1969 |
 | Direction of maximum spread | Rothermel 1983 <br> Finney 1998 |
-| Spread in direction from ignition point (point source fire) | Andrews 1986 |
+| _**KEEP? DELETE?**_ Spread in direction from ignition point (point source fire) | Andrews 1986 |
 | Spread in direction from fire perimeter (normal to perimeter) | Catchpole and others 1982 |
-| Flame length based on flaming segment in direction from ignition point⠀⠀⠀⠀⠀⠀ | Andrews 1986 |
+| _**KEEP? DELETE?**_ Flame length based on flaming segment in direction from ignition point⠀⠀⠀⠀⠀⠀ | Andrews 1986 |
 | Flame length based on flaming segment perpendicular to perimeter | Catchpole and others 1982 <br> Catchpole and <br> others 1992 |
 | Effective wind speed | Albini 1976b |
-| Wind speed limit function | Rothermel 1972 <br> Andrews and others 2013 |
+| Wind speed limit | Rothermel 1972 <br> Andrews and others 2013 |
 | Wind adjustment factor | Albini and Baughman 1979 <br> Baughman and Albini 1980 <br> Rothermel 1983 <br> Andrews 2012 |
 | Wind speed at 10-meters adjusted to 20-feet | Turner and Lawson 1978 <br> Lawson and Armitage 2008 |
 | 13 standard fire behavior fuel models | Rothermel 1972 <br> Albini 1976b <br> Anderson 1982 |
 | 40 standard fire behavior fuel models | Scott and Burgan 2005 |
-| 19 Mediterranean fuel models | **ADD** |
-| 5 Southern California Coastal models **(name?)** | **ADD** |
+| 18 Mediterranean fuel models | **ADD** |
+| ⠀5 fire behavior fuel models for chaparral and coastal sage | Weiss 1997 |
 | Custom fire behavior fuel models | Burgan and Rothermel 1984 <br> Burgan 1987 |
 | Dynamic fuel load transfer | Burgan 1979 <br> Bradshaw and others 1983 <br> Burgan and Rothermel 1984 <br> Andrews 1986 <br> Scott and Burgan 2005 <br> Andrews and others 2006 |
 | Combining two fuel models, harmonic mean | Fujioka 1985 |
@@ -57,7 +57,7 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 | **MODELS** | **REFERENCES** |
 | :--- | :--- |
 | Fire containment ⠀⠀⠀⠀  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀| Albini and others 1978 <br> Fried and Fried 1996 <br> Fried and Fried 2010 <br> Finney and others 2025 |
-
+| Fireline Production Rates | Broyles 2013 |
 
 ## CALCULATORS
 ### PROBABILITY OF IGNITION
@@ -120,6 +120,8 @@ Brown, James K.; Debyle, Norbert V. 1987. Fire damage, mortality, and suckering 
 
 Brown, James K.; Simmerman, Dennis G. 1986. Appraising fuels and flammability in western aspen: a prescribed fire guide. Gen. Tech. Rep. INT-205. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station. 48 p.
 
+Broyles, George. 2011. Fireline Production Rates. 1151 1805-SDTDC. San Dimas, CA: U.S. Department of Agriculture, Forest Service, San Dimas Technology and Development Center. 19 p.
+
 Burgan, Robert E. 1979. Estimating live fuel moisture for the 1978 National Fire Danger Rating System. Res. Pap. INT-226. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 16 p.
 
 Burgan, Robert E. 1987. Concepts and interpreted examples in advanced fuel modeling. Gen. Tech. Rep. INT-238. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station. 40 p.
@@ -143,6 +145,9 @@ Chase, Carolyn H. 1981. Spot fire distance equations for pocket calculators. Res
 Chase, Carolyn H. 1984. Spotting distance from wind-driven surface fires -- extensions of equations for pocket calculators. Res. Note. INT-349. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 21 p.
 
 Cohen, Jack D. 1986. Estimating fire behavior with FIRECAST: user's manual. Gen. Tech. Rep. PSW-90. Berkeley, CA: U.S. Department of Agriculture, Forest Service, Pacific Southwest Forest and Range Experiment Station. 11 p.
+
+Fernandes, Paulo and Guedes, Cláudia. 2011. Fichas-tipo das relações entre o fogo e a floresta Portuguesa (Standard sheets on the relationship
+between fire and the Portuguese forest). Vila Real, Portugal. Universidade de Trás-os-Montes e Alto Douro. 9 p.
 
 Finney, Mark A. 1998. FARSITE: Fire Area Simulator-model development and evaluation . Res. Pap. RMRS-RP-4, Revised 2004, Ogden, UT: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 47 p.
 
@@ -214,5 +219,6 @@ Van Wagner, Charles E. 1993. Prediction of crown fire behavior in two stands of 
 
 Wang, G. Geoff; Wangen, Steve; Reinhardt, Elizabeth; Waldrop, Thomas A.; Outcalt, Kenneth W.; Walker, Joan L.: Brockway, Dale G.; Haywood, James D.; Hiers, J. Kevin. 2007. Modify FOFEM for use in the Coastal Plain Region of the Southeastern US. Program Report 5-4-3-06. Joint Fire Science Program. 78 p.
 
+Weiss, David. 1997. Fuel modeling efforts for chaparral. California Fuels Committee, Resource Management: The Fire Element; Spring/Summer 1997. 2 p.
 
 
