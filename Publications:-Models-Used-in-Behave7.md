@@ -1,10 +1,10 @@
 The Behave fire behavior modeling system version 7 consists of code derived from decades of scientific research, which is described in the following publications. All of the models included in Behave<sup>7</sup> are listed here, separated by module. Citations are included in the list with full references at the bottom of the page. This list has been adapted from Andrews (2014), which was current through version 5. Additional models and modifications incorporated in versions 6 and 7 have been added.
 
-## SURFACE (SURFACE, SPOT, IGNITE)
+## SURFACE
 
 | **MODELS** | **REFERENCES** |
 | :--- | :--- |
-| Surface head fire rate of spread, reaction intensity, <br> characteristic dead fuel moisture, live fuel moisture of extinction, etc. | Rothermel 1972 <br> Albini 1976a |
+| Surface head fire rate of spread, reaction intensity, <br> characteristic dead fuel moisture, live fuel moisture of extinction, etc. | Rothermel 1972 <br> Albini 1976a <br> Finney 1998 |
 | Fireline intensity, flame length | Byram 1959 <br> Albini 1976b |
 | Surface fire flame residence time (to calculate fireline intensity) | Anderson 1969 |
 | Direction of maximum spread | Finney 1998 <br> Rothermel 1983 |
@@ -28,47 +28,47 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 | Palmetto-gallberry special case fuel model | Hough and Albini 1978 |
 | Western aspen special case fuel model | Brown and Simmerman 1986 <br> Brown and Debyle 1987 |
 | Probability of ignition from firebrand | Schroeder 1969 |
-| Spotting distance from torching trees | Albini 1979 <br> Chase 1981 |
-| Spotting distance from active crown fire | Albini and others 2012 |
+| Elliptical fire size and shape, area, perimeter, length-to-width ratio | Anderson 1983 <br> Andrews 1986 |
 | Spotting distance from a burning pile | Albini 1981 |
 | Spotting distance from a wind-driven surface fire | Albini 1983a <br> Albini 1983b <br> Chase 1984 <br> Morris 1987 |
-| Elliptical fire size and shape, area, perimeter, length-to-width ratio | Anderson 1983 <br> Andrews 1986 |
 
 ## CROWN
 | **MODELS** | **REFERENCES** |
 | :--- | :--- |
 | Critical surface intensity needed for transition from surface to crown fire | Van Wagner 1977 |
 | Transition to crown fire, relationship of surface fire intensity and critical surface ⠀<br> fire intensity | Van Wagner 1989 <br> Van Wagner 1993 <br> Finney 1998 <br> Scott and Reinhardt 2001 |
-| Crown fire rate of spread, area, and perimeter | Rothermel 1991 |
+| Crown fire rate of spread, area, and perimeter | Rothermel 1991 <br> Finney 1998 |
 | Critical crown fire rate of spread, needed for an active crown fire | Van Wagner 1977 |
 | Active crown fire condition, relationship of crown fire rate of spread and critical <br> crown fire rate of spread | Van Wagner 1989 <br> Van Wagner 1993 <br> Finney 1998 <br> Scott and Reinhardt 2001 |
 | Fire type: surface, torching, conditional crown, crowning | Van Wagner 1993 <br> Finney 1998 <br> Scott and Reinhardt 2001⠀⠀⠀ |
 | Crown fire flame length | Thomas 1963 |
-| Crown fire intensity | Rothermel 1991 |
+| Crown fire intensity | Rothermel 1991 <br> Finney 1998 |
+| Spotting distance from torching trees | Albini 1979 <br> Chase 1981 |
+| Spotting distance from active crown fire | Albini and others 2012 |
 
 
-## MORTALITY (SCORCH, MORTALITY)
+## TREE MORTALITY (SCORCH, MORTALITY)
 | **MODELS** | **REFERENCES** |
 | :--- | :--- |
-|  |  |
-
+| Tree mortality⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Ryan and Reinhardt 1988 <br> Ryan and Amman 1994 <br> Reinhardt and Crookston 2003 <br> Wang and others 2007 <br> Hood and others 2007⠀⠀ |
+| Bark thickness | Ryan and Reinhardt 1988 <br> Reinhardt and Crookston 2003 <br> Wang and others 2007 <br> Lutes 2013 |
 
 ## CONTAIN
 | **MODELS** | **REFERENCES** |
 | :--- | :--- |
-| Wildfire containment ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀| Albini and others 1978 <br> Fried and Fried 1996 <br> Fried and Fried 2010 <br> Finney and others 2025+⠀⠀ |
+| Fire containment ⠀⠀⠀⠀  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀| Albini and others 1978 <br> Fried and Fried 1996 <br> Fried and Fried 2010 <br> Finney and others 2025 |
 
 
 ## CALCULATORS
 ### PROBABILITY OF IGNITION
 | CALCULATOR | **MODELS** | **REFERENCES** |
 | :--- | :--- | :--- |
-| PROBABILITY OF IGNITION | Probability of ignition from firebrand | Schroeder 1969 |
-| 1-HOUR FUEL MOISTURE | Fine Dead Fuel Moisture <br> (Reference Fuel Moisture and Correction) | Rothermel 1983 |
-| SLOPE FROM MAP MEASUREMENTS | Calculation using Map Distance, <br> Contour Interval, # Contours  | As described in NWCG 2016 |
+| PROBABILITY OF IGNITION | Probability of ignition from firebrand⠀⠀⠀ | Schroeder 1969 |
+| 1-HOUR FUEL MOISTURE | Fine Dead Fuel Moisture <br> (Reference Fuel Moisture and  <br> Correction) | Rothermel 1983 |
+| SLOPE FROM MAP MEASUREMENTS | Calculation using Map Distance, <br> Contour Interval, # Contours  | As described in NWCG 2016⠀ |
 | VAPOR PRESSURE DEFICIT |  |  |
-| RELATIVE HUMIDITY |  |  |
-| SAFE SEPARATION DISTANCE <br> & SAFETY ZONE SIZE |  |  |
+| RELATIVE HUMIDITY | Calculation using Dry Bulb and <br> Wet Bulb Temperature | As described in <br> Schroeder and Buck (1970) |
+| SAFE SEPARATION DISTANCE <br> & SAFETY ZONE SIZE | Calculation using Wind Speed, Slope, <br> Vegetation Height, Burn Conditions. <br> Includes both radiant and convective <br> heating | Butler 2014 <br> Campbell and others 2016 <br> Campbell and others 2022 <br> Jimenez 2023 |
 
 
 ### References cited in the tables above
@@ -126,7 +126,13 @@ Burgan, Robert E. 1987. Concepts and interpreted examples in advanced fuel model
 
 Burgan, Robert E.; Rothermel, Richard C. 1984. BEHAVE: fire behavior prediction and fuel modeling system -- FUEL subsystem. Gen. Tech. Rep. INT-167. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 110 p.
 
+Butler, B.W. 2014. Wildland firefighter safety zones: A review of past science and summary of future needs. International Journal of Wildland Fire. 23(3): 295–308.
+
 Byram, George M. 1959. Combustion of forest fuels. In: Davis, Kenneth P. Forest fire control and use. New York, NY: McGraw-Hill Book Co.: chapter 3.
+
+Campbell, M.J.; Dennison, P.E.; Butler, B.W. 2016. Safe separation distance score: A new metric for evaluating wildland firefighter safety zones using lidar. International Journal of Geographical Information Science. 31(7): 1448–1466
+
+Campbell, M.J.; Dennison, P.E.; Thompson, M.P.; Butler, B.W. 2022. Assessing potential safety zone suitability using a new online mapping tool. Fire. 5(1): 5.
 
 Catchpole, E. A.; de Mestre, N. J.; Gill, A. M. 1982. Intensity of fire at its perimeter. Australian Forestry Research. 12: 47-54.
 
@@ -138,7 +144,7 @@ Chase, Carolyn H. 1984. Spotting distance from wind-driven surface fires -- exte
 
 Cohen, Jack D. 1986. Estimating fire behavior with FIRECAST: user's manual. Gen. Tech. Rep. PSW-90. Berkeley, CA: U.S. Department of Agriculture, Forest Service, Pacific Southwest Forest and Range Experiment Station. 11 p.
 
-Finney, Mark A. 1998. FARSITE: Fire Area Simulator -- model development and evaluation. Res. Pap. RMRS-RP-4. Ogden, UT: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 47 p.
+Finney, Mark A. 1998. FARSITE: Fire Area Simulator-model development and evaluation . Res. Pap. RMRS-RP-4, Revised 2004, Ogden, UT: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 47 p.
 
 Finney, Mark A. 2002. Fire growth using minimum travel time methods. Canadian Journal of Forest Research. 32: 1420-1424.
 
@@ -151,6 +157,8 @@ Fujioka, Francis M. 1985. Estimating wildland fire rate of spread in a spatially
 Hood, Sharon M.; McHugh, Charles; Ryan, Kevin C.; Reinhardt, Elizabeth; Smith, Sheri. 2007. Evaluation of a post-fire tree mortality model for western U.S. conifers. International Journal of Wildland Fire. 16: 679-689.
 
 Hough, Walter A.; Albini, Frank A. 1978. Predicting fire behavior in palmetto-gallberry fuel complexes. Res. Pap. SE-174. Asheville, NC: U.S. Department of Agriculture, Forest Service, Southeastern Forest Experiment Station. 44 p.
+
+Jimenez, Dan. 2023. The Safe Separation Distance Evaluator: Is my safety zone big enough? Science You Can Use (in 5 Minutes), February 2023. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 2 p.
 
 Jolly, William M. 2005. Sensitivity of a fire behavior model to changes in live fuel moisture. In: Proceedings of the Sixth Symposium on Fire and Forest Meteorology; 2005 October 25-27; Canmore, AB, Canada. Boston, MA: American Meteorological Society. 5 p.
 
@@ -181,6 +189,8 @@ Ryan, Kevin C.; Amman, Gene D. 1994. Interactions between fire-injured trees and
 Ryan, Kevin C.; Reinhardt, Elizabeth D. 1988. Predicting post fire mortality of seven western conifers. Canadian Journal of Forest Research 18: 1291-1297.
 
 Schroeder, Mark J. 1969. Ignition probability. Unpublished report on file at: U.S. Department of Agriculture, Forest Service, Rocky Mountain Forest and Range Experiment Station, Fort Collins, CO, 26 p.
+
+Schroeder, Mark J., & Buck, Charles C. (1970). Fire weather: A guide for application of meteorological information to forest fire control operations (Agriculture Handbook 360). U.S. Department of Agriculture, Forest Service. 229 p. https://www.nwcg.gov/publications/pms425-1/fire-weather-pms-425-1
 
 Scott, Joe H.; Burgan, Robert E. 2005. Standard fire behavior fuel models: a comprehensive set for use with Rothermel's surface fire spread model. Gen. Tech. Rep. RMRS-GTR-153. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 72 p.
 
