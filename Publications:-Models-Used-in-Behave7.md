@@ -74,33 +74,33 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 ### References cited in the tables above
 ---
 > [!NOTE]
-> **Web Links:** Links to the reference documents are provided where possible.
+> **Web Links:** Open-source links to the reference documents are provided where possible. Older documents may not be available online.
 ---
-Albini, Frank A. 1976a. Computer-based models of wildland fire behavior: a user's manual. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 68 p.
+Albini, Frank A. 1976a. Computer-based models of wildland fire behavior: a user's manual. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 68 p. [Link on Frames](https://www.frames.gov/documents/behaveplus/publications/Albini_1976_FIREMOD.pdf)
 
 Albini, Frank A. 1976b. Estimating wildfire behavior and effects. Gen. Tech. Rep. INT-30. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 97 p. [Link on TreeSearch](https://research.fs.usda.gov/treesearch/29574)
 
-Albini, Frank A. 1979. Spot fire distance from burning trees -- a predictive model. Gen. Tech. Rep. INT-56. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 73 p.
+Albini, Frank A. 1979. Spot fire distance from burning trees -- a predictive model. Gen. Tech. Rep. INT-56. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 73 p. [Link on Frames](https://www.frames.gov/documents/behaveplus/publications/Albini_1979_INT-GTR-056.pdf)
 
-Albini, Frank A. 1981. Spot fire distance from isolated sources -- extensions of a predictive model. Res. Note. INT-RN-309. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 11 p.
+Albini, Frank A. 1981. Spot fire distance from isolated sources -- extensions of a predictive model. Res. Note. INT-RN-309. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 11 p. [Link on Frames](https://www.frames.gov/documents/behaveplus/publications/Albini_1981_INT-RN-309.pdf)
 
-Albini, Frank A. 1983a. Potential spotting distance from wind-driven surface fires. Res. Pap. INT-309. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 27 p.
+Albini, Frank A. 1983a. Potential spotting distance from wind-driven surface fires. Res. Pap. INT-309. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 27 p. [Link on Frames](https://www.frames.gov/documents/behaveplus/publications/Albini_1983_INT-RP-309.pdf)
 
 Albini, Frank A. 1983b. Transport of firebrands by line thermals. Combustion Science and Technology. 32: 277-288. [DOI: 10.1080/00102208308923662](https://doi.org/10.1080/00102208308923662)
 
 Albini, Frank A.; Alexander, Martin E.; Cruz, Miguel G. 2012. A mathematical model for predicting the maximum potential spotting distance from a crown fire. International Journal of Wildland Fire. 21(5): 609-627. [DOI: 10.1071/WF11020](https://doi.org/10.1071/WF11020)
 
-Albini, Frank A.; Baughman, Robert G. 1979. Estimating windspeeds for predicting wildland fire behavior. Res. Pap. INT-221. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 12 p.
+Albini, Frank A.; Baughman, Robert G. 1979. Estimating windspeeds for predicting wildland fire behavior. Res. Pap. INT-221. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 12 p. [Link on Frames](https://www.frames.gov/documents/behaveplus/publications/Albini_and_Baughman_1979_INT-RP-221.pdf)
 
-Albini, Frank A.; Brown, James K. 1978. Predicting slash depth for fire modeling. Res. Pap. INT-206. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 22 p.
+Albini, Frank A.; Brown, James K. 1978. Predicting slash depth for fire modeling. Res. Pap. INT-206. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 22 p. [Link on Frames](https://www.frames.gov/catalog/14115)
 
-Albini, Frank A.; Korovin, G. N.; Gorovaya, E. H. 1978. Mathematical analysis of forest fire suppression. Res. Pap. INT-207. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 19 p.
+Albini, Frank A.; Korovin, G. N.; Gorovaya, E. H. 1978. Mathematical analysis of forest fire suppression. Res. Pap. INT-207. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 19 p. [Link on Frames](https://www.frames.gov/documents/behaveplus/publications/Albini_etal_1978_INT-RP-207.pdf)
 
-Anderson, Hal E. 1969. Heat transfer and fire spread. Res. Pap. INT-69. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 20 p. [Link on TreeSerch](https://research.fs.usda.gov/treesearch/40489)
+Anderson, Hal E. 1969. Heat transfer and fire spread. Res. Pap. INT-69. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 20 p. [Link on TreeSearch](https://research.fs.usda.gov/treesearch/40489)
 
-Anderson, Hal E. 1982. Aids to determining fuel models for estimating fire behavior. Gen. Tech. Rep. INT-122. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 22 p.
+Anderson, Hal E. 1982. Aids to determining fuel models for estimating fire behavior. Gen. Tech. Rep. INT-122. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 22 p. [DOI: 10.2737/INT-GTR-122](https://doi.org/10.2737/INT-GTR-122)
 
-Anderson, Hal E. 1983. Predicting wind-driven wild land fire size and shape. Res. Pap. INT-305. Ogden, Utah: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 26 p.
+Anderson, Hal E. 1983. Predicting wind-driven wild land fire size and shape. Res. Pap. INT-305. Ogden, Utah: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 26 p. [Link on Frames](https://www.frames.gov/documents/behaveplus/publications/Anderson_1983_INT-RP-305.pdf)
 
 Andrews, Patricia L. 1986. BEHAVE: fire behavior prediction and fuel modeling system--BURN Subsystem, Part 1. Gen. Tech. Rep. INT-194. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station. 130 p. [DOI: 10.2737/INT-GTR-194}(https://doi.org/10.2737/INT-GTR-194)
 
@@ -116,7 +116,7 @@ Andrews, Patricia L.; Anderson, Stuart A.J.; Anderson, Wendy R. 2006. Evaluation
 
 Andrews, Patricia L.; Cruz, Miguel G.; Rothermel, Richard C. 2013. Examination of the wind speed limit function in the Rothermel surface fire spread model. International Journal of Wildland Fire. 22(7): 959-969. [DOI: 10.1071/WF12122](https://doi.org/10.1071/WF12122)
 
-Baughman, Robert G.; Albini, Frank A. 1980. Estimating midflame windspeeds. In: Martin, R.E.; Edmonds, R.L.; Faulkner, D.A.; Harrington, J.B.; Fuquay, D.M.; Stocks, B.J.; Barr, S., eds. Proceedings of the Sixth Conference on Fire and Forest Meteorology; 1980 April 22-24; Seattle, WA. Washington DC: Society of American Foresters: 88-92.
+Baughman, Robert G.; Albini, Frank A. 1980. Estimating midflame windspeeds. In: Martin, R.E.; Edmonds, R.L.; Faulkner, D.A.; Harrington, J.B.; Fuquay, D.M.; Stocks, B.J.; Barr, S., eds. Proceedings of the Sixth Conference on Fire and Forest Meteorology; 1980 April 22-24; Seattle, WA. Washington DC: Society of American Foresters: 88-92. [Link on Frames](https://www.frames.gov/documents/behaveplus/publications/Baughman_and_Albini_1980_EstMidflamWind.pdf)
 
 Bradshaw, Larry S.; Deeming, John E.; Burgan, Robert E.; Cohen, Jack D., comps. 1983. The 1978 National Fire-Danger Rating System: technical documentation. Gen. Tech. Rep. INT-169. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 44 p. [Link on Treesearch](https://doi.org/10.2737/INT-GTR-169)
 
@@ -126,31 +126,31 @@ Brown, James K.; Debyle, Norbert V. 1987. Fire damage, mortality, and suckering 
 
 Brown, James K.; Simmerman, Dennis G. 1986. Appraising fuels and flammability in western aspen: a prescribed fire guide. Gen. Tech. Rep. INT-205. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station. 48 p. [DOI: 10.2737/INT-GTR-205](https://doi.org/10.2737/INT-GTR-205)
 
-Broyles, George. 2011. Fireline Production Rates. 1151 1805-SDTDC. San Dimas, CA: U.S. Department of Agriculture, Forest Service, San Dimas Technology and Development Center. 19 p. [Link to NTDP, USFS](https://www.fs.usda.gov/t-d/pubs//pdf/11511805.pdf)
+Broyles, George. 2011. Fireline Production Rates. 1151 1805-SDTDC. San Dimas, CA: U.S. Department of Agriculture, Forest Service, San Dimas Technology and Development Center. 19 p. [Link on NTDP, USFS](https://www.fs.usda.gov/t-d/pubs//pdf/11511805.pdf)
 
-Burgan, Robert E. 1979. Estimating live fuel moisture for the 1978 National Fire Danger Rating System. Res. Pap. INT-226. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 16 p.
+Burgan, Robert E. 1979. Estimating live fuel moisture for the 1978 National Fire Danger Rating System. Res. Pap. INT-226. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 16 p. [Link on TreeSearch](https://research.fs.usda.gov/download/treesearch/29615.pdf)
 
-Burgan, Robert E. 1987. Concepts and interpreted examples in advanced fuel modeling. Gen. Tech. Rep. INT-238. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station. 40 p.
+Burgan, Robert E. 1987. Concepts and interpreted examples in advanced fuel modeling. Gen. Tech. Rep. INT-238. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station. 40 p. [DOI: 10.2737/INT-GTR-238](https://doi.org/10.2737/INT-GTR-238)
 
-Burgan, Robert E.; Rothermel, Richard C. 1984. BEHAVE: fire behavior prediction and fuel modeling system -- FUEL subsystem. Gen. Tech. Rep. INT-167. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 110 p.
+Burgan, Robert E.; Rothermel, Richard C. 1984. BEHAVE: fire behavior prediction and fuel modeling system -- FUEL subsystem. Gen. Tech. Rep. INT-167. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 110 p. [DOI: 10.2737/INT-GTR-167](https://doi.org/10.2737/INT-GTR-167)
 
-Butler, B.W. 2014. Wildland firefighter safety zones: A review of past science and summary of future needs. International Journal of Wildland Fire. 23(3): 295–308.
+Butler, B.W. 2014. Wildland firefighter safety zones: A review of past science and summary of future needs. International Journal of Wildland Fire. 23(3): 295–308. [DOI: 10.1071/WF13021](https://doi.org/10.1071/WF13021)
 
-Byram, George M. 1959. Combustion of forest fuels. In: Davis, Kenneth P. Forest fire control and use. New York, NY: McGraw-Hill Book Co.: chapter 3.
+Byram, George M. 1959. Combustion of forest fuels. In: Davis, Kenneth P. Forest fire control and use. New York, NY: McGraw-Hill Book Co.: chapter 3. [Link on Frames](https://www.frames.gov/documents/behaveplus/publications/Byram_1959_CombustionOfForestFuels.pdf)
 
-Campbell, M.J.; Dennison, P.E.; Butler, B.W. 2016. Safe separation distance score: A new metric for evaluating wildland firefighter safety zones using lidar. International Journal of Geographical Information Science. 31(7): 1448–1466
+Campbell, M.J.; Dennison, P.E.; Butler, B.W. 2016. Safe separation distance score: A new metric for evaluating wildland firefighter safety zones using lidar. International Journal of Geographical Information Science. 31(7): 1448–1466 [DOI: 10.1080/13658816.2016.1270453](https://doi.org/10.1080/13658816.2016.1270453)
 
-Campbell, M.J.; Dennison, P.E.; Thompson, M.P.; Butler, B.W. 2022. Assessing potential safety zone suitability using a new online mapping tool. Fire. 5(1): 5.
+Campbell, M.J.; Dennison, P.E.; Thompson, M.P.; Butler, B.W. 2022. Assessing potential safety zone suitability using a new online mapping tool. Fire. 5(1): 5. [DOI: 10.3390/fire5010005](https://doi.org/10.3390/fire5010005)
 
-Catchpole, E. A.; de Mestre, N. J.; Gill, A. M. 1982. Intensity of fire at its perimeter. Australian Forestry Research. 12: 47-54.
+Catchpole, E. A.; de Mestre, N. J.; Gill, A. M. 1982. Intensity of fire at its perimeter. Australian Forestry Research. 12: 47-54. (Unavailable online)
 
-Catchpole, E. A.; Alexander, M. E.; Gill, A. M. 1992. Elliptical-fire perimeter- and area-intensity distributions. Canadian Journal of Forest Research. 22: 968-972.
+Catchpole, E. A.; Alexander, M. E.; Gill, A. M. 1992. Elliptical-fire perimeter- and area-intensity distributions. Canadian Journal of Forest Research. 22: 968-972. [DOI](https://doi.org/10.1139/x92-129)
 
-Chase, Carolyn H. 1981. Spot fire distance equations for pocket calculators. Res. Note. INT-310. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 21 p.
+Chase, Carolyn H. 1981. Spot fire distance equations for pocket calculators. Res. Note. INT-310. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 21 p. [Link on Frames](https://www.frames.gov/documents/behaveplus/publications/Chase_1981_INT-RN-310_ocr.pdf)
 
-Chase, Carolyn H. 1984. Spotting distance from wind-driven surface fires -- extensions of equations for pocket calculators. Res. Note. INT-349. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 21 p.
+Chase, Carolyn H. 1984. Spotting distance from wind-driven surface fires -- extensions of equations for pocket calculators. Res. Note. INT-349. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 21 p. [Link on Google Play](https://play.google.com/store/books/details/Carolyn_H_Chase_Spotting_Distance_from_Wind_driven?id=Z6Lnetq3x-EC)
 
-Cohen, Jack D. 1986. Estimating fire behavior with FIRECAST: user's manual. Gen. Tech. Rep. PSW-90. Berkeley, CA: U.S. Department of Agriculture, Forest Service, Pacific Southwest Forest and Range Experiment Station. 11 p.
+Cohen, Jack D. 1986. Estimating fire behavior with FIRECAST: user's manual. Gen. Tech. Rep. PSW-90. Berkeley, CA: U.S. Department of Agriculture, Forest Service, Pacific Southwest Forest and Range Experiment Station. 11 p. [Link on TreeSearch](https://doi.org/10.2737/PSW-GTR-90)
 
 Fernandes, Paulo and Guedes, Cláudia. 2011. Fichas-tipo das relações entre o fogo e a floresta Portuguesa (_Standard sheets on the relationship
 between fire and the Portuguese forest_). Vila Real, Portugal. Universidade de Trás-os-Montes e Alto Douro. 9 p. [Link, ResearchGate](https://www.researchgate.net/publication/267712264_Fichas-tipo_das_relacoes_entre_o_fogo_e_a_floresta_Portuguesa)
