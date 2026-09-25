@@ -18,7 +18,7 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 | Wind speed at 10-meters adjusted to 20-feet | Turner and Lawson 1978 <br> Lawson and Armitage 2008 |
 | 13 standard fire behavior fuel models | Rothermel 1972 <br> Albini 1976b <br> Anderson 1982 |
 | 40 standard fire behavior fuel models | Scott and Burgan 2005 |
-| 18 Mediterranean fuel models | **ADD** |
+| 18 Mediterranean fuel models | Fernandes and others 2009 <br> Fernandes and Guedes 2011 <br> Fernandes and Loureiro 2022 |
 | ⠀5 fire behavior fuel models for chaparral and coastal sage | Weiss 1997 |
 | Custom fire behavior fuel models | Burgan and Rothermel 1984 <br> Burgan 1987 |
 | Dynamic fuel load transfer | Burgan 1979 <br> Bradshaw and others 1983 <br> Burgan and Rothermel 1984 <br> Andrews 1986 <br> Scott and Burgan 2005 <br> Andrews and others 2006 |
@@ -146,8 +146,12 @@ Chase, Carolyn H. 1984. Spotting distance from wind-driven surface fires -- exte
 
 Cohen, Jack D. 1986. Estimating fire behavior with FIRECAST: user's manual. Gen. Tech. Rep. PSW-90. Berkeley, CA: U.S. Department of Agriculture, Forest Service, Pacific Southwest Forest and Range Experiment Station. 11 p.
 
-Fernandes, Paulo and Guedes, Cláudia. 2011. Fichas-tipo das relações entre o fogo e a floresta Portuguesa (Standard sheets on the relationship
-between fire and the Portuguese forest). Vila Real, Portugal. Universidade de Trás-os-Montes e Alto Douro. 9 p.
+Fernandes, Paulo and Guedes, Cláudia. 2011. Fichas-tipo das relações entre o fogo e a floresta Portuguesa (_Standard sheets on the relationship
+between fire and the Portuguese forest_). Vila Real, Portugal. Universidade de Trás-os-Montes e Alto Douro. 9 p.
+
+Fernandes, Paulo and Loureiro, Carlos. 2022. Modelos de combustível florestal para Portugal - Documento de referência, versão de 2021 (_Forest fuel models for Portugal - Technical Report_). Vila Real, Portugal. Universidade de Trás-os-Montes e Alto Douro. 15 p.
+
+Fernandes, Paulo M. and others. 2009. Modelos de combustível florestal para Portugal (_Forest Fuel Models for Portugal_). In: Sociedade Portuguesa de Ciências Florestais. Actas do 6º Congresso Florestal Nacional: A Floresta num Mundo Globalizado; 2009 Outubro 6–9; Ponta Delgada, Açores, Portugal. Lisboa, Portugal: Sociedade Portuguesa de Ciências Florestais: 348-354.
 
 Finney, Mark A. 1998. FARSITE: Fire Area Simulator-model development and evaluation . Res. Pap. RMRS-RP-4, Revised 2004, Ogden, UT: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 47 p.
 
