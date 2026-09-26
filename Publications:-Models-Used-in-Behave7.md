@@ -28,7 +28,7 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 | Palmetto-gallberry special case fuel model | Hough and Albini 1978 |
 | Western aspen special case fuel model | Brown and Simmerman 1986 <br> Brown and Debyle 1987 |
 | Probability of ignition from firebrand | Schroeder 1969 |
-| Elliptical fire size and shape, area, perimeter, length-to-width ratio | Anderson 1983 <br> Andrews 1986 <br> _**Finney 2002**_ |
+| Elliptical fire size and shape, area, perimeter, **spread distance,** length-to-width ratio | Anderson 1983 <br> Andrews 1986 <br> _**Finney 2002**_ |
 | Spotting distance from a burning pile | Albini 1981 |
 | Spotting distance from a wind-driven surface fire | Albini 1983a <br> Albini 1983b <br> Chase 1984 <br> Morris 1987 |
 
