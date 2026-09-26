@@ -47,7 +47,7 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 | Spotting distance from active crown fire | Albini and others 2012 |
 | **Foliar Moisture** | **?** | **?** |
 
-## TREE MORTALITY (SCORCH, MORTALITY)
+## TREE MORTALITY
 | **MODELS** | **REFERENCES** |
 | :--- | :--- |
 | Tree mortality⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Brown and Simmerman 1986 <br> Ryan and Reinhardt 1988 <br> Ryan and Amman 1994 <br> Reinhardt and Crookston 2003 <br> Wang and others 2007 <br> Hood and others 2007 <br> Keyser and others 2018 ⠀⠀ |
@@ -61,7 +61,8 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 | Fireline Production Rates | Broyles 2013 <br> NWCG 2021 |
 | **Probability of Ignition??** | **?** | **?** |
 
-## CALCULATORS
+## CALCULATORS 
+**Add link to Firefighter Math???**
 | CALCULATOR | **MODELS** | **REFERENCES** |
 | :--- | :--- | :--- |
 | Probability of Ignition | Probability of ignition from firebrand⠀⠀⠀ | Schroeder 1969 |
