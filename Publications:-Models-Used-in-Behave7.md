@@ -12,7 +12,7 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 | Spread in direction from fire perimeter (normal to perimeter) | Catchpole and others 1982 |
 | _**KEEP? DELETE?**_ <br> Flame length based on flaming segment in direction from ignition point⠀⠀⠀⠀⠀⠀ | Andrews 1986 |
 | Flame length based on flaming segment perpendicular to perimeter | Catchpole and others 1982 <br> Catchpole and <br> others 1992 |
-| Effective wind speed (combined effect of slope and wind) | Albini 1976b |
+| Effective wind speed **(combined effect of slope and wind)** | Albini 1976b |
 | Wind speed limit _**function**_ | Rothermel 1972 <br> Andrews and others 2013 |
 | Wind adjustment factor | Albini and Baughman 1979 <br> Baughman and Albini 1980 <br> Rothermel 1983 <br> Andrews 2012 |
 | Wind speed at 10-meters adjusted to 20-feet | Turner and Lawson 1978 <br> Lawson and Armitage 2008 |
