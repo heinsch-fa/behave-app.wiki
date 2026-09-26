@@ -51,7 +51,7 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 | **MODELS** | **REFERENCES** |
 | :--- | :--- |
 | Tree mortality⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Ryan and Reinhardt 1988 <br> Ryan and Amman 1994 <br> Reinhardt and Crookston 2003 <br> Wang and others 2007 <br> Hood and others 2007⠀⠀ |
-| Bark thickness | Ryan and Reinhardt 1988 <br> Reinhardt and Crookston 2003 <br> Wang and others 2007 <br> Lutes 2013 |
+| Bark thickness | Ryan and Reinhardt 1988 <br> Reinhardt and Crookston 2003 <br> Wang and others 2007 <br> Keyser and others 2018 <br> Lutes 2026 |
 
 ## CONTAIN
 | **MODELS** | **REFERENCES** |
@@ -102,7 +102,7 @@ Anderson, Hal E. 1982. Aids to determining fuel models for estimating fire behav
 
 Anderson, Hal E. 1983. Predicting wind-driven wild land fire size and shape. Res. Pap. INT-305. Ogden, Utah: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 26 p. [Link on Frames](https://www.frames.gov/documents/behaveplus/publications/Anderson_1983_INT-RP-305.pdf)
 
-Andrews, Patricia L. 1986. BEHAVE: fire behavior prediction and fuel modeling system--BURN Subsystem, Part 1. Gen. Tech. Rep. INT-194. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station. 130 p. [DOI: 10.2737/INT-GTR-194}(https://doi.org/10.2737/INT-GTR-194)
+Andrews, Patricia L. 1986. BEHAVE: fire behavior prediction and fuel modeling system--BURN Subsystem, Part 1. Gen. Tech. Rep. INT-194. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station. 130 p. [DOI: 10.2737/INT-GTR-194](https://doi.org/10.2737/INT-GTR-194)
 
 _**KEEP? DELETE?**_ Andrews, Patricia L. 2007. BehavePlus fire modeling system: past, present, and future. In: Proceedings of Seventh Symposium on Fire and Forest Meteorology; 2007 October 23-25; Bar Harbor, ME. Boston, MA: American Meteorological Society. 13 p. [Link on TreeSearch](https://research.fs.usda.gov/treesearch/31549)
 
@@ -142,7 +142,7 @@ Campbell, M.J.; Dennison, P.E.; Butler, B.W. 2016. Safe separation distance scor
 
 Campbell, M.J.; Dennison, P.E.; Thompson, M.P.; Butler, B.W. 2022. Assessing potential safety zone suitability using a new online mapping tool. Fire. 5(1): 5. [DOI: 10.3390/fire5010005](https://doi.org/10.3390/fire5010005)
 
-Catchpole, E. A.; de Mestre, N. J.; Gill, A. M. 1982. Intensity of fire at its perimeter. Australian Forestry Research. 12: 47-54. (Unavailable online)
+Catchpole, E. A.; de Mestre, N. J.; Gill, A. M. 1982. Intensity of fire at its perimeter. Australian Forestry Research. 12: 47-54. (_Unavailable online_)
 
 Catchpole, E. A.; Alexander, M. E.; Gill, A. M. 1992. Elliptical-fire perimeter- and area-intensity distributions. Canadian Journal of Forest Research. 22: 968-972. [DOI](https://doi.org/10.1139/x92-129)
 
@@ -159,13 +159,17 @@ Fernandes, Paulo and Loureiro, Carlos. 2022. Modelos de combustível florestal p
 
 Fernandes, Paulo M. and others. 2009. Modelos de combustível florestal para Portugal (_Forest Fuel Models for Portugal_). In: Sociedade Portuguesa de Ciências Florestais. Actas do 6º Congresso Florestal Nacional: A Floresta num Mundo Globalizado; 2009 Outubro 6–9; Ponta Delgada, Açores, Portugal. Lisboa, Portugal: Sociedade Portuguesa de Ciências Florestais: 348-354. [Conference Proceedings](https://www.scribd.com/doc/144043019/ACTAS-6%C2%BA-Congresso-Florestal-Nacional)
 
-Finney, Mark A. 1998. FARSITE: Fire Area Simulator-model development and evaluation . Res. Pap. RMRS-RP-4, Revised 2004, Ogden, UT: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 47 p.
+Finney, Mark A. 1998. FARSITE: Fire Area Simulator-model development and evaluation . Res. Pap. RMRS-RP-4, Revised 2004, Ogden, UT: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 47 p. [Link on TreeSearch](https://doi.org/10.2737/RMRS-RP-4)
 
-_**KEEP? DELETE?**_ Finney, Mark A. 2002. Fire growth using minimum travel time methods. Canadian Journal of Forest Research. 32: 1420-1424.
+_**KEEP? DELETE?**_ Finney, Mark A. 2002. Fire growth using minimum travel time methods. Canadian Journal of Forest Research. 32: 1420-1424. [DOI: 10.1139/x02-068](https://doi.org/10.1139/x02-068)
 
-Finney, Mark A. 2003. Calculation of fire spread rates across random landscapes. International Journal of Wildland Fire. 12: 167-174.
+Finney, Mark A. 2003. Calculation of fire spread rates across random landscapes. International Journal of Wildland Fire. 12: 167-174. [DOI: 10.1071/WF03010](https://doi.org/10.1071/WF03010)
 
-Fried, Jeremy S.; Fried, Burton D. 1996. Simulating wildfire containment with realistic tactics. Forest Science. 42(3): 267-281.
+Finney, mark A. and others. 2025. A generalized wildfire containment algorithm. Ecological Modelling. 505: 111134. [Link on TreeSearch](https://research.fs.usda.gov/download/treesearch/69196.pdf)
+
+Fried, Jeremy S.; Fried, Burton D. 1996. Simulating wildfire containment with realistic tactics. Forest Science. 42(3): 267-281. [DOI: 10.1093/forestscience/42.3.267](https://doi.org/10.1093/forestscience/42.3.267)
+
+Fried, Jeremy S.; Fried, Burton D. 2010. A foundation for initial attack simulation: the Fried and Fried fire containment model. Fire Management Today. 70(2): 44-47. [Link on USFS](https://www.fs.usda.gov/sites/default/files/legacy_files/fire-management-today/70-2.pdf)
 
 Fujioka, Francis M. 1985. Estimating wildland fire rate of spread in a spatially nonuniform environment. Forest Science. 31(1): 21-29.
 
@@ -177,9 +181,11 @@ Jimenez, Dan. 2023. The Safe Separation Distance Evaluator: Is my safety zone bi
 
 _**KEEP? DELETE?**_ Jolly, William M. 2005. Sensitivity of a fire behavior model to changes in live fuel moisture. In: Proceedings of the Sixth Symposium on Fire and Forest Meteorology; 2005 October 25-27; Canmore, AB, Canada. Boston, MA: American Meteorological Society. 5 p.
 
+Keyser, Tara L. and others. 2018. Short-term stem mortality of 10 deciduous broadleaved species following prescribed burning in upland forests of the Southern US. International Journal of Wildland Fire. 27:42-51. [DOI: 10.1071/WF17058](https://doi.org/10.1071/WF17058)
+
 Lawson, Bruce D.; Armitage, O. Brad. 2008. Weather guide for the Canadian forest fire danger rating system. Edmonton, AB, Canada: National Resources Canada, Canadian Forest Service, Northern Forestry Centre. 73 p.
 
-_**UPDATE**_ Lutes, Duncan C. 2013. FOFEM 6.0 User's Guide. Unpublished report on file at: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station, Missoula, MT. 66 p.
+Lutes, Duncan C. 2026. FOFEM 6.9.4 User's Guide. Unpublished report on file at: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station, Missoula, MT. 66 p. [Link on USFS](https://research.fs.usda.gov/sites/default/files/2026-06/firelab-fofem_6.9.4_user_guide.pdf)
 
 Morris, Glen A. 1987. A simple method for computing spotting distances from wind-driven surface fires. Res. Note. INT-374. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station. 6 p.
 
