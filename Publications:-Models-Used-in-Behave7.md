@@ -105,7 +105,7 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 ---
 > [!NOTE]
 > **Web Links:** We provide open-source links to reference documents when possible. Older documents may not be available online. The link name tells you the document's source.<br>
-> [DOI] Articles written by US federal scientists and published in scientific journals are generally open source and linked via the Digital Object Identifier (DOI).<br>
+> [DOI](https://www.doi.org/) Articles by US federal scientists that are published in scientific journals are generally open source and linked via the Digital Object Identifier (DOI).<br>
 > [Fire Lab](https://research.fs.usda.gov/firelab) is the Missoula Fire Sciences Laboratory, which is part of the USDA Forest Service.<br>
 > [FMT](https://www.fs.usda.gov/managing-land/fire/fire-management-today), or Fire Management Today, is a quarterly, peer reviewed publication by the USDA Forest Service.<br>
 > [Frames](https://www.frames.gov/), supported by USFS and the University of Idaho, hosts a Resource Catalog. It contains some publications not housed in TreeSearch.<br>
