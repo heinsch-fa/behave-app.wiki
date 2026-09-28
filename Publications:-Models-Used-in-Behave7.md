@@ -105,13 +105,15 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 ---
 > [!NOTE]
 > **Web Links:** We provide open-source links to reference documents when possible. Older documents may not be available online. The link name tells you where the article is housed.<br>
-> [TreeSearch](https://research.fs.usda.gov/products/publications) is the USFS publication archive for all science syntheses and peer reviewed publications. <br>
-> [Fire Lab](https://research.fs.usda.gov/firelab) is the Missoula Fire Sciences Laboratory, part of the US Forest Service <br>
-> [NTDP](https://www.fs.usda.gov/t-d/) is the National Technology and Development Center, part of the US Forest Service <br>
-> [FMT](https://www.fs.usda.gov/managing-land/fire/fire-management-today), or Fire Management Today, is a quarterly, peer reviewed publication by the US Forest Service. <br>
-> [FRAMES](https://www.frames.gov/), supported by USFS and the University of Idaho, hosts a Resource Catalog. It contains some publications not housed in TreeSearch. <br>
-> Articles by US federal scientists published in scientific journals are generally open source and are linked via their unique Digital Object Identifier (DOI). <br>
-> _**Note:** Articles in foreign languages can be translated using AI or a web browser._
+> [DOI] Articles by US federal scientists published in scientific journals are generally open source and are linked via their unique Digital Object Identifier (DOI).<br>
+> [Fire Lab](https://research.fs.usda.gov/firelab) is the Missoula Fire Sciences Laboratory, which is part of the US Forest Service.<br>
+> [FMT](https://www.fs.usda.gov/managing-land/fire/fire-management-today), or Fire Management Today, is a quarterly, peer reviewed publication by the US Forest Service.<br>
+> [FRAMES](https://www.frames.gov/), supported by USFS and the University of Idaho, hosts a Resource Catalog. It contains some publications not housed in TreeSearch.<br>
+> [NTDP](https://www.fs.usda.gov/t-d/) is the National Technology and Development Center, which is part of the US Forest Service.<br>
+> [NWCG](https://www.nwcg.gov/), the National Wildfire Coordinating Group, provides national leadership to enable interoperable wildland fire operations among federal, state, local, Tribal, and territorial partners.<br>
+> [R<sup>G<sup>](https://www.researchgate.net/) or ResearchGate, is a website for scientists, many of whom upload publications for easier access.<br>
+> [TreeSearch](https://research.fs.usda.gov/products/publications) is the US Forest Service publication archive for science syntheses and peer reviewed publications.<br>
+> _**Note:** Articles in foreign languages can be translated using AI or a web browser._<br>
 
 ---
 Albini, Frank A. 1976a. Computer-based models of wildland fire behavior: a user's manual. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 68 p. [Frames](https://www.frames.gov/documents/behaveplus/publications/Albini_1976_FIREMOD.pdf)
@@ -193,11 +195,11 @@ Chase, Carolyn H. 1984. Spotting distance from wind-driven surface fires -- exte
 Cohen, Jack D. 1986. Estimating fire behavior with FIRECAST: user's manual. Gen. Tech. Rep. PSW-90. Berkeley, CA: U.S. Department of Agriculture, Forest Service, Pacific Southwest Forest and Range Experiment Station. 11 p. [TreeSearch](https://doi.org/10.2737/PSW-GTR-90)
 
 Fernandes, Paulo and Guedes, Cláudia. 2011. Fichas-tipo das relações entre o fogo e a floresta Portuguesa (_Standard sheets on the relationship
-between fire and the Portuguese forest_). Vila Real, Portugal. Universidade de Trás-os-Montes e Alto Douro. 9 p. (English translation available on ResearchGate) [ResearchGate](https://www.researchgate.net/publication/267712264_Fichas-tipo_das_relacoes_entre_o_fogo_e_a_floresta_Portuguesa)
+between fire and the Portuguese forest_). Vila Real, Portugal. Universidade de Trás-os-Montes e Alto Douro. 9 p. (English translation available on ResearchGate) [R<sup>G<sup>](https://www.researchgate.net/publication/267712264_Fichas-tipo_das_relacoes_entre_o_fogo_e_a_floresta_Portuguesa)
 
-Fernandes, Paulo and Loureiro, Carlos. 2022. Modelos de combustível florestal para Portugal - Documento de referência, versão de 2021 (_Forest fuel models for Portugal - Technical Report_). Vila Real, Portugal. Universidade de Trás-os-Montes e Alto Douro. 15 p. [ResearchGate](https://www.researchgate.net/publication/357812218_Modelos_de_combustivel_florestal_para_Portugal_-_Documento_de_referencia_versao_de_2021)
+Fernandes, Paulo and Loureiro, Carlos. 2022. Modelos de combustível florestal para Portugal - Documento de referência, versão de 2021 (_Forest fuel models for Portugal - Technical Report_). Vila Real, Portugal. Universidade de Trás-os-Montes e Alto Douro. 15 p. [R<sup>G<sup>](https://www.researchgate.net/publication/357812218_Modelos_de_combustivel_florestal_para_Portugal_-_Documento_de_referencia_versao_de_2021)
 
-Fernandes, Paulo M. and others. 2009. Modelos de combustível florestal para Portugal (_Forest Fuel Models for Portugal_). In: Sociedade Portuguesa de Ciências Florestais. Actas do 6º Congresso Florestal Nacional: A Floresta num Mundo Globalizado; 2009 Outubro 6–9; Ponta Delgada, Açores, Portugal. Lisboa, Portugal: Sociedade Portuguesa de Ciências Florestais: 348-354. [ResearchGate](https://www.researchgate.net/publication/261708410_Modelos_de_Combustivel_Florestal_para_Portugal)
+Fernandes, Paulo M. and others. 2009. Modelos de combustível florestal para Portugal (_Forest Fuel Models for Portugal_). In: Sociedade Portuguesa de Ciências Florestais. Actas do 6º Congresso Florestal Nacional: A Floresta num Mundo Globalizado; 2009 Outubro 6–9; Ponta Delgada, Açores, Portugal. Lisboa, Portugal: Sociedade Portuguesa de Ciências Florestais: 348-354. [R<sup>G<sup>](https://www.researchgate.net/publication/261708410_Modelos_de_Combustivel_Florestal_para_Portugal)
 
 Finney, Mark A. 1998. FARSITE: Fire Area Simulator-model development and evaluation . Res. Pap. RMRS-RP-4, Revised 2004, Ogden, UT: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 47 p. [TreeSearch](https://doi.org/10.2737/RMRS-RP-4)
 
@@ -211,41 +213,43 @@ Fried, Jeremy S.; Fried, Burton D. 1996. Simulating wildfire containment with re
 
 Fried, Jeremy S.; Fried, Burton D. 2010. A foundation for initial attack simulation: the Fried and Fried fire containment model. Fire Management Today. 70(2): 44-47. [FMT](https://www.fs.usda.gov/sites/default/files/legacy_files/fire-management-today/70-2.pdf)
 
-**LINK** <br> Fujioka, Francis M. 1985. Estimating wildland fire rate of spread in a spatially nonuniform environment. Forest Science. 31(1): 21-29.
+Fujioka, Francis M. 1985. Estimating wildland fire rate of spread in a spatially nonuniform environment. Forest Science. 31(1): 21-29. [TreeSearch](https://research.fs.usda.gov/treesearch/47782)
 
-**LINK** <br> Hood, Sharon M.; McHugh, Charles; Ryan, Kevin C.; Reinhardt, Elizabeth; Smith, Sheri. 2007. Evaluation of a post-fire tree mortality model for western U.S. conifers. International Journal of Wildland Fire. 16: 679-689.
+Hood, Sharon M.; McHugh, Charles; Ryan, Kevin C.; Reinhardt, Elizabeth; Smith, Sheri. 2007. Evaluation of a post-fire tree mortality model for western U.S. conifers. International Journal of Wildland Fire. 16: 679-689. [TreeSearch](https://research.fs.usda.gov/treesearch/29490)
 
 Hough, Walter A.; Albini, Frank A. 1978. Predicting fire behavior in palmetto-gallberry fuel complexes. Res. Pap. SE-174. Asheville, NC: U.S. Department of Agriculture, Forest Service, Southeastern Forest Experiment Station. 44 p. [TreeSearch](https://research.fs.usda.gov/treesearch/45139)
 
-<br> Jimenez, Dan. 2023. The Safe Separation Distance Evaluator: Is my safety zone big enough? Science You Can Use (in 5 Minutes), February 2023. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 2 p. [TreeSearch](https://research.fs.usda.gov/treesearch/65919)
+Jimenez, Dan. 2023. The Safe Separation Distance Evaluator: Is my safety zone big enough? Science You Can Use (in 5 Minutes), February 2023. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 2 p. [TreeSearch](https://research.fs.usda.gov/treesearch/65919)
 
-_**KEEP? DELETE?**_ <br>Jolly, William M. 2005. Sensitivity of a fire behavior model to changes in live fuel moisture. In: Proceedings of the Sixth Symposium on Fire and Forest Meteorology; 2005 October 25-27; Canmore, AB, Canada. Boston, MA: American Meteorological Society. 5 p. [ResearchGate](http://researchgate.net/publication/252350312_J21_Sensitivity_of_a_fire_behavior_model_to_changes_in_live_fuel_moisture)
+_**KEEP? DELETE?**_ <br>Jolly, William M. 2005. Sensitivity of a fire behavior model to changes in live fuel moisture. In: Proceedings of the Sixth Symposium on Fire and Forest Meteorology; 2005 October 25-27; Canmore, AB, Canada. Boston, MA: American Meteorological Society. 5 p. [R<sup>G<sup>](http://researchgate.net/publication/252350312_J21_Sensitivity_of_a_fire_behavior_model_to_changes_in_live_fuel_moisture)
 
 Keyser, Tara L. and others. 2018. Short-term stem mortality of 10 deciduous broadleaved species following prescribed burning in upland forests of the Southern US. International Journal of Wildland Fire. 27:42-51. [DOI: 10.1071/WF17058](https://doi.org/10.1071/WF17058)
 
-**LINK** <br> Lawson, Bruce D.; Armitage, O. Brad. 2008. Weather guide for the Canadian forest fire danger rating system. Edmonton, AB, Canada: National Resources Canada, Canadian Forest Service, Northern Forestry Centre. 73 p.
+Lawson, Bruce D.; Armitage, O. Brad. 2008. Weather guide for the Canadian forest fire danger rating system. Edmonton, AB, Canada: National Resources Canada, Canadian Forest Service, Northern Forestry Centre. 73 p. [R<sup>G<sup>](https://www.researchgate.net/publication/265224873_Weather_Guide_Canadian_Forest_Fire_Danger_Rating_System_for_the)
 
 **UPDATED TO CURRENT** <br> Lutes, Duncan C. 2026. FOFEM 6.9.4 User's Guide. Unpublished report on file at: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station, Missoula, MT. 66 p. [Fire Lab](https://research.fs.usda.gov/sites/default/files/2026-06/firelab-fofem_6.9.4_user_guide.pdf)
 
-**LINK** <br> Morris, Glen A. 1987. A simple method for computing spotting distances from wind-driven surface fires. Res. Note. INT-374. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station. 6 p. 
+Morris, Glen A. 1987. A simple method for computing spotting distances from wind-driven surface fires. Res. Note. INT-374. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station. 6 p. [FRAMES](Morris, Glen A. 1987. A simple method for computing spotting distances from wind-driven surface fires. Res. Note. INT-374. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station)
 
-_**KEEP (LINK)? DELETE? (Note Mentioned)**_ <br> National Wildfire Coordinating Group. 2004. Fireline Handbook. PMS 410-1. Boise, ID. 
+_**KEEP? DELETE? (Not Mentioned?)**_ <br> National Wildfire Coordinating Group. 2004. Fireline Handbook. PMS 410-1. Boise, ID. [NWCG](https://gacc.nifc.gov/swcc/dc/nmadc/dispatch_logistics/dispatch/documents/2014%20Wildland%20Fire%20Incident%20Management%20Field%20Guide.pdf)
 
-**LINK** National Wildfire Coordinating Group. 2016. Basic Land Navigation. PMS 475. Boise, ID. 172 p.
+_**KEEP? DELETE? (Not Mentioned?)**_ <br> National Wildfire Coordinating Group. 2004. Fireline Handbook, Part B. Fire Behavior. PMS 410-2. Boise, ID. [NWCG](https://gacc.nifc.gov/oncc/docs/appendixB.pdf)
+
+National Wildfire Coordinating Group. 2016. Basic Land Navigation. PMS 475. Boise, ID. 172 p. [NWCG](https://fs-prod-nwcg.s3.us-gov-west-1.amazonaws.com/s3fs-public/publication/pms475.pdf)
 
 National Wildfire Coordinating Group Fuels Management Committee. 2021. Fireline Production Tables. PMS 210 (Discontinued). Boise, ID. 172 p. [NTDP](https://www.fs.usda.gov/t-d/nwcg/files/NWCG_production_tables_2021.pdf)
 
-**LINK** <br> Reinhardt, Elizabeth D.; Crookston, Nicholas L. 2003. The Fire and Fuels Extension to the Forest Vegetation Simulator. Gen. Tech. Rep. RMRS-GTR-116. Ogden, UT: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 209 p.
+Reinhardt, Elizabeth D.; Crookston, Nicholas L. 2003. The Fire and Fuels Extension to the Forest Vegetation Simulator. Gen. Tech. Rep. RMRS-GTR-116. Ogden, UT: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 209 p. [TreeSearch](https://research.fs.usda.gov/treesearch/5593)
 
-**LINK** <br> Rothermel, Richard C. 1972. A mathematical model for predicting fire spread in wildland fuels. Res. Pap. INT-115. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 40 p.
+Rothermel, Richard C. 1972. A mathematical model for predicting fire spread in wildland fuels. Res. Pap. INT-115. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 40 p. [TreeSearch](https://research.fs.usda.gov/treesearch/32533)
 
-**LINK** <br> Rothermel, Richard C. 1983. How to predict the spread and intensity of forest and range fires. Gen. Tech. Rep. INT-143. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 161 p. 
+Rothermel, Richard C. 1983. How to predict the spread and intensity of forest and range fires. Gen. Tech. Rep. INT-143. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 161 p.  [TreeSearch](https://research.fs.usda.gov/treesearch/24635)
 
-**LINK** <br> Rothermel, Richard C. 1991. Predicting behavior and size of crown fires in the Northern Rocky Mountains. Res. Pap. INT-438. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station. 46 p.
+Rothermel, Richard C. 1991. Predicting behavior and size of crown fires in the Northern Rocky Mountains. Res. Pap. INT-438. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station. 46 p. [TreeSearch](https://research.fs.usda.gov/treesearch/26696)
 
-**LINK** <br> Rothermel, Richard C.; Philpot, Charles W. 1973. Predicting changes in chaparral flammability. Journal of Forestry. 71(10): 640-643.
+Rothermel, Richard C.; Philpot, Charles W. 1973. Predicting changes in chaparral flammability. Journal of Forestry. 71(10): 640-643. [TreeSearch](https://research.fs.usda.gov/treesearch/48635)
 
-**LINK** <br> Ryan, Kevin C.; Amman, Gene D. 1994. Interactions between fire-injured trees and insects in the greater Yellowstone area. In: Despain, Don G., ed. Plants and their environments: Proceedings of the first biennial scientific conference on the Greater Yellowstone Ecosystem; 1991 September 16-17; Yellowstone National Park, WY. Technical Report NPS/NRYELL/NRTR. Denver, CO: U.S. Department of the Interior, National Park Service, Natural Resources Publication Office. 259-271.
+**LINK** <br> Ryan, Kevin C.; Amman, Gene D. 1994. Interactions between fire-injured trees and insects in the greater Yellowstone area. In: Despain, Don G., ed. Plants and their environments: Proceedings of the first biennial scientific conference on the Greater Yellowstone Ecosystem; 1991 September 16-17; Yellowstone National Park, WY. Technical Report NPS/NRYELL/NRTR. Denver, CO: U.S. Department of the Interior, National Park Service, Natural Resources Publication Office. 259-271. [R<sup>G</sup>](https://www.researchgate.net/publication/43410145_Insect_Infestation_of_Fire-Injured_Trees_in_the_Greater_Yellowstone_Area)
 
 **LINK** <br> Ryan, Kevin C.; Reinhardt, Elizabeth D. 1988. Predicting post fire mortality of seven western conifers. Canadian Journal of Forest Research 18: 1291-1297.
 
