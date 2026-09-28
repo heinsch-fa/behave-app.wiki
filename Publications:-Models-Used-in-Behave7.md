@@ -1,3 +1,36 @@
+## DRAFT
+### REMAINING QUESTIONS.
+1. Should we keep the following? Titles are not complete.
+
+   a. Andrews 2007. 2007 BehavePlus: Past, Present, Future
+   b. Finney 2002. 2002 minimum travel time (I don't think this is used in Behave currently.)
+   c. Andrews 1986. ROS/FL from Point Source (Historically the way it was done.)
+
+2. Modifications - Some may be there as I was going through things. \
+   a. Should the Scorch Height category be merged into MORTALITY? \
+   b. Should we add van Wagner 1973 about crown scorch II think it went into the crown transition model but maybe it was just Rothermel? \
+   c. Are there any articles about foliar moisture that we can add? \
+   d. Add Rothermel 1991 to Transition to Crown Fire and Fire Type (in addition to Scott and Reinhardt)? \
+   e. Add Scott/Reinhardt 2005 to CROWN? \
+   f. Add Brown and Simmerman 1986 to MORTALITY (re aspen mortality) \
+   g. Should we add the dead and live fuel moisture to SURFACE? _I cannot force the wiki to indent the following._ :( 
+
+      i. Jolly 2005. Fuel model response to live fuel (This was a paper about sensitivity of fire behavior to live fuel moisture before/while dynamic fuel models were added. [I think])
+
+      ii. Rothermel 1983
+
+      iii. Scott/Burgan 2005
+
+      iv. Others?
+
+3. Bold text that is not in the title is generally an addition that I would like feedback on - keep or delete?
+
+4. For Calculators like Slope, RH, VPD, I picked some NWCG publications that contain calculations the same as or very similar to the ones we used.
+
+5. What am I missing?
+
+---
+
 The Behave fire behavior modeling system version 7 consists of code derived from decades of scientific research, which is described in the following publications. All of the models included in Behave<sup>7</sup> are listed here, separated by module. Citations are included in the list with full references at the bottom of the page. This list has been adapted from Andrews (2014), which was current through version 5. Additional models and modifications incorporated in versions 6 and 7 have been added.
 
 ## SURFACE
