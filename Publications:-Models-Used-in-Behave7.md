@@ -108,12 +108,14 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 > [DOI] Articles by US federal scientists published in scientific journals are generally open source and are linked via their unique Digital Object Identifier (DOI).<br>
 > [Fire Lab](https://research.fs.usda.gov/firelab) is the Missoula Fire Sciences Laboratory, which is part of the US Forest Service.<br>
 > [FMT](https://www.fs.usda.gov/managing-land/fire/fire-management-today), or Fire Management Today, is a quarterly, peer reviewed publication by the US Forest Service.<br>
-> [FRAMES](https://www.frames.gov/), supported by USFS and the University of Idaho, hosts a Resource Catalog. It contains some publications not housed in TreeSearch.<br>
+> [Frames](https://www.frames.gov/), supported by USFS and the University of Idaho, hosts a Resource Catalog. It contains some publications not housed in TreeSearch.<br>
+> [IAFSS](https://iafss.org/) is the International Association for Fire Safety Science, comprised of fire scientists and engineers, which focuses on research and education in structure and wildland fire safety science.
+> [JFSP](https://www.firescience.gov/ords/prd/jf_jfsp/r/jfspublic/home), the Joint Fire Science Program, funds research and supports managers in efforts to improve understanding of wildland fire, fuel, and fire-impacted ecosystems.
 > [NTDP](https://www.fs.usda.gov/t-d/) is the National Technology and Development Center, which is part of the US Forest Service.<br>
 > [NWCG](https://www.nwcg.gov/), the National Wildfire Coordinating Group, provides national leadership to enable interoperable wildland fire operations among federal, state, local, Tribal, and territorial partners.<br>
 > [R<sup>G<sup>](https://www.researchgate.net/) or ResearchGate, is a website for scientists, many of whom upload publications for easier access.<br>
 > [TreeSearch](https://research.fs.usda.gov/products/publications) is the US Forest Service publication archive for science syntheses and peer reviewed publications.<br>
-> _**Note:** Articles in foreign languages can be translated using AI or a web browser._<br>
+> **Note:** Articles in foreign languages can be translated using AI or a web browser._<br>
 
 ---
 Albini, Frank A. 1976a. Computer-based models of wildland fire behavior: a user's manual. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 68 p. [Frames](https://www.frames.gov/documents/behaveplus/publications/Albini_1976_FIREMOD.pdf)
@@ -184,7 +186,7 @@ Campbell, M.J.; Dennison, P.E.; Butler, B.W. 2016. Safe separation distance scor
 
 Campbell, M.J.; Dennison, P.E.; Thompson, M.P.; Butler, B.W. 2022. Assessing potential safety zone suitability using a new online mapping tool. Fire. 5(1): 5. [DOI: 10.3390/fire5010005](https://doi.org/10.3390/fire5010005)
 
-Catchpole, E. A.; de Mestre, N. J.; Gill, A. M. 1982. Intensity of fire at its perimeter. Australian Forestry Research. 12: 47-54. (_Unavailable online_)
+Catchpole, E. A.; de Mestre, N. J.; Gill, A. M. 1982. Intensity of fire at its perimeter. Australian Forestry Research. 12: 47-54. (_Not Available Online_)
 
 Catchpole, E. A.; Alexander, M. E.; Gill, A. M. 1992. Elliptical-fire perimeter- and area-intensity distributions. Canadian Journal of Forest Research. 22: 968-972. [DOI: 10.1139/x92-129](https://doi.org/10.1139/x92-129)
 
@@ -227,7 +229,7 @@ Keyser, Tara L. and others. 2018. Short-term stem mortality of 10 deciduous broa
 
 Lawson, Bruce D.; Armitage, O. Brad. 2008. Weather guide for the Canadian forest fire danger rating system. Edmonton, AB, Canada: National Resources Canada, Canadian Forest Service, Northern Forestry Centre. 73 p. [R<sup>G<sup>](https://www.researchgate.net/publication/265224873_Weather_Guide_Canadian_Forest_Fire_Danger_Rating_System_for_the)
 
-**UPDATED TO CURRENT** <br> Lutes, Duncan C. 2026. FOFEM 6.9.4 User's Guide. Unpublished report on file at: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station, Missoula, MT. 66 p. [Fire Lab](https://research.fs.usda.gov/sites/default/files/2026-06/firelab-fofem_6.9.4_user_guide.pdf)
+_**UPDATED TO CURRENT**_ <br> Lutes, Duncan C. 2026. FOFEM 6.9.4 User's Guide. Unpublished report on file at: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station, Missoula, MT. 66 p. [Fire Lab](https://research.fs.usda.gov/sites/default/files/2026-06/firelab-fofem_6.9.4_user_guide.pdf)
 
 Morris, Glen A. 1987. A simple method for computing spotting distances from wind-driven surface fires. Res. Note. INT-374. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station. 6 p. [FRAMES](Morris, Glen A. 1987. A simple method for computing spotting distances from wind-driven surface fires. Res. Note. INT-374. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station)
 
@@ -249,36 +251,36 @@ Rothermel, Richard C. 1991. Predicting behavior and size of crown fires in the N
 
 Rothermel, Richard C.; Philpot, Charles W. 1973. Predicting changes in chaparral flammability. Journal of Forestry. 71(10): 640-643. [TreeSearch](https://research.fs.usda.gov/treesearch/48635)
 
-**LINK** <br> Ryan, Kevin C.; Amman, Gene D. 1994. Interactions between fire-injured trees and insects in the greater Yellowstone area. In: Despain, Don G., ed. Plants and their environments: Proceedings of the first biennial scientific conference on the Greater Yellowstone Ecosystem; 1991 September 16-17; Yellowstone National Park, WY. Technical Report NPS/NRYELL/NRTR. Denver, CO: U.S. Department of the Interior, National Park Service, Natural Resources Publication Office. 259-271. [R<sup>G</sup>](https://www.researchgate.net/publication/43410145_Insect_Infestation_of_Fire-Injured_Trees_in_the_Greater_Yellowstone_Area)
+Ryan, Kevin C.; Amman, Gene D. 1994. Interactions between fire-injured trees and insects in the greater Yellowstone area. In: Despain, Don G., ed. Plants and their environments: Proceedings of the first biennial scientific conference on the Greater Yellowstone Ecosystem; 1991 September 16-17; Yellowstone National Park, WY. Technical Report NPS/NRYELL/NRTR. Denver, CO: U.S. Department of the Interior, National Park Service, Natural Resources Publication Office. 259-271. [R<sup>G</sup>](https://www.researchgate.net/publication/43410145_Insect_Infestation_of_Fire-Injured_Trees_in_the_Greater_Yellowstone_Area)
 
-**LINK** <br> Ryan, Kevin C.; Reinhardt, Elizabeth D. 1988. Predicting post fire mortality of seven western conifers. Canadian Journal of Forest Research 18: 1291-1297.
+Ryan, Kevin C.; Reinhardt, Elizabeth D. 1988. Predicting post fire mortality of seven western conifers. Canadian Journal of Forest Research 18: 1291-1297. [DOI: 10.1139/x88-199](https://cdnsciencepub.com/doi/10.1139/x88-199)
 
-**LINK** <br> Schroeder, Mark J. 1969. Ignition probability. Unpublished report on file at: U.S. Department of Agriculture, Forest Service, Rocky Mountain Forest and Range Experiment Station, Fort Collins, CO, 26 p.
+Schroeder, Mark J. 1969. Ignition probability. Unpublished report on file at: U.S. Department of Agriculture, Forest Service, Rocky Mountain Forest and Range Experiment Station, Fort Collins, CO, 26 p. [FRAMES](https://www.frames.gov/documents/behaveplus/publications/Schroeder_1969_OR2106-1.pdf)
 
-Schroeder, Mark J., & Buck, Charles C. (1970). Fire weather: A guide for application of meteorological information to forest fire control operations (Agriculture Handbook 360). U.S. Department of Agriculture, Forest Service. 229 p. https://www.nwcg.gov/publications/pms425-1/fire-weather-pms-425-1
+Schroeder, Mark J., & Buck, Charles C. (1970). Fire weather: A guide for application of meteorological information to forest fire control operations (Agriculture Handbook 360). U.S. Department of Agriculture, Forest Service. 229 p. [NWCG](https://www.nwcg.gov/publications/pms425-1/fire-weather-pms-425-1)
 
-_**KEEP (**LINK**? DELETE?**_  <br> Scott, Joe H.; Burgan, Robert E. 2005. Standard fire behavior fuel models: a comprehensive set for use with Rothermel's surface fire spread model. Gen. Tech. Rep. RMRS-GTR-153. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 72 p.
+_**KEEP? DELETE?**_  <br> Scott, Joe H.; Burgan, Robert E. 2005. Standard fire behavior fuel models: a comprehensive set for use with Rothermel's surface fire spread model. Gen. Tech. Rep. RMRS-GTR-153. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 72 p. [TreeSearch](https://research.fs.usda.gov/treesearch/9521)
 
 Scott, Joe H.; Reinhardt, Elizabeth D. 2001. Assessing crown fire potential by linking models of surface and crown fire behavior. Res. Pap. RMRS-RP-29. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 59 p. [TreeSearch](https://doi.org/10.2737/RMRS-RP-29)
 
-**LINK** <br> Scott, Joe H.; Reinhardt, Elizabeth D. 2005. Stereo photo guide for estimating canopy fuel characteristics in conifer stands. Gen. Tech. Rep. RMRS-GTR-145. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 49 p.
+Scott, Joe H.; Reinhardt, Elizabeth D. 2005. Stereo photo guide for estimating canopy fuel characteristics in conifer stands. Gen. Tech. Rep. RMRS-GTR-145. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 49 p. [TreeSearch](https://research.fs.usda.gov/treesearch/8473)
 
-**LINK** <br> Sellers, William D. 1965. Physical Climatology. Chicago, IL. The University of Chicago Press. 272 p.
+Sellers, William D. 1965. Physical Climatology. Chicago, IL. The University of Chicago Press. 272 p. (_Not Available Online_)
 
-**LINK** <br> Thomas, Philip H. 1963. The size of flames from natural fires. In: Proceedings, 9th International Symposium on Combustion; 1962; Ithaca, NY: Academic Press: 844-859.
+Thomas, Philip H. 1963. The size of flames from natural fires. In: Proceedings, 9th International Symposium on Combustion; 1962; Ithaca, NY: Academic Press: 844-859. [IAFSS](https://publications.iafss.org/publications/frn/497/-1)
 
-**LINK** <br> Turner, Jack A.; Lawson, Bruce D. 1978. Weather in the Canadian Forest Fire Danger Rating System: a user guide to national standards and practices. Inf. Rep. BC-X-177. Victoria, BC, Canada: Canadian Forest Service, Pacific Forestry Centre. 40 p.
+Turner, Jack A.; Lawson, Bruce D. 1978. Weather in the Canadian Forest Fire Danger Rating System: a user guide to national standards and practices. Inf. Rep. BC-X-177. Victoria, BC, Canada: Canadian Forest Service, Pacific Forestry Centre. 40 p. (_Not Available Online_)
 
-**LINK** <br> Van Wagner, Charles E. 1973. Height of crown scorch in forest fires. Canadian Journal of Forest Research 3(3): 373-378.
+Van Wagner, Charles E. 1973. Height of crown scorch in forest fires. Canadian Journal of Forest Research 3(3): 373-378. [DOI: 10.1139/x73-055](https://cdnsciencepub.com/doi/10.1139/x73-055)
 
-**LINK** <br> Van Wagner, Charles E. 1977. Conditions for the start and spread of crown fire. Canadian Journal of Forest Research. 7(1): 23-34.
+Van Wagner, Charles E. 1977. Conditions for the start and spread of crown fire. Canadian Journal of Forest Research. 7(1): 23-34. [DOI: 10.1139/x77-004](https://cdnsciencepub.com/doi/10.1139/x77-004)
 
-**LINK** <br> Van Wagner, Charles E. 1989. Prediction of crown fire behavior in conifer stands. In: MacIver, D. C.; Auld, H.; Whitewood, R., eds. Proceedings of the 10th Conference on Fire and Forest Meteorology; 1989 April 17-21, 1989; Ottawa, ON. Canada: Environment Canada, Forestry Canada: 207-212.
+Van Wagner, Charles E. 1989. Prediction of crown fire behavior in conifer stands. In: MacIver, D. C.; Auld, H.; Whitewood, R., eds. Proceedings of the 10th Conference on Fire and Forest Meteorology; 1989 April 17-21, 1989; Ottawa, ON. Canada: Environment Canada, Forestry Canada: 207-212. (_Not Available Online_)
 
-**LINK** <br> Van Wagner, Charles E. 1993. Prediction of crown fire behavior in two stands of jack pine. Canadian Journal of Forest Research. 23(3): 442-449.
+Van Wagner, Charles E. 1993. Prediction of crown fire behavior in two stands of jack pine. Canadian Journal of Forest Research. 23(3): 442-449. [DOI: 10.1139/x77-004](https://cdnsciencepub.com/doi/10.1139/x77-004)
 
-**LINK** <br> Wang, G. Geoff; Wangen, Steve; Reinhardt, Elizabeth; Waldrop, Thomas A.; Outcalt, Kenneth W.; Walker, Joan L.: Brockway, Dale G.; Haywood, James D.; Hiers, J. Kevin. 2007. Modify FOFEM for use in the Coastal Plain Region of the Southeastern US. Program Report 5-4-3-06. Joint Fire Science Program. 78 p.
+Wang, G. Geoff; Wangen, Steve; Reinhardt, Elizabeth; Waldrop, Thomas A.; Outcalt, Kenneth W.; Walker, Joan L.: Brockway, Dale G.; Haywood, James D.; Hiers, J. Kevin. 2007. Modify FOFEM for use in the Coastal Plain Region of the Southeastern US. Program Report 5-4-3-06. Joint Fire Science Program. 78 p. [JFSP](https://www.firescience.gov/ords/prd/jf_jfsp/file/getfile/FINAL_REPORT/282)
 
-**LINK** <br> Weiss, David. 1997. Fuel modeling efforts for chaparral. California Fuels Committee, Resource Management: The Fire Element; Spring/Summer 1997. 2 p.
+Weise, David. 1997. Fuel modeling efforts for chaparral. California Fuels Committee, Resource Management: The Fire Element; Spring/Summer 1997. 2 p.  (_Not Available Online_)
 
 
