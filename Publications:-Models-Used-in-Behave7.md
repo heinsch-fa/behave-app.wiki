@@ -88,7 +88,6 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 | :--- | :--- |
 | Fire containment ⠀⠀⠀⠀  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀| Albini and others 1978 <br> Fried and Fried 1996 <br> Fried and Fried 2010 <br> Finney and others 2025 |
 | Fireline Production Rates | Broyles 2013 <br> NWCG 2021 |
-| **Probability of Ignition??** | **?** | **?** |
 
 ## CALCULATORS 
 **Add link to Firefighter Math???**
@@ -145,7 +144,7 @@ Anderson, Hal E. 1983. Predicting wind-driven wild land fire size and shape. Res
 
 Andrews, Patricia L. 1986. BEHAVE: fire behavior prediction and fuel modeling system--BURN Subsystem, Part 1. Gen. Tech. Rep. INT-194. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station. 130 p. [TreeSearch](https://doi.org/10.2737/INT-GTR-194)
 
-_**KEEP? DELETE?**_ Andrews, Patricia L. 2007. BehavePlus fire modeling system: past, present, and future. In: Proceedings of Seventh Symposium on Fire and Forest Meteorology; 2007 October 23-25; Bar Harbor, ME. Boston, MA: American Meteorological Society. 13 p. [TreeSearch](https://research.fs.usda.gov/treesearch/31549)
+_**KEEP? DELETE?**_ <br> Andrews, Patricia L. 2007. BehavePlus fire modeling system: past, present, and future. In: Proceedings of Seventh Symposium on Fire and Forest Meteorology; 2007 October 23-25; Bar Harbor, ME. Boston, MA: American Meteorological Society. 13 p. [TreeSearch](https://research.fs.usda.gov/treesearch/31549)
 
 Andrews, Patricia L. 2012. Modeling wind adjustment factor and midflame wind speed for Rothermel's surface fire spread model. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 39 p. [TreeSearch](https://doi.org/10.2737/RMRS-GTR-266)
 
@@ -218,11 +217,11 @@ Fried, Jeremy S.; Fried, Burton D. 2010. A foundation for initial attack simulat
 
 Hough, Walter A.; Albini, Frank A. 1978. Predicting fire behavior in palmetto-gallberry fuel complexes. Res. Pap. SE-174. Asheville, NC: U.S. Department of Agriculture, Forest Service, Southeastern Forest Experiment Station. 44 p. [TreeSearch](https://research.fs.usda.gov/treesearch/45139)
 
-**LINK** <br> Jimenez, Dan. 2023. The Safe Separation Distance Evaluator: Is my safety zone big enough? Science You Can Use (in 5 Minutes), February 2023. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 2 p.
+<br> Jimenez, Dan. 2023. The Safe Separation Distance Evaluator: Is my safety zone big enough? Science You Can Use (in 5 Minutes), February 2023. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 2 p. [TreeSearch](https://research.fs.usda.gov/treesearch/65919)
 
-_**KEEP (LINK)? DELETE?**_ Jolly, William M. 2005. Sensitivity of a fire behavior model to changes in live fuel moisture. In: Proceedings of the Sixth Symposium on Fire and Forest Meteorology; 2005 October 25-27; Canmore, AB, Canada. Boston, MA: American Meteorological Society. 5 p.
+_**KEEP? DELETE?**_ <br>Jolly, William M. 2005. Sensitivity of a fire behavior model to changes in live fuel moisture. In: Proceedings of the Sixth Symposium on Fire and Forest Meteorology; 2005 October 25-27; Canmore, AB, Canada. Boston, MA: American Meteorological Society. 5 p. [ResearchGate](http://researchgate.net/publication/252350312_J21_Sensitivity_of_a_fire_behavior_model_to_changes_in_live_fuel_moisture)
 
-**LINK** <br> Keyser, Tara L. and others. 2018. Short-term stem mortality of 10 deciduous broadleaved species following prescribed burning in upland forests of the Southern US. International Journal of Wildland Fire. 27:42-51. [DOI: 10.1071/WF17058](https://doi.org/10.1071/WF17058)
+Keyser, Tara L. and others. 2018. Short-term stem mortality of 10 deciduous broadleaved species following prescribed burning in upland forests of the Southern US. International Journal of Wildland Fire. 27:42-51. [DOI: 10.1071/WF17058](https://doi.org/10.1071/WF17058)
 
 **LINK** <br> Lawson, Bruce D.; Armitage, O. Brad. 2008. Weather guide for the Canadian forest fire danger rating system. Edmonton, AB, Canada: National Resources Canada, Canadian Forest Service, Northern Forestry Centre. 73 p.
 
