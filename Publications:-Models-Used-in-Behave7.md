@@ -57,7 +57,7 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 | Palmetto-gallberry special case fuel model | Hough and Albini 1978 |
 | **Added to Mortality** <br> Western aspen special case fuel model | Brown and Simmerman 1986 <br> Brown and Debyle 1987 |
 | Probability of ignition from firebrand | Schroeder 1969 |
-| Elliptical fire size and shape, area, perimeter, **spread distance,** length-to-width ratio | Anderson 1983 <br> Andrews 1986 <br> _**Finney 2002**_ |
+| Elliptical fire size and shape, area, perimeter, **spread distance,** length-to-width ratio | Anderson 1983 <br> Andrews 1986 <br> _**Finney 2002 ??**_ |
 | Spotting distance from a burning pile | Albini 1981 |
 | Spotting distance from a wind-driven surface fire | Albini 1983a <br> Albini 1983b <br> Chase 1984 <br> Morris 1987 |
 
@@ -86,32 +86,32 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 ## CONTAIN
 | **MODELS** | **REFERENCES** |
 | :--- | :--- |
-| Fire containment ⠀⠀⠀⠀  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀| Albini and others 1978 <br> Fried and Fried 1996 <br> Fried and Fried 2010 <br> Finney and others 2025 |
+| Fire containment ⠀⠀⠀⠀  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀| Albini and others 1978 ⠀⠀⠀⠀⠀<br> Fried and Fried 1996 <br> Fried and Fried 2010 <br> Finney and others 2025 |
 | Fireline Production Rates | Broyles 2013 <br> NWCG 2021 |
 
 ## CALCULATORS 
 **Add link to Firefighter Math???**
 | CALCULATOR | **MODELS** | **REFERENCES** |
 | :--- | :--- | :--- |
-| Probability of Ignition | Probability of ignition from firebrand⠀⠀⠀ | Schroeder 1969 |
+| Probability of Ignition | Probability of ignition from firebrand⠀⠀⠀⠀⠀⠀ | Schroeder 1969 |
 | 1-Hour Fuel Moisture | Fine Dead Fuel Moisture <br> (Reference Fuel Moisture and  <br> Correction) | Rothermel 1983 |
 | Slope from Map Measurements | Calculate using Map Distance, <br> Contour Interval, # Contours  | As described in NWCG 2016⠀ |
-| Vapor Pressure Deficit | Calculate using Temperature and Relative Humidity  | As described in <br> Sellers 1965 |
+| Vapor Pressure Deficit | Calculate using Temperature and <br> Relative Humidity  | As described in <br> Sellers 1965 |
 | Relative Humidity | Calculate using Dry Bulb and <br> Wet Bulb Temperature | As described in <br> Schroeder and Buck (1970) |
-| Safe Separation Distance <br> & Safety Zone Size | Calculate using Wind Speed, Slope, <br> Burn Conditions, Vegetation Height. <br> Includes both radiant and convective <br> heating | Butler 2014 <br> Campbell and others 2016 <br> Campbell and others 2022 <br> Jimenez 2023 |
+| Safe Separation Distance <br> & Safety Zone Size | Calculate using Wind Speed, Slope, <br> Burn Conditions, Vegetation Height. <br> Includes both radiant and convective <br> heating | Butler 2014 <br> Campbell & others 2016 <br> Campbell & others 2022 <br> Jimenez 2023 |
 
 
 ### References cited in the tables above
 ---
 > [!NOTE]
-> **Web Links:** We provide open-source links to reference documents when possible. Older documents may not be available online. The link name tells you where the article is housed.<br>
-> [DOI] Articles by US federal scientists published in scientific journals are generally open source and are linked via their unique Digital Object Identifier (DOI).<br>
-> [Fire Lab](https://research.fs.usda.gov/firelab) is the Missoula Fire Sciences Laboratory, which is part of the US Forest Service.<br>
-> [FMT](https://www.fs.usda.gov/managing-land/fire/fire-management-today), or Fire Management Today, is a quarterly, peer reviewed publication by the US Forest Service.<br>
+> **Web Links:** We provide open-source links to reference documents when possible. Older documents may not be available online. The link name tells you the document's source.<br>
+> [DOI] Articles written by US federal scientists and published in scientific journals are generally open source and linked via the Digital Object Identifier (DOI).<br>
+> [Fire Lab](https://research.fs.usda.gov/firelab) is the Missoula Fire Sciences Laboratory, which is part of the USDA Forest Service.<br>
+> [FMT](https://www.fs.usda.gov/managing-land/fire/fire-management-today), or Fire Management Today, is a quarterly, peer reviewed publication by the USDA Forest Service.<br>
 > [Frames](https://www.frames.gov/), supported by USFS and the University of Idaho, hosts a Resource Catalog. It contains some publications not housed in TreeSearch.<br>
-> [IAFSS](https://iafss.org/) is the International Association for Fire Safety Science, comprised of fire scientists and engineers, which focuses on research and education in structure and wildland fire safety science.
-> [JFSP](https://www.firescience.gov/ords/prd/jf_jfsp/r/jfspublic/home), the Joint Fire Science Program, funds research and supports managers in efforts to improve understanding of wildland fire, fuel, and fire-impacted ecosystems.
-> [NTDP](https://www.fs.usda.gov/t-d/) is the National Technology and Development Center, which is part of the US Forest Service.<br>
+> [IAFSS](https://iafss.org/) is the International Association for Fire Safety Science, comprised of fire scientists and engineers, which focuses on research and education in structure and wildland fire safety science.<br>
+> [JFSP](https://www.firescience.gov/ords/prd/jf_jfsp/r/jfspublic/home), the Joint Fire Science Program, funds research and supports managers in efforts to improve understanding of wildland fire, fuel, and fire-impacted ecosystems.<br>
+> [NTDP](https://www.fs.usda.gov/t-d/) is the National Technology and Development Center, which is part of the USDA Forest Service.<br>
 > [NWCG](https://www.nwcg.gov/), the National Wildfire Coordinating Group, provides national leadership to enable interoperable wildland fire operations among federal, state, local, Tribal, and territorial partners.<br>
 > [R<sup>G<sup>](https://www.researchgate.net/) or ResearchGate, is a website for scientists, many of whom upload publications for easier access.<br>
 > [TreeSearch](https://research.fs.usda.gov/products/publications) is the US Forest Service publication archive for science syntheses and peer reviewed publications.<br>
@@ -231,7 +231,7 @@ Lawson, Bruce D.; Armitage, O. Brad. 2008. Weather guide for the Canadian forest
 
 _**UPDATED TO CURRENT**_ <br> Lutes, Duncan C. 2026. FOFEM 6.9.4 User's Guide. Unpublished report on file at: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station, Missoula, MT. 66 p. [Fire Lab](https://research.fs.usda.gov/sites/default/files/2026-06/firelab-fofem_6.9.4_user_guide.pdf)
 
-Morris, Glen A. 1987. A simple method for computing spotting distances from wind-driven surface fires. Res. Note. INT-374. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station. 6 p. [FRAMES](Morris, Glen A. 1987. A simple method for computing spotting distances from wind-driven surface fires. Res. Note. INT-374. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station)
+Morris, Glen A. 1987. A simple method for computing spotting distances from wind-driven surface fires. Res. Note. INT-374. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Research Station. 6 p. [FRAMES](https://www.frames.gov/documents/behaveplus/publications/Morris_1987_INT-RN-374.pdf)
 
 _**KEEP? DELETE? (Not Mentioned?)**_ <br> National Wildfire Coordinating Group. 2004. Fireline Handbook. PMS 410-1. Boise, ID. [NWCG](https://gacc.nifc.gov/swcc/dc/nmadc/dispatch_logistics/dispatch/documents/2014%20Wildland%20Fire%20Incident%20Management%20Field%20Guide.pdf)
 
