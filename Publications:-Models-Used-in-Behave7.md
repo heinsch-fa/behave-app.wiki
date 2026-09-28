@@ -115,7 +115,7 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 > [NWCG](https://www.nwcg.gov/), the National Wildfire Coordinating Group, provides national leadership to enable interoperable wildland fire operations among federal, state, local, Tribal, and territorial partners.<br>
 > [R<sup>G<sup>](https://www.researchgate.net/) or ResearchGate, is a website for scientists, many of whom upload publications for easier access.<br>
 > [TreeSearch](https://research.fs.usda.gov/products/publications) is the US Forest Service publication archive for science syntheses and peer reviewed publications.<br>
-> **Note:** Articles in foreign languages can be translated using AI or a web browser._<br>
+> _**Note:** Articles in foreign languages can be translated using AI or a web browser._<br>
 
 ---
 Albini, Frank A. 1976a. Computer-based models of wildland fire behavior: a user's manual. Ogden, UT: U.S. Department of Agriculture, Forest Service, Intermountain Forest and Range Experiment Station. 68 p. [Frames](https://www.frames.gov/documents/behaveplus/publications/Albini_1976_FIREMOD.pdf)
