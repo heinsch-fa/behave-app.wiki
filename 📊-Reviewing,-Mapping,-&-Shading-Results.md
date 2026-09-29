@@ -11,7 +11,7 @@ The **Review Run** screen acts as a vital data verification checkpoint before yo
 
 ## 🛠️ Step-by-Step Instructions
 
-### 1️⃣ Reviewing Results
+### 1️⃣ Reviewing Results of the Run
 Look at the results carefully. Do they appear reasonable? Do they match fire observations? 
 * **Action Required:** Are all required outputs included?
 * **Action Required:** Is the range of outputs outputs reasonable when compared to current or past fire behavior. 
@@ -38,10 +38,13 @@ When you generate the final results, a separate table is produced for spread dis
 
 ### 3️⃣ Setting Up Table Shading Filters
 Highlight specific thresholds for change or prescribed fire parameters values on the Review page.
-* **Action Required:** Locate your target tracking variable in the table, and then check the box under the **ENABLED?** column.
+* **Action Required:** Locate the variable of interest in the table, and check the box under the **ENABLED?** column.
 * **Action Required:** Type your boundary thresholds directly into the **MINIMUM** and **MAXIMUM** boxes.
-* **Important Detail:** _To prevent misinterpretation, Behave<sup>7</sup> shades columns in all directions that meet the criteria. Table shading is extended to related boxes. If any value is shaded, it is shaded in all related boxes. If a specific output (e.g., rate of spread) does not meet the specified criteria, all related outputs (e.g., flame length) will also be marked as not meeting the criteria. 
-**Note:** Variables not related to the selected outputs (e.g., **???**) will not display color shading.
+* **Important Detail:** These thresholds are used to identify which outputs meet the specified criteria (green) and which ones do not (red). If a value fails to meet the criteria, the same cell in related outputs is also assumed to fail the criteria. That way, regardless of the table you are reviewing, you can see which inputs do not meet the criteria. 
+   *  _To prevent misinterpretation,_ Behave<sup>7</sup> reviews the outputs for all spread directions (e.g., Heading, Flanking, and Backing) separately.   If the criteria are not met by a heading fire, but are met by backing fire, the two tables will reveal that as the cell will be red for heading fire and green for backing fire. 
+   * Related outputs are also shaded so that you can more easily determine what outputs occur when the criteria are met. For example, if a value for Heading Rate of Spread does not meet the criteria, the same cell will be shaded red for Heading Flame Length.
+   * If you have multiple criteria, cells that do not meet the criteria for _any_ of the outputs are shaded in all tables.  
+   * **Note:** Variables not related to the selected outputs (e.g., **???**) will not display color shading.
 
 ---
 
