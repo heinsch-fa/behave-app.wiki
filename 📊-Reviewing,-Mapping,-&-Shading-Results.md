@@ -37,7 +37,7 @@ Translate real-world linear distances into map distances based on the scale of t
 When you generate the final results, a separate table is produced for spread distance in map units.
 
 ### 3️⃣ Setting Up Table Shading Filters
-Highlight specific thresholds for change or prescribed fire parameters values in the 
+Highlight specific thresholds for change or prescribed fire parameters values on the Review page.
 * **Action Required:** Locate your target tracking variable in the table, and then check the box under the **ENABLED?** column.
 * **Action Required:** Type your boundary thresholds directly into the **MINIMUM** and **MAXIMUM** boxes.
 * **Important Detail:** _To prevent misinterpretation, Behave<sup>7</sup> shades columns in all directions that meet the criteria. Table shading is extended to related boxes. If any value is shaded, it is shaded in all related boxes. If a specific output (e.g., rate of spread) does not meet the specified criteria, all related outputs (e.g., flame length) will also be marked as not meeting the criteria. 
