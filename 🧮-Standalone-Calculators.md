@@ -38,9 +38,9 @@ There are six calculators related to fire behavior.
 * **1-Hour Fuel Moisture:** Replicates the traditional reference tables found in the IRPG, NWCG Fire Behavior Field Reference Guide (PMS-437), and Guide to Fire Behavior Assessment (PMS-437-1).
     * _Note: This is the only calculator that updates automatically using sequential drop-down selections instead of a manual **Compute** button._
 * **Slope from Map Measurements:** Computes topographical slope as a percentages and in absolute degrees using map scale, paper map distance, contour intervals, and boundary interval counts.
-* **Vapor Pressure Deficit (VPD): ** Evaluates air dryness trends by calculating atmospheric pressure deficits. Requires **Air Temperature** and **Relative Humidity** input values.
+* **Vapor Pressure Deficit (VPD):** Evaluates air dryness trends by calculating atmospheric pressure deficits. Requires **Air Temperature** and **Relative Humidity** input values.
 * **Relative Humidity:** Calculates immediate localized air humidity thresholds using Dry Bulb Temperature, Wet Bulb Temperature, and exact Site Elevation. _Outputs from this module provide one of the required inputs for the 1-Hour Fuel Moisture matrix._
-* **Safe Separation Distance & Safety Zone Size:** Applies recent research modeling the combined structural threat of both radiant and convective energy transfers to protect field crews. Inputs incorporate 20-ft Wind Speed, Slope Class, Burning Condition, and Vegetation Height.
+* **Safe Separation Distance & Safety Zone Size:** Applies recent research modeling the combined effect of radiant and convective energy transfer to better protect resources. Inputs include 20-ft Wind Speed, Slope Class, Burning Condition, and Vegetation Height.
 
 <p align="center"><img width="987" height="550" alt="Calculators in Behave version 7" src="https://github.com/user-attachments/assets/7a12d9ed-c915-4ced-8f98-e5d267587600" /></p>
 
