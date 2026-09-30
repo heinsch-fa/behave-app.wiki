@@ -1,5 +1,5 @@
 # Introduction
-Behave version 7 is undergoing active development as we continue to add both existing elements from BehavePlus v6 (BP v6), aspects of the First Order Fire Effects Model (FOFEM) and additional new functionality. Behave<sup>7</sup> is a Minimum Viable Product as it has enough features enough core features to be usable by early adopters while ensuring that the outputs are accurate. Since there are frequent updates, please check the the [Latest Release](https://github.com/firelab/behave-app/releases/latest) page to ensure you have the latest version. The seven documents, including this one, listed in the right-hand panel and at the bottom of the page provide information related to Behave<sup>7</sup>.
+Behave version 7 is undergoing active development as we continue to add both existing elements from BehavePlus v6 (BP v6), aspects of the First Order Fire Effects Model (FOFEM) and additional new functionality. Since there are frequent updates, please check the the [Latest Release](https://github.com/firelab/behave-app/releases/latest) page to ensure you have the latest version and to view any changes not yet listed below.
 
 # Summary of Changes, Behave Version 7.1.5
 
