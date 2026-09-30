@@ -4,9 +4,7 @@ For the latest version of the software, visit the
 **[Behave7 Release Page](https://github.com/firelab/behave-app/releases/latest)**.
 
 ---
-**DELETE** this section when ready to publish.
-
-(and the three dashes above and below it).
+**DELETE** this section when ready to publish (and the three dashes above and below it).
 
 The original 4,200 word Introduction
 
