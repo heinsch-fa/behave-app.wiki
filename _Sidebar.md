@@ -17,12 +17,12 @@ The original 4,200 word Introduction
     * **[[Frequently Asked Questions (FAQs)]]**
 
 ### Software Installation and Release Notice
-* [[Installation Instructions]]
-* [[Release Notice]]
-* [License](https://github.com/firelab/behave-app/blob/main/LICENSE.txt)
+* **[[Installation Instructions]]**
+* **[[Release Notice]]**
+* **[License](https://github.com/firelab/behave-app/blob/main/LICENSE.txt)**
 
 ### Additional Information (COMING SOON)
-* [[Publications: Models Used in Behave7]] related to the code used in Behave<sup>7</sup>
-* [[Known Bugs]] _**(No Content)**_
-* [[Change Log]]
-* [[Summary of Changes]] _**(No Content)**_
+* **[[Publications: Models Used in Behave7]]** related to the code used in Behave<sup>7</sup>
+* **[[Known Bugs]]** _**(No Content)**_
+* **[[Change Log]]**
+* **[[Summary of Changes]]** _**(No Content)**_
