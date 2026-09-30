@@ -6,6 +6,8 @@ For the latest version of the software, visit the
 ---
 **DELETE** this section when ready to publish.
 
+(and the three dashes above and below it).
+
 The original 4,200 word Introduction
 
 [[(OLD!!) Introduction to Behave Fire Modeling System version 7.1]]
