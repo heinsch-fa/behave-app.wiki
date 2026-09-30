@@ -55,7 +55,7 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 | Combining two fuel models, 2-dimensional expected spread | Finney 2003 |
 | Chaparral special case fuel model | Rothermel and Philpot 1973 <br> Cohen 1986 |
 | Palmetto-gallberry special case fuel model | Hough and Albini 1978 |
-| **Added to Mortality** <br> Western aspen special case fuel model | Brown and Simmerman 1986 <br> Brown and Debyle 1987 |
+| Western aspen special case fuel model _(Fire behavior only)_ | Brown and Simmerman 1986 <br> Brown and Debyle 1987 |
 | Probability of ignition from firebrand | Schroeder 1969 |
 | Elliptical fire size and shape, area, perimeter, **spread distance,** length-to-width ratio | Anderson 1983 <br> Andrews 1986 <br> _**Finney 2002 ??**_ |
 | Spotting distance from a burning pile | Albini 1981 |
@@ -79,7 +79,8 @@ The Behave fire behavior modeling system version 7 consists of code derived from
 ## TREE MORTALITY
 | **MODELS** | **REFERENCES** |
 | :--- | :--- |
-| Tree mortality⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Brown and Simmerman 1986 <br> Ryan and Reinhardt 1988 <br> Ryan and Amman 1994 <br> Reinhardt and Crookston 2003 <br> Wang and others 2007 <br> Hood and others 2007 <br> Keyser and others 2018 ⠀⠀ |
+| Tree mortality⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Ryan and Reinhardt 1988 <br> Ryan and Amman 1994 <br> Reinhardt and Crookston 2003 <br> Wang and others 2007 <br> Hood and others 2007 <br> Keyser and others 2018 ⠀⠀ |
+| Western aspen special case fuel model _(Mortality only)_ | Brown and Simmerman 1986 <br> Brown and Debyle 1987 |
 | Bark thickness | Ryan and Reinhardt 1988 <br> Reinhardt and Crookston 2003 <br> Wang and others 2007 <br> **Lutes 2026** |
 | **Scorch height??** | ? | ? |
 
