@@ -12,7 +12,16 @@ Here are a few links to get you started.
 ## Tips and Tricks
 
 ### LINKS
- Use double brackets like 
+To link to a **website**, use single brackets around a title, and with no spaces, use parentheses around the entire URL.
+
+To link to another page in the wiki, 
+section in the same page, the format is similar to a web link. add a title using single brackets. With no spaces, use parentheses around the link. 
+You can create it to . add a number sign to the beginning, change the heading to small letters, and replace any spaces with a dash. 
+- Or, click on **Preview**, right-click on the link, return to the **Write** window and paste it. 
+
+To view the Lists, it would be [Lists](#lists), with "LISTS" inside single brackets and "#lists" inside the parentheses". There should be no spaces in the link.
+
+
 
 
 ### LINE BREAKS
