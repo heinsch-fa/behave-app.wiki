@@ -10,7 +10,7 @@ This software is driven by either **Java** or **Amazon Corretto** using the Java
 ---
 Navigate to the directory where you saved your program package (e.g., **`C:\Workspace\Behave7`**).
 * **ZIP Distribution:** Double-click **`Behave7.exe`**. This version contains all software needed to run Behave<sup>7</sup>.
-* **JAR Distribution:** Open the **`app**`** subfolder and double-click on the **`behave7.jar`**.
+* **JAR Distribution:** Open the **`app`** subfolder and double-click on the **`behave7.jar`**.
 ---
 > [!Note]
 > **Using the JAR File?** _Ensure either Java or Amazon Corretto and a web browser (Chrome is preferred) have been installed on your computer._
