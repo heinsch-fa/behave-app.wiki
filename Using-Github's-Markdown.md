@@ -14,8 +14,14 @@ Here are a few links to get you started.
 ### LINKS
 To link to a **website**, use single brackets around a title, and with no spaces, use parentheses around the entire URL.
 
-To link to another page in the wiki, 
-section in the same page, the format is similar to a web link. add a title using single brackets. With no spaces, use parentheses around the link. 
+To link to another page in the wiki, copy the page title. Then use double square brackets around the entire title with no spaces. If the title contains an image like those in the Behave<sup>7</sup> wiki, it must be included.
+
+To link to another section in the same page, use the format for a website with single brackets to add a title and parentheses around the actual link. To make the link, you can either 
+- create the link by adding a number sign to the beginning of the header, use only lower class letters, and replace any spaces with dashes. 
+
+Finally, the link to a specific section on another page, add a title in single brackets and combine the page title and the section title in parentheses.
+The link to the Behave<sup>7</sup> template page would b
+Link to a section n the same page, the format is similar to a web link. add a title using single brackets. With no spaces, use parentheses around the link. 
 You can create it to . add a number sign to the beginning, change the heading to small letters, and replace any spaces with a dash. 
 - Or, click on **Preview**, right-click on the link, return to the **Write** window and paste it. 
 
