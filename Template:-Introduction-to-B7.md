@@ -14,8 +14,8 @@ A Functional Overview is "a high-level summary that explains what a system, soft
 ---
 > [!NOTE]
 > 💡 **Key Workspace Capability**
-> Notes can be added to draw attention to any topic. You can use sizing with a hashtag or bold the font with double asterisks before and after.
->  Add gray lines above and below a NOTE to split it from surrounding text using three dashes. Add a blank line above and below the note.
+> Notes can be added to draw attention to any topic. Use sizing with a hashtag or add bold font with double asterisks before and after.
+>  Add gray lines above and below a NOTE to split a topic from surrounding text using three dashes.
 ---
 
 ---
@@ -28,7 +28,6 @@ A Functional Overview is "a high-level summary that explains what a system, soft
 > [!TIP]
 > Enter the title and then the tip.
 ---
-
 
 
 ## 🛠️ Step-by-Step Instructions
@@ -53,7 +52,7 @@ Write a very brief conceptual sentence explaining the action item.
 
 The numbers are standard Unicode keycap emoji. To get additional numbers, do one of the following. 
 
-**Copy & Paste:** 
+**Copy & Paste:**  from the following table
 * There are 13 keycap emoji:
 
 <div align="center">
@@ -83,7 +82,6 @@ The numbers are standard Unicode keycap emoji. To get additional numbers, do one
 * On **Windows**, press the **Windows Key + Period (.)** to open the emoji panel. 
     * Search for the number (e.g., four, 4, five, 5, six, or 6) and click on the emoji (e.g., 4️⃣, 5️⃣, or 6️⃣). 
     * They will resize with the accompanying text.
-
 * On a **Mac**, press **Control + Command + Spacebar**.
 
 ---
