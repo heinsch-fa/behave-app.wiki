@@ -1,18 +1,8 @@
 ### [[Home]]
 
-For the latest version of the software, visit the
-**[Behave7 Release Page](https://github.com/firelab/behave-app/releases/latest)**.
+For the latest information, visit the **[Behave website](https://www.frames.gov/behave/home)** on Frames. 
 
----
-**DELETE** this section when ready to publish (and the three dashes above and below it).
-
-The original 4,200 word Introduction
-
-[[(OLD!!) Introduction to Behave Fire Modeling System version 7.1]]
-* **NEW** The pages in the OVERVIEW replace the original 4,200 word document
----
-
-### Overview
+### Overview of Behave<sup>7</sup>
 * **[[📝 Introduction to Behave version 7]]**
     * **[[💻 Interface Overview]]**
     * **[[🧭 Workflows & Navigation]]**
