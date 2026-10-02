@@ -18,11 +18,7 @@ A zip file is available in the Software Center. It will automatically be install
 #### BLM
 Download the latest Windows version from the Software Center.
 The BLM hosts two installation options: ZIP File (Windows) and JAR File (Windows, macOS, and Linux). See information below about the difference in the two files.
-#### USFWS
-Download the latest Windows version from the Software Center.
-#### BIA
-Download the latest Windows version from the Software Center.
-#### WFS
+#### USFWS, BIA, NPS, FWS
 Download the latest Windows version from the Software Center.
 
 ## Downloading and Installing Behave<sup>7</sup> on Other Computers
