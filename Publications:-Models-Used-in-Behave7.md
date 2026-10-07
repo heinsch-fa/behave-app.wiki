@@ -6,12 +6,14 @@
    c. Andrews 1986. ROS/FL from Point Source (Historically the way it was done.)
 
 2. Modifications - Some modifications may have been made, but I would like feedback. \
-   a. Should the Scorch Height category be merged into MORTALITY? \
-   b. Should we add van Wagner 1973 about crown scorch II think it went into the crown transition model but maybe it was just Rothermel? \
-   c. Are there any articles about foliar moisture that we can add? \
-   d. Add Rothermel 1991 to Transition to Crown Fire and Fire Type (in addition to Scott and Reinhardt)? \
-   e. Add Scott/Reinhardt 2005 to CROWN? \
-   f. Add Brown and Simmerman 1986 to MORTALITY (aspen mortality) \
+   Should we... \
+   a. Merge the Scorch Height category into MORTALITY? \
+   b. Add van Wagner's 1973 paper on crown scorch? I think it went into the crown transition model but maybe not? \
+   c. Add Rothermel 1991 to Transition to Crown Fire and Fire Type (in addition to Scott and Reinhardt)? \
+   d. Add Scott/Reinhardt 2005 to CROWN? \
+   e. Add Brown and Simmerman 1986 to MORTALITY (aspen mortality) \
+
+   f. Are there any articles about foliar moisture that we can add? \
    g. Should we add the dead and live fuel moisture to SURFACE? _I cannot force the wiki to indent the following._ :( 
 
       i. Jolly 2005. Fuel model response to live fuel (This was a paper about sensitivity of fire behavior to live fuel moisture before/while dynamic fuel models were added. [I think]) \
@@ -19,9 +21,9 @@
       iii. Scott/Burgan 2005 \
       iv. Others?
 
-3. Bold text that is not in the title is generally an addition with a question - **keep, edit, or delete**?
+3. **Bold text** is generally an addition. The question I have is **Keep, Edit, or Delete**?
 
-4. For Calculators like Slope, RH, VPD, I picked some NWCG publications that contain calculations the same as or very similar to the ones we used.
+4. For Calculators like Slope, RH, and VPD, I picked some NWCG publications that contain calculations that are the same as or very similar to those in B<sup>7</sup>.
 
 5. What references am I missing with the updates we did?
 
