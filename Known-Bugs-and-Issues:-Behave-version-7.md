@@ -1,4 +1,9 @@
-If you think you have found a bug within Behave, we want to hear from you. Please check the Known Bugs below and the **[[Frequently Asked Questions (FAQs)]]** page to make sure the problem has not been resolved. Then, contact the **[IIA HelpDesk](https://iiahelpdesk.nwcg.gov/)**. Be prepared to provide a detailed description of the issue and any screenshots that help describe the issue _and_ what you were doing in Behave when you found the issue.
+Think you have found a bug in Behave<sup>7</sup>?
+* Check the Known Bugs below and the **[[Frequently Asked Questions (FAQs)]]** page to make sure the problem has not been reported or resolved.
+* If it hasn't, contact the **[IIA HelpDesk](https://iiahelpdesk.nwcg.gov/)**.
+* Be prepared to provide a detailed description of the issue and send screenshots that help describe the issue. If possible, describe what you were doing in Behave when you found the issue.
+
+<img src="https://placehold.co/800x200/596d30/596d30/png" width="100%" height="5" alt="divider">
 
 ## <img width="88" height="66" alt="ComputerBug_20261007" src="https://github.com/user-attachments/assets/86138558-7fff-4ba3-97e2-31f60e1343f2" /> Known Bugs, Behave Version 7.1.5 
 
