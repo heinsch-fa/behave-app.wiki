@@ -20,6 +20,6 @@ For the latest information, visit the **[Behave website](https://www.frames.gov/
 
 ### Additional Information (COMING SOON)
 * **[[Publications: Models Used in Behave7]]**
-* **[[Known Bugs]]** _**(No Content)**_
+* **[[Known Bugs and Issues]]**
 * **[[Change Log]]**
 * **[[Summary of Changes]]** _**(No Content)**_
