@@ -26,11 +26,11 @@ _**<summary>Scrolling through selections for Fuel Model and GACC</summary>**_
 
 <details>
 
-_**<summary>Units for Fireline Intensity shows as “Null” in the Table Shading Filters</summary>**_
+_**<summary>Units for Fireline Intensity are “Null” in the Table Shading Filters</summary>**_
 
-* **Description:** SURFACE Only, SURFACE & MORTALITY: When Direction Mode is set to Heading or Direction of Interest and Fireline Intensity is selected as an Output, at the Review Run step, the Table Shading Filter output variable reads “Fireline Intensity (null)”. \
-* **Reported:** August 18, 2026 \
-* **Status:** Scheduled to be fixed in v7.1.6 \
+* **Description:** SURFACE Only, SURFACE & MORTALITY: When Direction Mode is set to Heading or Direction of Interest and Fireline Intensity is selected as an Output, at the Review Run step, the Table Shading Filter output variable reads “Fireline Intensity (null)”.
+* **Reported:** August 18, 2026
+* **Status:** Scheduled to be fixed in v7.1.6
 * **Workaround**: There is no workaround for this bug.
 
 </details>
