@@ -18,8 +18,8 @@ For the latest information, visit the **[Behave website](https://www.frames.gov/
 * **[[Release Notice]]**
 * **[License](https://github.com/firelab/behave-app/blob/main/LICENSE.txt)**
 
-### Additional Information (COMING SOON)
+### Additional Information
 * **[[Publications: Models Used in Behave7]]**
 * **[[Known Bugs and Issues]]**
 * **[[Change Log]]**
-* **[[Summary of Changes]]** _**(No Content)**_
+* **[[Summary of Changes]]** _**(Coming Soon)**_
