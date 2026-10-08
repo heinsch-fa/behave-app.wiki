@@ -164,6 +164,7 @@ _**<summary>1</summary>**_
 <details>
 <summary><b><i>Version 7.1.4, Released at some point in the past</i></b></summary>
 
+
 A double collapsible list didn't work. After helping me with 2 or 3 options, Gemini also gave up and sent me a list of websites that might help. I don't blame her. The code should have worked according to every site I looked at. In the meantime, here is the information I propose to capture here. IMO, details are provided in the Change Log or not at all.
 
 BTW: Gemini is a "female" when I write about it. She always has been. Copilot is a "male". Why? No idea. I am well aware they are non-gendered software agents.
