@@ -1,7 +1,8 @@
 **Think you found a bug in Behave<sup>7</sup>?**
 * Check the **Known Bugs** below and the **[[Frequently Asked Questions (FAQs)]]** page to make sure the problem has not been reported or resolved.
 * If it hasn't, contact the **[IIA HelpDesk](https://iiahelpdesk.nwcg.gov/)**.
-* Be prepared to provide a detailed description of the issue and send screenshots that help describe the issue. If possible, describe what you were doing in Behave when you found the issue.
+   * Be prepared to provide a detailed description of the issue and send screenshots that help describe the issue. 
+   * If possible, describe what you were doing in Behave when you found the issue.
 
 <img src="https://placehold.co/800x200/596d30/596d30/png" width="100%" height="5" alt="divider">
 
@@ -20,20 +21,20 @@
 
 <details>
 
-_**<summary>Scrolling through selections for Fuel Model and GACC</summary>**_
+_<summary>**Multiple Modules:** Scrolling through selections for Fuel Model and GACC</summary>_
 
-**Description:** Select values in the the **Fuel Model** or **GACC** categories and scroll part of the way through the list. When you select a new category, you will see the middle of the list. \
-**Reported:** June 11, 2026 \
-**Status:** Scheduled to be fixed in v7.1.6
-**Workaround**: There is no workaround for this bug.
+* **Description:** Select values in the the **Fuel Model** or **GACC** categories and scroll part of the way through the list. When you select a new category, you will see the middle of the list.
+* **Reported:** June 11, 2026
+* **Status:** Scheduled to be fixed in v7.1.6
+* **Workaround**: There is no workaround for this bug.
 
 </details>
 
 <details>
 
-_**<summary>Units for Fireline Intensity are “Null” in the Table Shading Filters</summary>**_
+_<summary>**SURFACE Only, SURFACE & MORTALITY:** Units for Fireline Intensity are “Null” in the Table Shading Filters</summary>_
 
-* **Description:** SURFACE Only, SURFACE & MORTALITY: When Direction Mode is set to Heading or Direction of Interest and Fireline Intensity is selected as an Output, at the Review Run step, the Table Shading Filter output variable reads “Fireline Intensity (null)”.
+* **Description:** When Direction Mode is set to Heading or Direction of Interest and Fireline Intensity is selected as an Output, at the Review Run step, the Table Shading Filter output variable reads “Fireline Intensity (null)”.
 * **Reported:** August 18, 2026
 * **Status:** Scheduled to be fixed in v7.1.6
 * **Workaround**: There is no workaround for this bug.
@@ -42,12 +43,12 @@ _**<summary>Units for Fireline Intensity are “Null” in the Table Shading Fil
 
 <details>
 
-_**<summary>Missing or incorrect units in Settings</summary>**_
+_<summary>**Settings:** Missing or incorrect units</summary>_
 
-**Description:** Under **Settings**, some of the variable domains have incorrect or incomplete units associated with them. If you select an incorrect unit, it will not appear in the worksheet. \
-**Reported:** June 17, 2026 \
-**Status:** Scheduled to be fixed in v7.1.6 \
-**Workaround**: Select only units that are valid for a given variable. If it is an input, create a run and look at the dropdown list to the right of the input. This is the list of units associated with that variable. There is no workaround for output variables.
+* **Description:** In **Settings**, some variable domains include incorrect or incomplete unit setsm. If you select an incorrect unit, it will not appear in the worksheet.
+* **Reported:** June 17, 2026
+* **Status:** Scheduled to be fixed in v7.1.6
+* **Workaround**: If it is an input, create a run and look at the dropdown menu to the right of a variable to view the associated list of units. Select only those that make sense for the input (for example, DBH = in, cm) or the module. There is no workaround for output variables.
 
 <p align="center">
 <img width="500" height="156" alt="Finding Valid Units for Input Variables" src="https://github.com/user-attachments/assets/5ba7b41c-0d25-4d1b-966c-46134e1e42e9" />
@@ -60,10 +61,10 @@ _**<summary>Missing or incorrect units in Settings</summary>**_
 
 _**<summary>Settings are saved between versions</summary>**_
 
-**Description:** If you update Settings in a version of Behave, these preferences may be used in later versions. \
-**Reported:** October 01, 2026 \
-**Status:** Scheduled to be fixed in v7.1.6 \
-**Workaround**: There is no workaround for this bug.
+* **Description:** If you update Settings in a version of Behave, these preferences may be used in later versions.
+* **Reported:** October 01, 2026
+* **Status:** Scheduled to be fixed in v7.1.6
+* **Workaround**: There is no workaround for this bug.
 
 </details>
 
@@ -71,10 +72,10 @@ _**<summary>Settings are saved between versions</summary>**_
 
 _**<summary>SURFACE & CONTAIN: Individual Resources are plural</summary>**_
 
-**Description:** In Surface & Contain, the Individual Resources show as plural (e.g., “Resources #1”, “Resources #2”, etc) \
-**Reported:** March 03, 2026 \
-**Status:** Scheduled to be fixed in v7.1.6 \
-**Workaround**: There is no workaround for this bug.
+* **Description:** In Surface & Contain, the Individual Resources show as plural (for example, “Resources #1”, “Resources #2”)
+* **Reported:** March 03, 2026
+* **Status:** Scheduled to be fixed in v7.1.6
+* **Workaround**: There is no workaround for this bug.
 
 </details>
 
@@ -82,10 +83,10 @@ _**<summary>SURFACE & CONTAIN: Individual Resources are plural</summary>**_
 
 _**<summary>SURFACE & MORTALITY: Multiple tables are created for fire behavior outputs</summary>**_
 
-**Description:** In Surface & Mortality, if you select more than one Mortality tree species, the Fire Behavior Outputs appear in a new table for each tree species. \
-**Reported:** October 06, 2026 \
-**Status:** Reported \
-**Workaround**: There is no workaround for this bug.
+* **Description:** In Surface & Mortality, if you select more than one Mortality tree species, the Fire Behavior Outputs appear in a new table for each tree species.
+* **Reported:** October 06, 2026
+* **Status:** Reported
+* **Workaround**: There is no workaround for this bug.
 
 </details>
 
@@ -93,10 +94,10 @@ _**<summary>SURFACE & MORTALITY: Multiple tables are created for fire behavior o
 
 _**<summary>6</summary>**_
 
-**Description:** blah, blah, blah \
-**Reported:** August 18, 2026 \
-**Status:** Reported \
-**Workaround**: There is no workaround for this bug.
+* **Description:** blah, blah, blah
+* **Reported:** August 18, 2026
+* **Status:** Reported
+* **Workaround**: There is no workaround for this bug.
 
 </details>
 
@@ -104,10 +105,10 @@ _**<summary>6</summary>**_
 
 _**<summary>5</summary>**_
 
-**Description:** blah, blah, blah \
-**Reported:** August 18, 2026 \
-**Status:** Scheduled to be fixed in v7.1.6 \
-**Workaround**: There is no workaround for this bug.
+* **Description:** blah, blah, blah
+* **Reported:** August 18, 2026
+* **Status:** Reported
+* **Workaround**: There is no workaround for this bug.
 
 </details>
 
@@ -115,10 +116,10 @@ _**<summary>5</summary>**_
 
 _**<summary>4</summary>**_
 
-**Description:** blah, blah, blah \
-**Reported:** August 18, 2026 \
-**Status:** Scheduled to be fixed in v7.1.6 \
-**Workaround**: There is no workaround for this bug.
+* **Description:** blah, blah, blah
+* **Reported:** August 18, 2026
+* **Status:** Reported
+* **Workaround**: There is no workaround for this bug.
 
 </details>
 
@@ -126,10 +127,10 @@ _**<summary>4</summary>**_
 
 _**<summary>3</summary>**_
 
-**Description:** blah, blah, blah \
-**Reported:** August 18, 2026 \
-**Status:** Scheduled to be fixed in v7.1.6 \
-**Workaround**: There is no workaround for this bug.
+* **Description:** blah, blah, blah
+* **Reported:** August 18, 2026
+* **Status:** Reported
+* **Workaround**: There is no workaround for this bug.
 
 </details>
 
@@ -137,10 +138,10 @@ _**<summary>3</summary>**_
 
 _**<summary>2</summary>**_
 
-**Description:** blah, blah, blah \
-**Reported:** August 18, 2026 \
-**Status:** Scheduled to be fixed in v7.1.6 \
-**Workaround**: There is no workaround for this bug.
+* **Description:** blah, blah, blah
+* **Reported:** August 18, 2026
+* **Status:** Reported
+* **Workaround**: There is no workaround for this bug.
 
 </details>
 
@@ -148,33 +149,34 @@ _**<summary>2</summary>**_
 
 _**<summary>1</summary>**_
 
-**Description:** blah, blah, blah \
-**Reported:** August 18, 2026 \
-**Status:** Scheduled to be fixed in v7.1.6 \
-**Workaround**: There is no workaround for this bug.
+* **Description:** blah, blah, blah
+* **Reported:** August 18, 2026
+* **Status:** Reported
+* **Workaround**: There is no workaround for this bug.
 
 </details>
 
 <img src="https://placehold.co/800x200/596d30/596d30/png" width="100%" height="5" alt="divider">
 
 
-## <img width="88" height="66" alt="ComputerBug_Squashed_20261007" src="https://github.com/user-attachments/assets/3c76416c-bb41-41ab-95eb-6eaf6e4ba89d" /> Squashed Bugs
-### _Title_
-**Description:** blah, blah, blah \
-**Reported:** Version, date (e.g., Version 7.1.5, 13 August 2011) \
-**Status:** blah, blah, blah \
+## <img width="88" height="66" alt="Squashed Computer Bug" src="https://github.com/user-attachments/assets/3c76416c-bb41-41ab-95eb-6eaf6e4ba89d" /> Squashed Bugs
 
-### _Title_
-**Description:** blah, blah, blah \
-**Reported:** Version, date (e.g., Version 7.1.5, 13 August 2011) \
-**Status:** blah, blah, blah \
+<details>
+  <summary>Version 7.1.4, Released at some point in the past</summary>
 
-### _Title_
-**Description:** blah, blah, blah \
-**Reported:** Version, date (e.g., Version 7.1.5, 13 August 2011) \
-**Status:** blah, blah, blah \
+  <p>It was a bright and sunny day. ☀️</p>
+  <p>Now that I think about it, it may have been a rainy day. 🌧️</p>
+  <p>Wait, there was lightning that day! ⛈️</p>
+  <p>... Or, maybe there was snow??? 🌨️</p>
+  <p>Well.... there was definitely weather. 🌨️ 🌬️ ⛈️ ☀️ 🌧️</p>
 
-### _Title_
-**Description:** blah, blah, blah \
-**Reported:** Version, date (e.g., Version 7.1.5, 13 August 2011) \
-**Status:** blah, blah, blah \
+  <p>The following bugs were squashed (er, issues were resolved) in Version 7.1.4.</p>
+
+  <details>
+    <summary><b>D</b></summary>
+  
+    * **Description:** Here is the hidden content inside the nested inner section. (Remember to Delete Any Workarounds from the listing)
+    * **Reported:** Fill in the Version and date (for example, Version 7.1.5, 13 August 2026)
+   </details>
+
+</details>
