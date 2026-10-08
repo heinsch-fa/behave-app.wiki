@@ -162,21 +162,26 @@ _**<summary>1</summary>**_
 ## <img width="88" height="66" alt="Squashed Computer Bug" src="https://github.com/user-attachments/assets/3c76416c-bb41-41ab-95eb-6eaf6e4ba89d" /> Squashed Bugs
 
 <details>
-  <summary>Version 7.1.4, Released at some point in the past</summary>
+<summary><b><i>Version 7.1.4, Released at some point in the past</i></b></summary>
 
-  <p>It was a bright and sunny day. ☀️</p>
-  <p>Now that I think about it, it may have been a rainy day. 🌧️</p>
-  <p>Wait, there was lightning that day! ⛈️</p>
-  <p>... Or, maybe there was snow??? 🌨️</p>
-  <p>Well.... there was definitely weather. 🌨️ 🌬️ ⛈️ ☀️ 🌧️</p>
+A double collapsible list didn't work. After helping me with 2 or 3 options, Gemini also gave up and sent me a list of websites that might help. I don't blame her. The code should have worked according to every site I looked at. In the meantime, here is the information I propose to capture here. IMO, details are provided in the Change Log or not at all.
 
-  <p>The following bugs were squashed (er, issues were resolved) in Version 7.1.4.</p>
+BTW: Gemini is a "female" when I write about it. She always has been. Copilot is a "male". Why? No idea. I am well aware they are non-gendered software agents.
 
-  <details>
-    <summary><b>D</b></summary>
-  
-    * **Description:** Here is the hidden content inside the nested inner section. (Remember to Delete Any Workarounds from the listing)
-    * **Reported:** Fill in the Version and date (for example, Version 7.1.5, 13 August 2026)
-   </details>
+* **Title of Resolved Bug D**
+  * **Description:** From previous Bug Report in future updates. (Remember to Delete Any Workarounds from the listing when resolved)
+  * **Reported:** Fill in the Version and date (for example, Version 7.1.3, August 14 2026)
+
+* **Title of Resolved Bug C**
+  * **Description:** From previous Bug Report in future updates. (Remember to Delete Any Workarounds from the listing when resolved)
+  * **Reported:** Fill in the Version and date (for example, Version 7.1.3, December 25 1842)
+
+* **Title of Resolved Bug B**
+  * **Description:** From previous Bug Report in future updates. (Remember to Delete Any Workarounds from the listing when resolved)
+  * **Reported:** Fill in the Version and date (for example, Version 7.1.2, May 14 1283)
+
+* **Title of Resolved Bug A**
+  * **Description:** From previous Bug Report in future updates. (Remember to Delete Any Workarounds from the listing when resolved)
+  * **Reported:** Fill in the Version and date (for example, Version 7.1.2, May 12 1283)
 
 </details>
