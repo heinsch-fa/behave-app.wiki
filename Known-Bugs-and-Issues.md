@@ -162,7 +162,8 @@ _**<summary>1</summary>**_
 ## <img width="88" height="66" alt="Squashed Computer Bug" src="https://github.com/user-attachments/assets/3c76416c-bb41-41ab-95eb-6eaf6e4ba89d" /> Squashed Bugs
 
 <details>
-<summary><b><i>Version 7.1.4, Released at some point in the past</i></b></summary>
+
+_**<summary>Version 7.1.4, Released at some point in the past</summary>**_
 
 
 A double collapsible list didn't work. After helping me with 2 or 3 options, Gemini also gave up and sent me a list of websites that might help. I don't blame her. The code should have worked according to every site I looked at. In the meantime, here is the information I propose to capture here. IMO, details are provided in the Change Log or not at all.
