@@ -1,5 +1,5 @@
 **Think you found a bug in Behave<sup>7</sup>?**
-* Check the Known Bugs below and the **[[Frequently Asked Questions (FAQs)]]** page to make sure the problem has not been reported or resolved.
+* Check the **Known Bugs** below and the **[[Frequently Asked Questions (FAQs)]]** page to make sure the problem has not been reported or resolved.
 * If it hasn't, contact the **[IIA HelpDesk](https://iiahelpdesk.nwcg.gov/)**.
 * Be prepared to provide a detailed description of the issue and send screenshots that help describe the issue. If possible, describe what you were doing in Behave when you found the issue.
 
