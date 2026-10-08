@@ -6,7 +6,7 @@ If you think you have found a bug within Behave, we want to hear from you. Pleas
 > [!NOTE]
 > 💡 **Interpreting the Bug Reports** 
 >
-> * Click on the triangle next to a bug to view more information.
+> * Click on the title to view more information about a bug. Click on the title again to collapse the section.
 > * If a module is listed in the title, we believe the bug only affects that module.
 > * If no module is listed, the bug affects something in every module.
 > * If a bug has been scheduled for resolution, the **Status** will show the version number.
