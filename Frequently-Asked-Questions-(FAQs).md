@@ -35,7 +35,7 @@ This page contains those questions asked most frequently. If your question is no
 ## Why doesn’t ... work?
 [21. Why aren't the input fields shaded (gray or blue) like they were in BehavePlus version 6?](#21-why-arent-the-input-fields-shaded-gray-or-blue-like-they-were-in-behaveplus-version-6)<br>
 
----
+<img src="https://placehold.co/800x200/596d30/596d30/png" width="100%" height="5" alt="divider">
 
 ## Status of Behave
 
@@ -139,6 +139,8 @@ Each version of Behave includes numerous updates, changes, and modifications as 
 ### 10. What updates are planned for the future?
 We continue to improve Behave. To view future updates, view the [Future Updates](Change-Log#future-updates) at the bottom of the [[Change Log]].
 
+<img src="https://placehold.co/800x200/596d30/596d30/png" width="100%" height="5" alt="divider">
+
 ## Getting and Installing Behave<sup>7</sup>
 ### 11. Where can I get Behave<sup>7</sup>?
 See the [[Installation Instructions]] for the latest information.
@@ -161,6 +163,8 @@ If you are using the ZIP file, please be patient. Behave<sup>7</sup> currently t
 If you are using the JAR file, ensure you have the additional software required to run Behave<sup>7</sup> listed in [[Installation Instructions]].<br>
 If you continue to have issues, contact the Interagency Incident Applications HelpDesk (see Who do I contact for help?).
 
+<img src="https://placehold.co/800x200/596d30/596d30/png" width="100%" height="5" alt="divider">
+
 ## Fire Characteristics Chart
 ### 15. What is the relationship between Behave<sup>7</sup> and the Fire Characteristics Chart program?
 The Fire Characteristics Chart program supplements Behave<sup>7</sup> and allows you to plot calculated or observed surface or crown fire. This option was removed from BehavePlus version 6 because an improved stand-alone program became available. Only heading and backing fire behavior can be added to the chart. The relationship between rate of spread, heat per unit area, and flame length is described by [Andrews and Rothermel (1982)](https://research.fs.usda.gov/treesearch/22647) is not valid for any other direction of fire spread. <i>**Note:** To open a link in a new window, click **Ctrl** and then the link</i>.<br>
@@ -177,6 +181,8 @@ The original publications below describe the origins of the fire characteristics
 ### 17. How do I get values calculated in Behave<sup>7</sup> into the Fire Characteristics Chart program?
 Values calculated in Behave<sup>7</sup> are either entered manually or uploaded into the Fire Characteristics Chart program. Values can be observed fire behavior values or calculated. If there are a lot of values, export the results of a run using a CSV file. There are tips in the Fire Characteristics Chart help documentation to select the relevant outputs and import them into the program. While we plan to incorporate the Fire Characteristics Chart for Fire Behavior into Behave<sup>7</sup> at some point in the future, use the separate Fire Characteristics Chart program.<br>
 
+<img src="https://placehold.co/800x200/596d30/596d30/png" width="100%" height="5" alt="divider">
+
 ## How do I …?
 ### 18. How do I use Runs, Worksheets, Custom Fuel Models, Moisture Scenarios, and Units Sets developed in BehavePlus version 6 with Behave<sup>7</sup>?
 Unfortunately, Behave<sup>7</sup> is not backwards compatible, so you must create new files. We no longer distinguish between Worksheets and Runs; they are saved as Runs (*.bp7). Unit are changed in Settings > General Units in Behave<sup>7</sup>. They are retained with the software, not the run. Custom Fuel Models and Moisture Scenarios are not yet available in Behave<sup>7</sup>. Once they are included, we will provide information about creating, importing, and exporting the data files for custom inputs. To simplify things for users, Custom Fuel Models and Moisture Scenarios will be saved as FlamMap files and can be uploaded into both Behave<sup>7</sup> and FlamMap.
@@ -191,6 +197,8 @@ To capture a single input or output table that can be edited, highlight the elem
 
 ### 20. How do I print or save the results from the Calculators?
 The calculators, called Tools in BehavePlus version 6, run independently of the main program. We will be adding the ability to print the results of the calculators in the future. In the meantime, you will need to capture a screenshot of the results from the calculator.
+
+<img src="https://placehold.co/800x200/596d30/596d30/png" width="100%" height="5" alt="divider">
 
 ## Why doesn’t ... work?
 ### 21. Why aren't the input fields shaded (gray or blue) like they were in BehavePlus version 6?
