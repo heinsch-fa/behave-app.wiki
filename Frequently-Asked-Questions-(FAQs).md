@@ -157,7 +157,7 @@ If you have issues opening the installation file, ensure you downloaded the enti
 Check the Behave<sup>7</sup> website. We are exploring other methods for distributing this information.
 
 ### 14. Why does Behave<sup>7</sup> take so long to open?
-If you are using the ZIP file, please be patient. Behave<sup>7</sup> currently takes a few minutes to open. See the [[Installation Instructions]] and [[Known Bugs]] for tips on installing Behave7. <br>
+If you are using the ZIP file, please be patient. Behave<sup>7</sup> currently takes a few minutes to open. See the [[Installation Instructions]] and [[Known Bugs and Issues]] for tips on installing Behave7. <br>
 If you are using the JAR file, ensure you have the additional software required to run Behave<sup>7</sup> listed in [[Installation Instructions]].<br>
 If you continue to have issues, contact the Interagency Incident Applications HelpDesk (see Who do I contact for help?).
 
