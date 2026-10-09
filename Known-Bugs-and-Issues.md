@@ -168,7 +168,7 @@ _<summary>**Printing:** Run Description missing in outputs of PDF</summary>_
 
 _**<summary>Version 7.1.5, Released at some point in the past</summary>**_
 
-The following bugs were squashed (er, resolved) in Version 7.1.5. 
+The following bugs from earlier versions were squashed in Version 7.1.5. 
 
 * **Surface & Contain:** Fire Behavior sub-module must be clicked in Contain when using the Guided Workflow
   * **Description:** When running Contain in the Guided Workflow, users must click on the Fire Behavior outputs sub-module to view Fire Behavior inputs and results.
