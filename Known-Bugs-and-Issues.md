@@ -34,7 +34,7 @@ _<summary>**Multiple Modules:** Scrolling through selections for Fuel Model and 
 
 _<summary>**Surface Only, Surface & Mortality:** Units for Fireline Intensity are “Null” in the Table Shading Filters</summary>_
 
-* **Description:** On the Review Run tab, Fireline Intensity (FLI) shows units as "null" when **Direction Mode** is set to _Heading_ or _Direction of Interest_ <u>and</u> _Fireline Intensity_ is selected as an Output. Fireline Intensity in the Direction of Interest includes units. _**Note:** Fireline Intensity is calculated for a Heading fire unless otherwise specified._ To see what this error looks like, click on [this link](https://github.com/user-attachments/assets/a1022933-3d45-42cb-a57c-c80f910f761d).
+* **Description:** On the Review Run tab, Fireline Intensity (FLI) shows units as "null" when **Direction Mode** is set to _Heading_ or _Direction of Interest_ <u>and</u> _Fireline Intensity_ is selected as an Output. Fireline Intensity in the Direction of Interest includes units. _**Note:** Fireline Intensity is calculated for a Heading fire unless otherwise specified._ To see what this error looks like, click on [this link](https://github.com/user-attachments/assets/a1022933-3d45-42cb-a57c-c80f910f761d). _**Note:** To open the link in a new window, click **Ctrl** and then the link._
 * **Reported:** August 18, 2026
 * **Status:** Scheduled to be fixed in v7.1.6
 * **Workaround**: Output tables and graphs show the correct units for Fireline Intensity. Continue to use it as desired. Default units for FLI are Btu/ft/s (English) or kW/m (metric).
