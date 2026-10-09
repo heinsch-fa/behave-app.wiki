@@ -68,3 +68,9 @@ In the example shown below, Flame Length must be less than or equal to 7 ft, and
 - All **Calculators** include <i>Validations</i> for the range of allowable input values.
 - The default Elevation Difference in the **1-HR Fuel Moisture calculator** is set to Level.
 - The **General Units** categories in Settings no longer allow inappropriate or extraneous options.
+
+---
+
+## Future Updates
+The following updates are being planned for the next few releases.
+
