@@ -32,12 +32,14 @@ _<summary>**Multiple Modules:** Scrolling through selections for Fuel Model and 
 
 <details>
 
-_<summary>**SURFACE Only, SURFACE & MORTALITY:** Units for Fireline Intensity are “Null” in the Table Shading Filters</summary>_
+_<summary>**Surface Only, Surface & Mortality:** Units for Fireline Intensity are “Null” in the Table Shading Filters</summary>_
 
-* **Description:** When Direction Mode is set to Heading or Direction of Interest and Fireline Intensity is selected as an Output, at the Review Run step, the Table Shading Filter output variable reads “Fireline Intensity (null)”.
+* **Description:** On the Review Run tab, Fireline Intensity (FLI) shows units as "null" when **Direction Mode** is set to _Heading_ or _Direction of Interest_ <u>and</u> _Fireline Intensity_ is selected as an Output. Fireline Intensity in the Direction of Interest includes units. _**Note:** Fireline Intensity is calculated for a Heading fire unless otherwise specified._ To see what this error looks like, click on [this link](https://github.com/user-attachments/assets/a1022933-3d45-42cb-a57c-c80f910f761d).
 * **Reported:** August 18, 2026
 * **Status:** Scheduled to be fixed in v7.1.6
-* **Workaround**: There is no workaround for this bug.
+* **Workaround**: Output tables and graphs show the correct units for Fireline Intensity. Continue to use it as desired. Default units for FLI are Btu/ft/s (English) or kW/m (metric).
+
+<img width="1021" height="960" alt="Error, Fireline Intensity Units do not show in Review Inputs tab." src="https://github.com/user-attachments/assets/a1022933-3d45-42cb-a57c-c80f910f761d" />
 
 </details>
 
@@ -54,7 +56,6 @@ _<summary>**Settings:** Missing or incorrect units</summary>_
 <img width="500" height="156" alt="Finding Valid Units for Input Variables" src="https://github.com/user-attachments/assets/5ba7b41c-0d25-4d1b-966c-46134e1e42e9" />
 </p>
 
-
 </details>
 
 <details>
@@ -70,7 +71,7 @@ _**<summary>Settings are saved between versions</summary>**_
 
 <details>
 
-_**<summary>SURFACE & CONTAIN: Individual Resources are plural</summary>**_
+_**<summary>Surface & Contain: Individual Resources are plural</summary>**_
 
 * **Description:** In Surface & Contain, the Individual Resources show as plural (for example, “Resources #1”, “Resources #2”)
 * **Reported:** March 03, 2026
@@ -81,7 +82,7 @@ _**<summary>SURFACE & CONTAIN: Individual Resources are plural</summary>**_
 
 <details>
 
-_**<summary>SURFACE & MORTALITY: Multiple tables are created for fire behavior outputs</summary>**_
+_**<summary>Surface & Mortality: Multiple tables are created for fire behavior outputs</summary>**_
 
 * **Description:** In Surface & Mortality, if you select more than one Mortality tree species, the Fire Behavior Outputs appear in a new table for each tree species.
 * **Reported:** October 06, 2026
