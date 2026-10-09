@@ -1,5 +1,5 @@
 # Introduction
-Behave version 7 is undergoing active development as we continue to add both existing elements from BehavePlus v6 (BP v6), aspects of the First Order Fire Effects Model (FOFEM) and additional new functionality. Since there are frequent updates, please check the the [Latest Release](https://github.com/firelab/behave-app/releases/latest) page to ensure you have the latest version and to view any changes not yet listed below. Click on [Future Updates](#future-updates) to view major updates in future releases. 
+Behave version 7 is undergoing active development as we continue to add both existing elements from BehavePlus v6 (BP v6), aspects of the First Order Fire Effects Model (FOFEM) and additional new functionality. Since there are frequent updates, please check the the [Latest Release](https://github.com/firelab/behave-app/releases/latest) page to ensure you have the latest version and to view any changes not yet listed below. Click on [Future Updates](#future-updates) to see major updates planned for future releases. 
 
 # Summary of Changes, Behave Version 7.1.5
 
@@ -72,5 +72,53 @@ In the example shown below, Flame Length must be less than or equal to 7 ft, and
 ---
 
 ## Future Updates
-The following updates are being planned for the next few releases.
+The following updates are currently planned for release in late 2026 or 2027.
 
+<details>
+
+_<summary>**All Modules:** Custom Fuel Models and Moisture Scenarios</summary>_
+
+* **Description:** Users will have the ability to import, edit, and create their own custom fuel models and custom moisture scenarios, to use in their analysis. 
+* **Status:** Planned for release in Q4 2026
+
+</details>
+
+<details>
+
+_<summary>**UI/UX:** Significant updates are planned to improve the User Interface</summary>_
+
+* **Description:** The User Interface is being updated. The following changes are currently being planned.
+   * Reduce whitespace to increase useable workspace.
+   * Modify the workspace to adjust to screen size - both larger and smaller screens.
+   * Update the Review Runs and Results pages to make them both more compact and easier to read.
+   * Modify the Settings workflow so that changes to settings are more intuitive.
+* **Status:** Planned for release in Q4 2026 or Q1 2027
+
+</details>
+
+<details>
+
+_<summary>**All Modules:** Advanced Fuel Model Filtering Options</summary>_
+
+* **Description:** In addition to current options to select Fuel Model Types and the search function, users will be able to filter fuel models by class (e.g., Mediterranean fuel models) as well as categories such as Grass. Filters will also included for custom fuel models.
+* **Status:** Planned for release in Q4 2026 or Q1 2027
+
+</details>
+
+<details>
+
+_<summary>**Results:** Improved display for three ranged outputs</summary>_
+
+* **Description:** Tables will be displayed side-by-side to reduce vertical scrolling. If Surface fire behavior for Heading, Flanking, Backing is selected, options will be available to group by direction mode (for example, heading) or variable (for example, Flame Length)
+* **Status:** Planned for release in Q1 2027
+
+</details>
+
+<details>
+
+_<summary>**FOFEM:** The First Order Fire Effects Model (FOFEM) will be added to the interface</summary>_
+
+* **Description:** FOFEM's Consumption, Emissions, and Mortality modules will be added to the interface: This includes both creating new modules for the three elements and updating the Mortality module in Behave to include the latest calculations for Probability of Mortality.
+* **Status:** Planned for release in 2027
+
+</details>
