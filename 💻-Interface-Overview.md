@@ -12,7 +12,7 @@ The Behave<sup>7</sup> user interface has been completely redesigned to provide 
 ## 🛠️ Step-by-Step Instructions
 
 ### 1️⃣ Optimizing Your Viewable Working Area
-The software splits tasks into four distinct zones: the header, working area, and two side panels.
+The software splits tasks into four distinct zones: the Header, Working Area, and two Side Panels.
 
 <p align="center"><img width="600" height="401" alt="Behave7_HomeScreen_Map" src="https://github.com/user-attachments/assets/4f97a385-8321-43d4-9b87-3fca9258b550" /></p>
 
