@@ -12,8 +12,12 @@ The Behave<sup>7</sup> user interface has been completely redesigned to provide 
 ## 🛠️ Step-by-Step Instructions
 
 ### 1️⃣ Optimizing Your Viewable Working Area
-Maximize your central screen space by dynamically opening and closing side panels.
-* **Close the side pannels:** Click the white "**X**" icon ( <img width="20" height="20" alt="White X with Dark Blue Background" src="https://github.com/user-attachments/assets/2a3a81e4-7446-49c9-b05d-c8ba3b02d5eb" /> ) on either side panel to collapse it.
+The software splits tasks into four distinct zones: the header, working area, and two side panels.
+
+<p align="center"><img width="600" height="401" alt="Behave7_HomeScreen_Map" src="https://github.com/user-attachments/assets/4f97a385-8321-43d4-9b87-3fca9258b550" /></p>
+
+Maximize screen space for the Working Area by dynamically opening and closing the side panels.
+* **Close one or both side panels:** Click the white "**X**" icon ( <img width="20" height="20" alt="White X with Dark Blue Background" src="https://github.com/user-attachments/assets/2a3a81e4-7446-49c9-b05d-c8ba3b02d5eb" /> ) on either side panel to collapse it.
 * **Reopen Panels:** Click the **Gear** icon ( <img width="20" height="20" alt="White Gear with Orange Background" src="https://github.com/user-attachments/assets/806522ac-af95-4d86-98f8-7a6c4cfbaf42" /> ) on the left to reveal settings, or the orange "**i**" icon ( <img width="20" height="20" alt="White i with Orange background" src="https://github.com/user-attachments/assets/7dc34861-374d-4cd9-bc67-c4361ddbd512" /> ) on the right to reveal help.
 * **Quick Toggle:** Click the white **Double-Arrow** icon ( <img width="20" height="20" alt="White Double Arrow with Dark Blue Background" src="https://github.com/user-attachments/assets/39401abf-adbd-46aa-bad6-ade2b8a64f61" /> ) in the top-right corner of the Working Area to instantly collapse both side panels at once. Click on the white square ( <img width="20" height="20" alt="White bracketed square to reduce Working Area and open side panels and " src="https://github.com/user-attachments/assets/74250c76-ecab-45b1-8e12-1d2797e71be6" /> ) to expand them.
 
@@ -26,13 +30,8 @@ Execute program-wide actions using the static controls in the top header.
 
 ## 🖼️ User Interface Reference
 
-### 🔍 Static Interface Layout Blocks
-The software splits tasks into four distinct zones.
-
-<p align="center"><img width="600" height="401" alt="Behave7_HomeScreen_Map" src="https://github.com/user-attachments/assets/4f97a385-8321-43d4-9b87-3fca9258b550" /></p>
-
 ### 🔍 Detailed Starting Window Callouts
-Match these numbers directly to the active elements on your screen.
+Numbers in the image below match active elements on your screen and are described below the image.
 
 <p align="center"><img width="900" height="602" alt="Behave version 7 Home Screen with numbers marking elements described below" src="https://github.com/user-attachments/assets/19e8dbee-841a-46e9-ba58-b63850d870d0" /></p>
 
