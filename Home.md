@@ -14,7 +14,7 @@ Behave<sup>7</sup> is a "point system", modeling fire at a single location rathe
 
 These inputs allow users to calculate outputs for fire behavior (surface and crown fire rate of spread and flame length; fire growth; maximum spotting distance; probability of containment) and fire effects (scorch height and probability of tree mortality). Behave<sup>7</sup> is flexible, producing tables, graphs, and diagrams. 
 
-*If you have issues  while using Behave<sup>7</sup>**, please read the information in the box to the right of the window, especially the **[[Frequently Asked Questions (FAQs)]]**, or contact the **[IIA Help Desk](https://iiahelpdesk.nwcg.gov/)**, which is open 24-hours/day, 7-days/week.
+**If you have issues  while using Behave<sup>7</sup>**, please read the information in the box to the right of the window, especially the **[[Frequently Asked Questions (FAQs)]]**, or contact the **[IIA Help Desk](https://iiahelpdesk.nwcg.gov/)**, which is open 24-hours/day, 7-days/week.
 
 Behave<sup>7</sup> has been **approved for use by all federal land management agencies** and should be available from your Software Center or wherever you obtain software. 
 * It can take time to get the most current version of Behave<sup>7</sup> added to a Software Center, so your agency may not have the most recent version. 
