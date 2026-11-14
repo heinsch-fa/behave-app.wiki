@@ -31,7 +31,7 @@ Explore the core components of the Behave<sup>7</sup> architecture using the fol
 > **Calculations:** _Surface fire behavior calculations are included in all four modules._
 ---
 
-* [[🎛️ Managing Outputs & Inputs]] — Master the numeric Range Selector, fuel model selection, and data tables.
+* [[🎛️ Managing Outputs & Inputs]] — Master the range selector, fuel model selection, and data tables.
 * [[📊 Reviewing, Mapping, & Shading Results]] — Learn how to apply custom spatial map units and table visualization filters.
 
 ### 📁 Additional Options
