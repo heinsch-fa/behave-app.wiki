@@ -7,13 +7,14 @@
 ## What is Behave?
 The Behave Fire Modeling System version 7 (Behave<sup>7</sup> or B<sup>7</sup>) is used to predict wildland fire and describe the fire environment. It can be used for any fire management decision that involves modeling fire behavior, fire containment, or estimates of tree mortality. It is used in Rx-300, S-390, and S-490 to introduce fire behavior and fire effects modeling and how to interpret results, providing a foundation for users prior to the use of the spatial systems such as FlamMap or IFDSS. Behave<sup>7</sup> has been completely redesigned, with a new interface and streamlined code. It is compatible with the Windows, macOS and Linux Operating Systems. It is the successor to BehavePlus Fire Modeling System versions 1-6 (2001-2025) for Windows and the original BEHAVE fire behavior prediction and fuel modeling system (1984-2001) for DOS. 
 
-
 Behave<sup>7</sup> is a "point system", modeling fire at a single location rather than across the landscape. It can be used for any landscape that is similar in fuel, vegetation, and topography, requiring information about each of these for a site. 
 * Fuel requirements include fuel models and canopy characteristics. 
 * Weather includes information needed to calculate fuel moisture, and wind speed. 
 * Topography requires a description of the slope and a fire's location on the landscape. 
 
 These inputs allow users to calculate outputs for fire behavior (surface and crown fire rate of spread and flame length; fire growth; maximum spotting distance; probability of containment) and fire effects (scorch height and probability of tree mortality). Behave<sup>7</sup> is flexible, producing tables, graphs, and diagrams. 
+
+*If you have issues  while using Behave<sup>7</sup>**, please read the information in the box to the right of the window, especially the **[[Frequently Asked Questions (FAQs)]]**, or contact the **[IIA Help Desk](https://iiahelpdesk.nwcg.gov/)**, which is open 24-hours/day, 7-days/week.
 
 Behave<sup>7</sup> has been **approved for use by all federal land management agencies** and should be available from your Software Center or wherever you obtain software. 
 * It can take time to get the most current version of Behave<sup>7</sup> added to a Software Center, so your agency may not have the most recent version. 
