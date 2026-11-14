@@ -22,7 +22,7 @@ Maximize screen space for the Working Area by dynamically opening and closing th
 * **Quick Toggle:** Click the white **Double-Arrow** icon ( <img width="20" height="20" alt="White Double Arrow with Dark Blue Background" src="https://github.com/user-attachments/assets/39401abf-adbd-46aa-bad6-ade2b8a64f61" /> ) in the top-right corner of the Working Area to instantly collapse both side panels at once. Click on the white square ( <img width="20" height="20" alt="White bracketed square to reduce Working Area and open side panels and " src="https://github.com/user-attachments/assets/74250c76-ecab-45b1-8e12-1d2797e71be6" /> ) to expand them.
 
 ### 2️⃣ Navigating Global Controls
-Execute program-wide actions using the static controls in the top header.
+Program-wide actions are made using static controls in the header.
 * Click the **Behave<sup>7</sup> Logo** or the **Home** button to clear your active session and return to the start screen.
 * Click **Save** to export your run file, or **Print** to generate an appendix-ready formatted PDF report.
 
